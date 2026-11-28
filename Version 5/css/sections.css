@@ -1,0 +1,663 @@
+/* ==========================================================================
+   SECTIONS
+   What   : Styles that belong to ONE named section: the section--NAME
+            classes. Each section is called by its content.
+   Rule   : - Only tune what is specific to that section: background, border,
+              and spacing (by overriding --section-padding-block or
+              --column-padding-inline on the section).
+            - Reusable pieces belong in components.css, not here.
+   Loaded : 5th (last). Wins over layout.css and components.css.
+
+   BLOCK TEMPLATE:
+   -------------------------------------------------------------------------
+   SECTION: name
+   Markup : <section class="section section--name" id="name">
+              <div class="column">...</div>
+            </section>
+   ------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+   SECTION: header
+   Markup : <header class="section section--header">
+              <div class="column thirds"> logo | nav | social </div>
+            </header>
+   -------------------------------------------------------------------------- */
+.section--header {
+  --section-padding-block: var(--space-3);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: footer
+   Markup : <footer class="section section--footer">
+              <div class="column stack">
+                <div class="thirds thirds--stack"> logo | sitemap | company </div>
+                <p class="legal">...</p>
+              </div>
+            </footer>
+   -------------------------------------------------------------------------- */
+.section--footer {
+  --section-padding-block: var(--space-5);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: hero
+   Markup : <section class="section section--hero section--media" id="hero">
+              <div class="media-bg">...</div>
+              <div class="column stack">...</div>
+              <button class="media-toggle">...</button>
+            </section>
+   Note   : Text is light because it sits on dark media. If a hero has no
+            media, remove the color line below.
+   -------------------------------------------------------------------------- */
+.section--hero {
+  display: flex;
+  align-items: center;
+  min-height: var(--hero-min-height);
+  color: var(--color-on-media);
+}
+.section--hero .lead { color: inherit; }
+
+/* --------------------------------------------------------------------------
+   SECTION: divider
+   Markup : <section class="section section--divider section--media" id="divider">
+              <div class="media-bg">...</div>
+              <div class="column stack"> <h2>..</h2> <p>..</p> </div>
+              <button class="media-toggle">...</button>
+            </section>
+   Note   : Big vertical padding shows more of the video above and below the
+            text; the text rows are narrow and centered so they have space
+            around them. Light text, like the hero, because it sits on media.
+   -------------------------------------------------------------------------- */
+.section--divider {
+  --section-padding-block: var(--divider-padding-block);
+  color: var(--color-on-media);
+  text-align: center;
+}
+.section--divider .column > * {
+  max-width: var(--divider-text-max);
+  margin-inline: auto;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: page-banner
+   Markup : <section class="section section--page-banner">
+              <div class="column stack"> breadcrumb, <h1>, .lead </div></section>
+   Use    : top of every inner page (not the home page).
+   -------------------------------------------------------------------------- */
+.section--page-banner {
+  --section-padding-block: var(--space-5);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* --------------------------------------------------------------------------
+   SECTIONS with centered text: stats, logos, quote
+   -------------------------------------------------------------------------- */
+.section--stats,
+.section--logos,
+.section--quote { text-align: center; }
+
+/* --------------------------------------------------------------------------
+   SECTION: cta  (call-to-action band)
+   Markup : <section class="section section--cta"><div class="column stack">
+              <h2>..</h2><p>..</p><p><a class="btn btn--light">..</a></p></div></section>
+   -------------------------------------------------------------------------- */
+.section--cta {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  text-align: center;
+}
+
+
+/* --------------------------------------------------------------------------
+   SECTION: hero-image  (image hero with big type, no video)
+   Markup : <section class="section section--hero section--hero-image section--media" id="hero">
+              <div class="media-bg" aria-hidden="true"><img class="media-bg__img" ..></div>
+              <div class="column stack"><p class="hero__eyebrow">..</p><h1 class="hero__title">..</h1>
+                <p class="lead">..</p><p><a class="btn btn--primary">..</a></p></div>
+            </section>
+   Note   : Builds on .section--hero (light text over media). Text sits at the bottom
+            left; the headline uses the display size token. No moving parts, so no
+            pause button is needed (lighter and kinder on slow phones).
+   -------------------------------------------------------------------------- */
+.section--hero-image {
+  align-items: flex-end;
+  min-height: var(--hero-image-min-height);
+}
+.section--hero-image .column > * { max-width: var(--hero-image-text-max); }
+.hero__title {
+  font-size: var(--text-display);
+  line-height: var(--line-height-display);
+  letter-spacing: var(--tracking-tight);
+  overflow-wrap: break-word;
+}
+.hero__eyebrow {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: logo-bar  (thin band of logos right under a hero)
+   Markup : <section class="section section--logo-bar" aria-label="[Who trusts us]">
+              <div class="column stack"><p class="logo-bar__caption">..</p>
+                <ul class="logo-strip">..</ul></div></section>
+   Note   : Same .logo-strip component as the full logo section, but slimmer and
+            with a small caption. Only real logos, with the owner's permission.
+   -------------------------------------------------------------------------- */
+.section--logo-bar {
+  --section-padding-block: var(--logo-bar-padding);
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+.logo-bar__caption {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: about-me  (portrait + story)
+   Markup : <section class="section section--about-me"><div class="column halves halves--top">
+              <figure class="figure figure--portrait">..</figure>
+              <div class="stack">[h2, prose]</div></div></section>
+   Note   : Reuses .halves. The photo stays in view while the story scrolls (tablet+).
+   -------------------------------------------------------------------------- */
+@media (min-width: 48em) {
+  .section--about-me .figure { position: sticky; top: var(--space-5); }
+}
+
+/* --------------------------------------------------------------------------
+   SECTION: dark  (theme switch: any section, or the whole page)
+   Markup : <section class="section section--dark"> ..any content.. </section>
+            Whole site dark: <body class="theme-dark">.
+   Note   : Swaps the color ROLES (background, text, primary, borders, errors) for the
+            --dark-* values in tokens.css, so every component (cards, steps, FAQ, forms,
+            buttons) adapts by itself. Alternate dark and light bands for rhythm.
+            Do not set colors inside a dark section: change the --dark-* tokens instead.
+   -------------------------------------------------------------------------- */
+.section--dark,
+.theme-dark {
+  --color-bg:               var(--dark-bg);
+  --color-surface:          var(--dark-surface);
+  --color-text:             var(--dark-text);
+  --color-text-muted:       var(--dark-text-muted);
+  --color-primary:          var(--dark-primary);
+  --color-primary-hover:    var(--dark-primary-hover);
+  --color-primary-contrast: var(--dark-primary-contrast);
+  --color-border:           var(--dark-border);
+  --color-error:            var(--dark-error);
+  --color-error-surface:    var(--dark-error-surface);
+  --color-success:          var(--dark-success);
+  --color-success-surface:  var(--dark-success-surface);
+}
+.section--dark {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+.section--dark .btn--light { background: var(--color-text); color: var(--color-bg); }
+
+/* --------------------------------------------------------------------------
+   SECTION: stats-card  (stats card rising over the hero)
+   Markup : <section class="section section--hero section--hero-overlap ..."> (the hero above: adds foot room)
+            <section class="section section--stats-card"><div class="column">
+              <div class="stats-card"> .. </div></div></section>
+   Note   : No top padding: the card rises over the hero above (see .stats-card).
+   -------------------------------------------------------------------------- */
+.section--stats-card { padding-top: 0; }
+/* Hero that has a stats card under it: extra room at the foot so the card never covers its text. */
+.section--hero-overlap { padding-bottom: calc(var(--section-padding-block) + var(--stats-card-overlap)); }
+
+/* --------------------------------------------------------------------------
+   SECTION: hero-type  (giant headline; a photo overlaps its lower part)
+   Markup : <section class="section section--hero-type"><div class="column stack">
+              <h1 class="hero__title hero__title--giant">..</h1>
+              <figure class="figure figure--portrait hero-type__figure">..</figure>
+              <p class="lead">..</p></div></section>
+   Note   : The headline is the picture. Keep it to one or two short words so the
+            part the photo covers never hides the meaning. The photo is decoration:
+            the text underneath stays real, readable text (not part of the image).
+   -------------------------------------------------------------------------- */
+.hero__title--giant {
+  font-size: var(--text-giant);
+  line-height: var(--line-height-giant);
+  text-transform: uppercase;
+}
+.hero-type__figure {
+  position: relative;
+  z-index: 1;
+  max-width: var(--hero-type-figure-max);
+  margin-top: calc(var(--text-giant) * var(--hero-type-overlap) * -1);
+  margin-inline: auto;
+}
+.section--hero-type .lead { max-width: var(--article-max); margin-inline: auto; text-align: center; }
+.section--hero-type .hero__title,
+.hero-type__action { text-align: center; }
+
+/* --------------------------------------------------------------------------
+   SECTION: glass  (form on a frosted card over a photo)
+   Markup : <section class="section section--media section--glass"><div class="media-bg">..</div>
+              <div class="column halves"> [heading + text] | <div class="glass-card stack">form</div></div></section>
+   Note   : Light text, like the hero, because it sits on media.
+   -------------------------------------------------------------------------- */
+.section--glass { color: var(--color-on-media); }
+.section--glass .lead { color: inherit; }
+
+/* --------------------------------------------------------------------------
+   SECTIONS built only from components: projects, project-detail, bento,
+   programs, offerings, editorial rows, tiles, timelines. They need no rules of their own;
+   the pieces live in components.css (project, facts, bento, program, offers, rows,
+   section-label, tiles, timeline, faq--numbered).
+   -------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+   SECTION: float-cards  (text on one side, a cluster of small proof cards on the other)
+   Markup : <section class="section section--float-cards"><div class="column halves halves--top">
+              <div class="stack"> eyebrow, h2, lead, button </div>
+              <div class="float-cluster"> .. </div></div></section>
+   Note   : Reuses .halves; the cluster is the component (see .float-cluster).
+   -------------------------------------------------------------------------- */
+.section--float-cards .halves { align-items: center; }
+
+/* ==========================================================================
+   SYD HOME — sections built from the Home PDF (2026-11-27)
+   Mobile first: base = phone; min-width 48em = tablet; 64em = desktop.
+   Colors come from the --brand-* tokens in tokens.css.
+   ========================================================================== */
+
+/* ---- Header: paper band, logo left, menu centre, Book a demo right ---- */
+.section--header { border-bottom: 0; background: var(--brand-tint); background: var(--color-bg); }
+.btn--small { padding: var(--space-2) var(--space-4); border-radius: var(--radius-pill); font-size: var(--text-sm); }
+.btn { border-radius: var(--radius-pill); }
+.btn--outline-dark { background: transparent; color: var(--color-text); border: 1px solid var(--color-text); }
+.section--dark .btn--outline { color: var(--color-text); border-color: var(--brand-line); background: var(--brand-panel); }
+
+/* ---- Shared head of a section: eyebrow, heading, intro (centred) ---- */
+.section-head { display: grid; gap: var(--space-2); text-align: center; max-width: 52rem; margin-inline: auto; }
+.section-head__text { color: var(--color-text-muted); }
+.eyebrow { font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-cobalt); }
+.section--dark .eyebrow, .section--hero-product .eyebrow { color: var(--brand-lime); }
+.section--tint { background: var(--brand-tint); }
+h1, h2, h3 { font-family: var(--font-heading); }
+
+/* ---- Cards used by the SYD sections ---- */
+.grid--3, .grid--5 { grid-template-columns: 1fr; }
+.card--tint  { background: var(--brand-tint); border-color: transparent; border-radius: var(--radius-lg); }
+.card--lime  { background: var(--brand-lime); color: var(--brand-navy); border-color: transparent; border-radius: var(--radius-lg); }
+.card--white { background: #fff; color: var(--brand-navy); border-color: transparent; border-radius: var(--radius-lg); display: grid; align-content: start; gap: var(--space-2); }
+.card--white { --color-text-muted: var(--brand-muted-on-light); }
+.card--white p { color: var(--color-text-muted); }
+.card--photo { border-radius: var(--radius-lg); display: grid; align-content: start; gap: var(--space-3); background: #fff; }
+.card--photo.theme-dark { background: var(--brand-navy); color: var(--color-text); }
+.card__img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
+.card__icon { width: 3rem; height: 3rem; }
+.card__figure { font-size: var(--text-sm); font-weight: 700; margin-bottom: var(--space-2); }
+
+/* ---- Hero product ---- */
+.section--hero-product {
+  /* Phone: flat dark overlay keeps white text readable over the bright photo */
+  background: linear-gradient(var(--hero-overlay-flat), var(--hero-overlay-flat)), url("../assets/img/home-hero-background.webp") center / cover no-repeat, var(--brand-navy);
+  padding-block: var(--space-6);
+}
+.hero-product { display: grid; gap: var(--space-5); align-items: center; }
+.hero-product h1 { font-size: var(--text-2xl); line-height: 1.12; }
+.hero-product .lead { color: var(--brand-muted-on-dark); }
+.hero-product__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
+.hero-product__visual { position: relative; padding-bottom: var(--space-5); }
+.capture { background: var(--brand-panel); border: 1px solid var(--brand-line); border-radius: var(--radius-xl); padding: var(--space-3); }
+.capture__img { width: 100%; height: auto; border-radius: var(--radius); }
+.capture--dark { background: var(--brand-navy); }
+.float-note { position: absolute; padding: var(--space-3); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.float-note__title { font-family: var(--font-heading); font-weight: 700; }
+.float-note__text { font-size: var(--text-sm); color: var(--color-text-muted); }
+.float-note--status { top: -1rem; right: 0; background: var(--brand-navy); border: 1px solid var(--brand-line); color: #fff; }
+.float-note--evidence { --color-text-muted: var(--brand-muted-on-light); bottom: 0; left: 0; background: #fff; color: var(--brand-navy); }
+.status-pill { display: inline-flex; margin-top: var(--space-2); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--brand-lime); color: var(--brand-navy); font-size: var(--text-sm); font-weight: 600; }
+
+/* ---- Triple benefits ---- */
+.section--benefits { background: var(--brand-lime); color: var(--brand-navy); padding-block: var(--space-5); }
+.benefits { display: grid; gap: var(--space-4); }
+.benefit { display: grid; gap: var(--space-2); align-content: start; }
+.benefit::before { content: ""; width: 1.75rem; height: 0.2rem; border-radius: var(--radius-pill); background: var(--brand-cobalt); }
+.benefit__title { font-size: var(--text-lg); }
+
+/* ---- Stats strip ---- */
+.section--stats { padding-block: var(--space-5); }
+.stats-strip { display: grid; gap: var(--space-4); text-align: center; }
+.stat-block__title { font-size: var(--text-lg); color: var(--brand-cobalt); }
+.stat-block__figure { margin-block: var(--space-1); font-size: var(--text-sm); }
+
+/* ---- Technology (cobalt) ---- */
+.section--technology { background: var(--brand-cobalt); color: #fff; }
+.section--technology .btn--light { background: #fff; color: var(--brand-cobalt); }
+.section--technology h2 { font-size: var(--text-xl); }
+.figure--rounded .figure__img { border-radius: var(--radius-lg); aspect-ratio: 16 / 9; }
+
+/* ---- Process steps ---- */
+.process-steps { display: grid; gap: var(--space-2); list-style: none; padding: 0; }
+.process-steps__item { counter-increment: step; display: grid; grid-template-columns: 2.5rem 1fr; column-gap: var(--space-3); padding: var(--space-3) var(--space-4); background: var(--brand-lime-soft); border-radius: var(--radius); }
+.process-steps__item::before { content: counter(step, decimal-leading-zero); grid-row: 1 / span 2; font-weight: 700; color: var(--brand-cobalt); }
+.process-steps__item--active { background: var(--brand-lime); border-left: 0.25rem solid var(--brand-navy); }
+.process-steps__title { font-size: var(--text-base); }
+.process-steps { counter-reset: step; }
+
+/* ---- Customer proof ---- */
+.section--proof { background: var(--brand-lime); color: var(--brand-navy); }
+.proof-tile { padding: var(--space-4); border-radius: var(--radius-lg); background: var(--brand-navy); color: #fff; text-align: center; }
+.proof-tile--cobalt { background: var(--brand-cobalt); }
+.proof-tile__title { font-weight: 700; }
+.proof-tile__text { font-size: var(--text-sm); opacity: 0.85; }
+
+/* ---- Closing call to action ---- */
+.section--cta-closing {
+  background: linear-gradient(90deg, var(--brand-navy) 35%, rgba(11,25,44,0) 70%), url("../assets/img/shared-closing-cta-background.webp") right center / cover no-repeat, var(--brand-navy);
+  padding-block: var(--space-6);
+  min-height: 20rem;
+  display: flex;
+  align-items: center;
+}
+.cta-closing { display: grid; gap: var(--space-4); align-items: center; }
+.section--cta-closing h2 { font-size: var(--text-xl); }
+
+/* ---- Tablet and up ---- */
+@media (min-width: 48em) {
+  .section--hero-product { background: var(--hero-overlay), url("../assets/img/home-hero-background.webp") center / cover no-repeat, var(--brand-navy); }
+  .hero-product { grid-template-columns: 1.05fr 0.95fr; }
+  .hero-product h1 { font-size: 3rem; }
+  .benefits, .stats-strip, .grid--3 { grid-template-columns: repeat(3, 1fr); }
+  .grid--5 { grid-template-columns: repeat(2, 1fr); }
+  .cta-closing { grid-template-columns: 1fr auto; }
+  .stats-strip > * + * { border-left: 1px solid var(--color-border); }
+}
+@media (min-width: 64em) {
+  .grid--5 { grid-template-columns: repeat(5, 1fr); }
+  .section--hero-product { padding-block: 4.75rem 2.25rem; }
+}
+
+/* ==========================================================================
+   SYD PRODUCT + AI CEO (2026-11-27) — mobile-first; 48em and 64em breakpoints
+   Names (Name Index): Hero product (video), Feature list with panel,
+   Capability tabs, Issue cards, Security on image, Proposal output, Expert profile hero
+   ========================================================================== */
+
+/* ---- Shared small parts ---- */
+.list-plain { padding: 0; list-style: none; display: grid; gap: var(--space-1); font-size: var(--text-sm); }
+.back-link { display: inline-flex; align-items: center; gap: var(--space-1); font-size: var(--text-sm); color: var(--brand-muted-on-dark); }
+.icon-badge { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--radius); background: var(--brand-lime-soft); color: var(--brand-navy); }
+.card--bar::before { content: ""; display: block; width: 1.75rem; height: 0.2rem; margin-bottom: var(--space-2); border-radius: var(--radius-pill); background: var(--brand-cobalt); }
+.eyebrow--bar::before { content: ""; display: block; width: 2rem; height: 0.2rem; margin-bottom: var(--space-3); background: var(--brand-lime); }
+.section--advantage .eyebrow { color: #fff; }
+.split { display: grid; gap: var(--space-5); align-items: center; }
+
+/* ---- Hero product (video): play button over the capture ---- */
+.capture { position: relative; }
+.play-button { position: absolute; inset: 0; margin: auto; width: 4rem; height: 4rem; display: grid; place-items: center; border-radius: 50%; background: var(--brand-cobalt); color: #fff; }
+.hero-product__caption { margin-top: var(--space-3); text-align: right; font-weight: 700; }
+.hero-product__caption a { color: var(--brand-lime); }
+.hero-product__caption a:hover { text-decoration: underline; }
+
+/* ---- Feature list with panel (cobalt) ---- */
+.section--advantage { background: var(--brand-cobalt); color: #fff; }
+.advantage { display: grid; gap: var(--space-5); align-items: center; }
+.advantage p { color: #fff; }
+.icon-list { padding: 0; list-style: none; display: grid; gap: var(--space-3); }
+.icon-list li { display: flex; gap: var(--space-2); align-items: flex-start; }
+.icon-list__icon { display: grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; border-radius: 0.375rem; background: #fff; color: var(--brand-navy); }
+.icon-list__title { font-size: var(--text-base); }
+.icon-list p { font-size: var(--text-sm); }
+.dna-panel { padding: var(--space-4); border: 1px solid var(--brand-line); border-radius: var(--radius-xl); background: var(--brand-navy); }
+.dna-panel__title { padding-bottom: var(--space-3); border-bottom: 1px solid #fff; text-align: center; font-size: var(--text-lg); }
+.dna-panel__list { padding: 0; margin-top: var(--space-3); list-style: none; display: grid; gap: var(--space-2); }
+.dna-panel__list li { display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border: 1px solid var(--brand-line); border-radius: var(--radius); background: var(--brand-panel); font-size: var(--text-sm); }
+
+/* ---- Capability tabs ---- */
+.section--capabilities { background: #fff; }
+.cap-tabs { display: grid; gap: var(--space-4); }
+.cap-tabs__list { display: grid; gap: var(--space-2); align-content: start; }
+.cap-tabs__tab { display: flex; align-items: center; gap: var(--space-2); width: 100%; padding: var(--space-3); border: 1px solid #e3ebc4; border-radius: var(--radius); background: var(--brand-lime-soft); color: var(--brand-navy); font-weight: 600; font-size: var(--text-sm); text-align: left; cursor: pointer; }
+.cap-tabs__tab:hover { background: #ecf1c4; }
+.cap-tabs__tab[aria-selected="true"] { background: var(--brand-lime); border-color: var(--brand-lime); }
+.cap-tabs__panels { display: grid; gap: var(--space-3); }
+.cap-tabs__panel { display: grid; gap: var(--space-3); }
+.cap-tabs__panel[hidden] { display: none; }
+.cap-tabs__panels > .cap-tabs__panel + .cap-tabs__panel { margin-top: var(--space-4); }
+.js .cap-tabs__panels > .cap-tabs__panel + .cap-tabs__panel { margin-top: 0; }
+.expert-card { --color-text-muted: var(--brand-muted-on-light); display: flex; gap: var(--space-3); justify-content: space-between; align-items: center; padding: var(--space-4); border: 1px solid #cfdcf2; border-radius: var(--radius-lg); background: var(--brand-tint); color: var(--brand-navy); }
+.expert-card p, .expert-card li { color: var(--brand-muted-on-light); }
+.expert-card h3 { font-size: var(--text-lg); }
+.expert-card .eyebrow { font-size: 0.75rem; }
+.expert-card__portrait { display: none; place-items: center; flex: none; width: 5.5rem; height: 5.5rem; border-radius: 50%; background: #f0f2f5; color: var(--brand-muted-on-light); }
+
+/* ---- Interactive AI (tint) + expert teaser ---- */
+.section--interactive { background: var(--brand-tint); }
+.capture-stack { position: relative; padding-bottom: var(--space-5); }
+.capture-stack__inset { position: absolute; right: 0; bottom: 0; width: 45%; padding: var(--space-1); border-radius: var(--radius-lg); border-color: var(--brand-lime); }
+.expert-teaser { display: grid; gap: var(--space-3); align-items: center; margin-top: var(--space-5); }
+.expert-teaser__img { width: 4.5rem; height: 4.5rem; object-fit: cover; border-radius: var(--radius); }
+.expert-teaser h3 { font-size: var(--text-xl); }
+
+/* ---- Issue cards + safeguards ---- */
+.grid--4 { grid-template-columns: 1fr; }
+.issue-grid { padding: 0; list-style: none; }
+.card--lime-soft { background: var(--brand-lime-soft); border-color: #e3ebc4; border-radius: var(--radius-lg); display: grid; align-content: start; gap: var(--space-2); }
+.card--lime-soft h3 { font-size: var(--text-base); }
+.card--lime-soft p { font-size: var(--text-sm); color: var(--brand-muted-on-light); }
+.card--lime-soft.card--lime p { color: var(--brand-navy); }
+.card__link { margin-top: var(--space-3); font-weight: 700; color: var(--brand-cobalt) !important; }
+.card--lime .card__link { color: var(--brand-navy) !important; }
+.safeguards { padding: 0; list-style: none; padding-top: var(--space-4); border-top: 1px solid var(--color-border); text-align: center; }
+.safeguard { display: grid; justify-items: center; gap: var(--space-2); }
+.safeguard h3 { font-size: var(--text-base); }
+.safeguard p { font-size: var(--text-sm); color: var(--brand-muted-on-light); max-width: 20rem; }
+
+/* ---- Security on image ---- */
+.section--security { background: linear-gradient(rgba(11,25,44,0.72), rgba(11,25,44,0.72)), url("../assets/img/product-security-background.webp") center / cover no-repeat, var(--brand-navy); }
+.section--security ul { padding: 0; list-style: none; }
+.section--security .section-head p { color: var(--brand-muted-on-dark); }
+.card--navy { background: var(--brand-panel); color: #fff; border: 1px solid var(--brand-line); }
+.card--navy p { color: var(--brand-muted-on-dark); }
+.card--white h3, .card--navy h3 { font-size: var(--text-base); }
+.card--white, .card--navy { text-align: center; justify-items: center; display: grid; align-content: start; gap: var(--space-2); border-radius: var(--radius-lg); }
+.card--navy .icon-badge { background: var(--brand-lime-soft); }
+
+/* ---- Proposal output ---- */
+.section--output { background: #fff; }
+.section--output h2 { font-size: var(--text-xl); }
+.figure-note { position: absolute; right: 0; bottom: -2.75rem; padding: var(--space-2) var(--space-3); border: 1px solid #e3ebc4; border-radius: var(--radius); background: var(--brand-lime-soft); color: var(--brand-muted-on-light); font-size: var(--text-sm); text-align: center; }
+
+/* ---- Expert profile hero (AI CEO) ---- */
+.section--expert-hero { background: var(--brand-navy); }
+.expert-hero { display: grid; gap: var(--space-5); align-items: start; }
+.expert-hero h1 { font-size: var(--text-display); line-height: 1; }
+.expert-hero__tagline { font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 600; }
+.expert-hero .lead { color: var(--brand-muted-on-dark); }
+.expert-hero__figure img { width: 100%; height: auto; border-radius: var(--radius-lg); aspect-ratio: 4 / 3; object-fit: cover; }
+.expert-hero__figure figcaption { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--brand-muted-on-dark); }
+.section--example { background: var(--brand-navy); }
+.example-question { display: grid; gap: var(--space-4); align-items: center; }
+.example-question__text { font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 600; line-height: 1.25; }
+
+@media (min-width: 48em) {
+  .advantage { grid-template-columns: 1fr 1fr; }
+  .cap-tabs { grid-template-columns: 1fr; }
+  .cap-tabs__list { grid-template-columns: repeat(2, 1fr); }
+  .expert-card__portrait { display: grid; }
+  .split { grid-template-columns: 1fr 1fr; }
+  .expert-teaser { grid-template-columns: auto 1fr auto; }
+  .expert-teaser__img { width: 4.5rem; height: 4.5rem; }
+  .grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .expert-hero { grid-template-columns: 1fr 1fr; }
+  .example-question { grid-template-columns: 1fr auto; }
+}
+@media (min-width: 64em) {
+  .cap-tabs { grid-template-columns: minmax(14rem, 0.9fr) 2.1fr; }
+  .cap-tabs__list { grid-template-columns: 1fr; }
+  .grid--4 { grid-template-columns: repeat(4, 1fr); }
+  .expert-teaser__img { width: 4.5rem; }
+  .section--output h2 { font-size: var(--text-2xl); }
+}
+
+/* ---- Hero product on a plain navy band (Product page: no photo behind the hero) ---- */
+.section--hero-plain,
+.section--hero-plain.section--hero-product { background: var(--brand-navy); }
+@media (min-width: 48em) {
+  .section--hero-plain.section--hero-product { background: var(--brand-navy); }
+}
+
+/* ---- Closing call to action, left-aligned with a lime bar (Product page) ---- */
+.section--cta-left .cta-closing > .stack { text-align: left; max-width: 38rem; }
+.section--cta-left .cta-closing > .stack::before { content: ""; display: block; width: 2rem; height: 0.2rem; background: var(--brand-lime); }
+
+/* ---- Lists used as card grids carry no bullets or indent ---- */
+ul.grid { padding: 0; list-style: none; }
+
+/* ==========================================================================
+   SYD ABOUT, CAREERS, AI ENGINEER (2026-11-27) — mobile-first; 48em and 64em
+   Names: Text hero on photo, Story with overlapping photos, Approach cards,
+   Leadership, Statement band, Role card, Job detail
+   ========================================================================== */
+
+/* ---- Shared ---- */
+.section--tint { background: var(--brand-tint); }
+.grid--2 { grid-template-columns: 1fr; }
+.btn--navy { background: var(--brand-navy); color: #fff; }
+.btn--navy:hover { background: var(--brand-panel); }
+.split--top { align-items: start; }
+.list-bullets { padding-left: var(--space-4); display: grid; gap: var(--space-1); }
+.back-link--blue { color: var(--brand-cobalt); font-weight: 700; }
+.icon-list--dark .icon-list__icon { background: var(--brand-lime-soft); }
+.icon-list--dark p { color: var(--brand-muted-on-light); }
+.figure-note--top { top: 1rem; left: 0; right: auto; bottom: auto; }
+.capture-stack__inset--left { right: auto; left: 0; }
+
+/* ---- Text hero on photo (About) ---- */
+.section--about-hero { background: linear-gradient(var(--hero-overlay-flat), var(--hero-overlay-flat)), url("../assets/img/about-banner-background.webp") center / cover no-repeat, var(--brand-navy); padding-block: var(--space-6); }
+.about-hero { display: grid; gap: var(--space-4); align-items: start; }
+.about-hero h1 { font-size: var(--text-xl); line-height: 1.2; }
+.about-hero__text { color: var(--brand-muted-on-dark); }
+
+/* ---- Story with overlapping photos ---- */
+.section--story { background: var(--brand-tint); }
+.photo-pair { position: relative; padding-bottom: 20%; }
+.photo-pair img { display: block; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.photo-pair__back { width: 62%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-pair__front { position: absolute; right: 0; bottom: 0; width: 78%; aspect-ratio: 4 / 3; object-fit: cover; }
+.story-notes { padding-top: var(--space-4); border-top: 1px solid #c9d8f0; font-size: var(--text-sm); }
+.story-notes p { color: var(--brand-muted-on-light); }
+
+/* ---- Approach cards: plain navy band (no photo) ---- */
+.section--approach { background: var(--brand-navy); }
+
+/* ---- Leadership ---- */
+.leaders { padding: 0; list-style: none; }
+.leader { display: grid; justify-items: center; align-content: start; gap: var(--space-1); text-align: center; font-size: var(--text-sm); }
+.leader p { color: var(--brand-muted-on-light); }
+.leader h3 { margin-top: var(--space-2); font-size: var(--text-lg); }
+.leader__portrait { display: grid; place-items: center; width: 100%; max-width: 11rem; aspect-ratio: 1; border-radius: var(--radius-lg); background: var(--brand-navy); color: var(--brand-muted-on-dark); }
+.leader__role { font-weight: 700; color: var(--brand-navy) !important; }
+.leader__link { font-weight: 700; color: var(--brand-cobalt); }
+.leader__link:hover { text-decoration: underline; }
+
+/* ---- Lime band with a button (About) and statement band (Careers) ---- */
+.section--lime-band { background: var(--brand-lime); color: var(--brand-navy); padding-block: var(--space-5); }
+.band-row { display: grid; gap: var(--space-3); align-items: center; }
+.band-row h2 { font-size: var(--text-lg); }
+.statement { max-width: 52rem; margin-inline: auto; text-align: center; }
+
+/* ---- Closing call to action, centered with one or two buttons ---- */
+.section--cta-closing .cta-closing--two { text-align: center; justify-items: center; }
+.cta-closing--two .stack { align-items: center; max-width: 46rem; }
+.cta-closing__buttons { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: center; }
+
+/* ---- Careers hero on photo ---- */
+.section--careers-hero { background: linear-gradient(var(--hero-overlay-flat), var(--hero-overlay-flat)), url("../assets/img/careers-hero-background.webp") center / cover no-repeat, var(--brand-navy); }
+
+/* ---- Role card ---- */
+.role-card { padding: var(--space-4); border: 1px solid var(--brand-line); border-radius: var(--radius-lg); background: var(--brand-navy); color: #fff; }
+.role-card p { color: var(--brand-muted-on-dark); }
+.role-card h3 { font-size: var(--text-lg); }
+.role-card .eyebrow { color: var(--brand-lime); font-size: 0.75rem; }
+.role-card__link { font-weight: 700; color: var(--brand-lime) !important; }
+.role-card__link:hover { text-decoration: underline; }
+
+/* ---- Job detail ---- */
+.job-card { max-width: 52rem; margin-inline: auto; padding: var(--space-4); border: 1px solid #d3deef; border-radius: var(--radius-lg); background: #fff; }
+.job-card h1 { font-size: var(--text-2xl); }
+.job-card h2 { font-size: var(--text-lg); }
+.job-card p, .job-card li { color: var(--brand-muted-on-light); }
+.job-card__part { padding-top: var(--space-4); border-top: 1px solid #d3deef; }
+
+@media (min-width: 48em) {
+  .about-hero { grid-template-columns: 1fr 1.1fr; gap: var(--space-5); }
+  .about-hero h1 { font-size: 2rem; }
+  .section--about-hero { background: var(--hero-overlay), url("../assets/img/about-banner-background.webp") center / cover no-repeat, var(--brand-navy); padding-block: 4.75rem; }
+  .section--careers-hero { background: var(--hero-overlay), url("../assets/img/careers-hero-background.webp") center / cover no-repeat, var(--brand-navy); }
+  .grid--2 { grid-template-columns: repeat(2, 1fr); max-width: 50rem; margin-inline: auto; }
+  .band-row { grid-template-columns: 1fr auto; }
+  .job-card { padding: var(--space-6) var(--space-5); }
+}
+
+/* ---- Centered closing CTA stays one column on tablets and up ---- */
+.section--cta-closing .cta-closing.cta-closing--two { grid-template-columns: 1fr; }
+
+/* ---- Header, matched to the design: small logo with TECHNOLOGY GROUP, bold small links, Search with icon ---- */
+.section--header { background: #f9fafc; border-bottom: 0; --site-logo-width: 4.75rem; }
+.section--header .logo { display: flex; align-items: center; gap: var(--space-3); line-height: 1; }
+.logo__tag { padding-left: var(--space-3); border-left: 1px solid var(--brand-navy); font-family: var(--font-body); font-size: 0.625rem; font-weight: 500; letter-spacing: 0.14em; line-height: 1.5; color: var(--brand-navy); }
+.section--footer .logo__tag, footer .logo__tag { display: none; }
+.section--header .nav__link { font-size: var(--text-sm); font-weight: 600; }
+.section--header .nav__list { gap: var(--space-4); }
+.section--header .nav__link .icon { vertical-align: -0.15em; margin-left: 0.15rem; }
+.section--header .nav__link { white-space: nowrap; }
+.section--header .nav__link .icon { display: inline-block; }
+@media (max-width: 29.99em) { .section--header .logo__tag { display: none; } }
+
+/* ==========================================================================
+   SYD CONTACT (2026-11-27) — navy band, invitation left, white form card right
+   ========================================================================== */
+.section--contact { background: var(--brand-navy); padding-block: var(--space-6); min-height: 70vh; display: flex; align-items: center; }
+.contact { display: grid; gap: var(--space-5); align-items: center; width: 100%; }
+.contact h1 { font-size: var(--text-2xl); line-height: 1.12; }
+.contact__text .lead, .contact__text p { color: var(--brand-muted-on-dark); }
+.contact__card { padding: var(--space-4); border-radius: var(--radius-xl); background: #fff; color: var(--brand-navy); box-shadow: var(--shadow-card); }
+.contact__card .form__label { color: var(--brand-navy); font-size: var(--text-sm); }
+.contact__card .form__control { background: #fff; color: var(--brand-navy); border-color: #c6d3e6; border-radius: var(--radius); }
+.contact__card .form__control:focus { border-color: var(--brand-cobalt); outline: 2px solid var(--brand-cobalt); outline-offset: 1px; }
+@media (min-width: 48em) {
+  .contact { grid-template-columns: 1fr 1.05fr; gap: var(--space-6); }
+  .contact__card { padding: var(--space-5); }
+  .contact h1 { font-size: 3rem; }
+}
+
+/* ==========================================================================
+   SYD FOOTER (2026-11-27) — navy band, lime top line, brand + two link columns
+   ========================================================================== */
+.section--footer { --section-padding-block: var(--space-6); background: var(--brand-navy); color: var(--brand-muted-on-dark); border-top: 0.25rem solid var(--brand-lime); font-size: var(--text-sm); }
+.footer { display: grid; gap: var(--space-5); padding-bottom: var(--space-5); border-bottom: 1px solid var(--brand-line); }
+.footer__brand { align-content: start; max-width: 22rem; }
+.footer__brand .logo img { width: 8.75rem; height: auto; }
+.footer__tagline { color: #fff; font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 600; line-height: 1.3; }
+.footer__heading { margin-bottom: var(--space-3); font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-lime); }
+.footer__list { padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+.footer__link, .footer__address a, .section--footer .legal a { color: var(--brand-muted-on-dark); text-decoration: none; }
+.footer__link:hover, .footer__address a:hover, .section--footer .legal a:hover { color: #fff; text-decoration: underline; }
+.footer__link[aria-current="page"] { color: #fff; font-weight: 600; }
+.footer__address { font-style: normal; line-height: 1.8; }
+.footer__legal { margin-top: var(--space-4); color: var(--brand-muted-on-dark); }
+.section--footer .consent-link { color: var(--brand-muted-on-dark); }
+@media (min-width: 48em) {
+  .footer { grid-template-columns: 1.6fr 1fr 1fr; gap: var(--space-6); }
+  .footer__address { grid-column: auto; }
+}
+@media (min-width: 64em) {
+  .footer:has(.footer__address) { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; }
+}
+.section--footer .footer__legal { border-top: 0; padding-top: 0; }
