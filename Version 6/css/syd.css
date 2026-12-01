@@ -403,7 +403,6 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* Home problem cards: number, label, placeholder figure, problem text, then what SYD does */
 .problems { padding: 0; list-style: none; counter-reset: none; }
 .problem { position: relative; align-content: start; }
-.problem__num { position: absolute; top: var(--space-3); right: var(--space-4); color: var(--t-line); font-size: 3rem; font-weight: 800; line-height: 1; }
 .problem__figure { font-size: 1.125rem; font-weight: 700; line-height: 1.4; color: var(--color-text); }
 .ph { padding: 0.05rem 0.4rem; border: 1px dashed var(--t-card-border); border-radius: 0.35rem; font-size: 0.8125em; font-weight: 600; color: var(--t-accent); white-space: normal; }
 .problem__fix { margin-top: var(--space-2); padding-top: var(--space-3); border-top: 1px solid var(--t-line); color: var(--color-text) !important; }
@@ -414,3 +413,10 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .problem .source-note a { color: var(--t-accent); text-decoration: underline; }
 
 .problem .problem__figure { font-family: var(--font-heading, inherit); font-size: 2rem; line-height: 1.1; color: var(--t-accent); }
+
+/* Photo divider: library photo behind a section, faded out at top and bottom so it reads as a band, not a box */
+.photo-fade { position: relative; isolation: isolate; }
+.photo-fade::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--fade-photo) center / cover no-repeat; opacity: 0.3; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%); }
+:root[data-theme="light"] .photo-fade::before { opacity: 0.18; }
+
+#why-bids-go-wrong { --fade-photo: url("../assets/img/product-security-background.webp"); }

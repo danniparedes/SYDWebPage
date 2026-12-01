@@ -132,7 +132,7 @@ require SITE_ROOT . '/partials/head.php';
     </section>
 
     <!-- 02b Problem — three costly surprises, each: the problem, then what SYD does about it -->
-    <section class="section band--tight" id="why-bids-go-wrong" aria-labelledby="problem-title">
+    <section class="section band--tight photo-fade" id="why-bids-go-wrong" aria-labelledby="problem-title">
       <div class="column stack stack--loose">
         <header class="section-head section-head--center">
           <p class="eyebrow">The problem</p>
@@ -141,7 +141,6 @@ require SITE_ROOT . '/partials/head.php';
         </header>
         <ol class="grid grid--3 problems">
           <li class="card problem">
-            <p class="problem__num" aria-hidden="true">1</p>
             <p class="label">Thousands spent per bid</p>
             <p class="problem__figure">$30K–$90K</p>
             <p>is the estimated cost to prepare a complex, stand-alone federal proposal for a $3M contract, using proposal consultancy OCI’s cost guideline (1–3% of contract value). Across industries, Loopio’s survey found teams spend 33 hours per RFP response on average.</p>
@@ -149,7 +148,6 @@ require SITE_ROOT . '/partials/head.php';
             <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
           </li>
           <li class="card problem">
-            <p class="problem__num" aria-hidden="true">2</p>
             <p class="label">Eligibility can cost you the bid</p>
             <p class="problem__figure">38%</p>
             <p>of defense contractors surveyed by Kiteworks reported losing work or being disqualified over a CMMC Level 2 requirement in the prior year.</p>
@@ -157,7 +155,6 @@ require SITE_ROOT . '/partials/head.php';
             <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
           </li>
           <li class="card problem">
-            <p class="problem__num" aria-hidden="true">3</p>
             <p class="label">“Ready” until review</p>
             <p class="problem__figure">29% · 96%</p>
             <p>29% of defense contractors surveyed by Kiteworks had both a current SPRS submission and a FedRAMP-authorized platform. 96% were confident their self-reported SPRS score would hold up under review.</p>
