@@ -22,7 +22,7 @@
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('syd-theme') === 'light' ? 'light' : 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
 
   <!-- Switches come from config/site.php; js/features.js hides what is off before the page is drawn. -->
-    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"proof":false,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
+    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"proof":true,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
   <script src="js/features.js?v=1795824979"></script>
 <style>
 /* ==========================================================================
@@ -3271,6 +3271,21 @@ GROUP</span></a>
     <!-- 06 Proof — hidden until SYD has real customers. Switch on with features.proof in config/site.php.
          Only approved, real content goes here: customer logos, testimonials, measurable results, case studies, security credentials.
          Nothing is invented. Replace each TODO with approved copy first. -->
+        <section class="section" id="proof" aria-labelledby="proof-title">
+      <div class="column stack">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Proof</p>
+          <h2 id="proof-title">[Headline pending]</h2>
+          <p class="section-head__text">Review placeholder: nothing below is real customer content yet.</p>
+        </header>
+        <!-- Each slot waits for approved, real content with written permission. Nothing is invented. -->
+        <ul class="grid grid--3 proof-slots">
+          <li class="card"><p class="label">Customer logos</p><p>[Placeholder: logo bar, pending customers]</p></li>
+          <li class="card"><p class="label">Testimonials</p><p>[Placeholder: customer quote, name, role and company, pending written permission]</p></li>
+          <li class="card"><p class="label">Results and case studies</p><p>[Placeholder: measurable results, each with a source]</p></li>
+        </ul>
+      </div>
+    </section>
     
     <!-- 07 Conversion — closing band -->
     <section class="section cta-band" id="contact" aria-labelledby="cta-title">
@@ -3992,7 +4007,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="27d6b477b6bec72ace92ec8d78ef72274d967dcda35cdac371ebb6d54a1c3953">
+            <input type="hidden" name="csrf_token" value="c169580138c851f67e38541a15c6a1ec4793fc606872b5469ee1134141d849ab">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>

@@ -296,11 +296,15 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <header class="section-head section-head--center">
           <p class="eyebrow">Proof</p>
-          <h2 id="proof-title">TODO: approved headline</h2>
+          <h2 id="proof-title">[Headline pending]</h2>
+          <p class="section-head__text">Review placeholder: nothing below is real customer content yet.</p>
         </header>
-        <!-- TODO: customer logo bar -->
-        <!-- TODO: customer testimonials (name, role, company, written permission) -->
-        <!-- TODO: measurable results and case studies, each with a source -->
+        <!-- Each slot waits for approved, real content with written permission. Nothing is invented. -->
+        <ul class="grid grid--3 proof-slots">
+          <li class="card"><p class="label">Customer logos</p><p>[Placeholder: logo bar, pending customers]</p></li>
+          <li class="card"><p class="label">Testimonials</p><p>[Placeholder: customer quote, name, role and company, pending written permission]</p></li>
+          <li class="card"><p class="label">Results and case studies</p><p>[Placeholder: measurable results, each with a source]</p></li>
+        </ul>
       </div>
     </section>
     <?php endif; ?>
