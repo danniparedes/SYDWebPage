@@ -43,7 +43,7 @@ Pages use `index.php?p=<name>`. Names: `index`, `product`, `ai-ceo`, `about`, `c
 ## Open items (do not ship until resolved)
 - `[NUMBER NEEDED — source required]` placeholders: one on Product, one on About (Home has none now). No unsourced figures allowed.
 - Leadership names and titles on About were read from the PDF image and are unverified (Yale Tankus, Diego Alvarez, Sergio Marin). Daniel must confirm.
-- Leader and expert portraits are placeholders; LinkedIn links are `#`.
+- LinkedIn links are `#`.
 - "Watch product overview" has no video.
 - "Send us your résumé", "Apply now" and every "Book a demo" go to Contact. HubSpot or inbox routing pending.
 - Contact form handler: set the real inbox in `config/site.local.php` (mail driver is `log`).
@@ -71,4 +71,4 @@ Every figure is `[NUMBER NEEDED — source required]` (Home stat band, "Why bids
 
 ## Digital Experts (2026-11-30)
 All expert content lives in `config/experts.php` (name, traits, quote, tagline, 3 cards, example question, portrait). One template, `partials/expert-profile.php`, renders every `pages/ai-*.php`. The Product page tabs reads the same file. Add an expert: add an entry, copy a small `pages/ai-*.php`, add it to `build_preview.py`.
-Name, traits and quote are from SYD; taglines, cards and example questions are DRAFT until SYD confirms. Only the AI CEO has a portrait.
+Name, traits and quote are from SYD; taglines, cards and example questions are DRAFT until SYD confirms. All six experts have portraits (AI-generated, 900 x 681 webp); SYD approval pending.

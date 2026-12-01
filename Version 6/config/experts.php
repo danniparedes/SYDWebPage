@@ -2,7 +2,7 @@
 /* DIGITAL EXPERTS — one entry per expert. Feeds the Product accordion, the profile pages and the footer links.
    Name, traits and quote come from SYD (2026-11-30). Taglines, the three "help you review" cards and the example
    questions are DRAFT copy, written from the Product page capability wording: SYD to confirm each one.
-   Portraits: only the AI CEO has one so far. A null portrait shows a placeholder tile. */
+   Portraits: one per expert (900 x 681 webp). A null portrait shows a placeholder tile. */
 return [
     'ai-ceo' => [
         'name'     => 'AI CEO',
@@ -24,7 +24,7 @@ return [
         'traits'   => 'Curious, selective',
         'quote'    => 'I find opportunities that fit your business and bring the strongest matches forward for review.',
         'tagline'  => 'Find the opportunities that fit.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-opportunity-scout-portrait.webp',
         'cards'    => [
             ['Matched to your company',  'Compare SAM.gov opportunities with your Company DNA.'],
             ['Filtered to your market',  'Narrow results by NAICS code and set-aside.'],
@@ -38,7 +38,7 @@ return [
         'traits'   => 'Analytical, candid',
         'quote'    => 'I assess eligibility, competitive fit, and team capacity so you can see what makes a pursuit worth considering.',
         'tagline'  => 'See what makes a pursuit worth considering.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-capture-analyst-portrait.webp',
         'cards'    => [
             ['Eligibility',        'Review contractor eligibility and qualification gaps before you commit.'],
             ['Competitive fit',    'Look at competitor and incumbent analysis next to your own differentiators.'],
@@ -52,7 +52,7 @@ return [
         'traits'   => 'Organized, exacting',
         'quote'    => 'I connect solicitation requirements to your responses and supporting evidence, and flag changes before submission.',
         'tagline'  => 'Keep requirements, responses and evidence connected.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-proposal-manager-portrait.webp',
         'cards'    => [
             ['Requirements mapped',  'Connect solicitation requirements to your responses.'],
             ['Evidence linked',      'Tie proposal statements to supporting company evidence.'],
@@ -66,7 +66,7 @@ return [
         'traits'   => 'Precise, practical',
         'quote'    => 'I organize rates, costs, and pricing assumptions so your team can explain how the bid was priced.',
         'tagline'  => 'Explain how the bid was priced.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-pricing-contracts-specialist-portrait.webp',
         'cards'    => [
             ['Rates and costs organized',  'Keep rates, costs and pricing assumptions in one place.'],
             ['Assumptions documented',     'Record the scenarios and contingencies behind the price.'],
@@ -80,7 +80,7 @@ return [
         'traits'   => 'Steady, proactive',
         'quote'    => 'I carry proposal commitments into delivery and flag schedule, scope, or cost changes early.',
         'tagline'  => 'Carry commitments into delivery.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-project-manager-portrait.webp',
         'cards'    => [
             ['Commitments carried forward',  'Bring proposal commitments into delivery planning.'],
             ['Schedule watched',             'Flag schedule changes early.'],
