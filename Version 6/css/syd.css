@@ -248,7 +248,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .safeguard h3 { font-size: var(--text-base); }
 .safeguard p { font-size: var(--text-sm); color: var(--color-text-muted); max-width: 20rem; }
 
-.photo-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/product-security-background.webp") center / cover no-repeat; }
+.photo-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/about-banner-background.webp") center / cover no-repeat; }
 .photo-band ul { padding: 0; list-style: none; }
 .photo-band .card { background: var(--t-card); }
 
