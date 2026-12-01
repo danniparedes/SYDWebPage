@@ -1,5 +1,5 @@
 <?php
-/* HEADER — skip link + site header: logo | menu | search, theme toggle, Book a demo.
+/* HEADER — skip link + site header: logo | menu | theme toggle, Book a demo.
    Menu, logo and company details come from config/site.php. */
 $current = $page['id'] ?? '';
 $sprite  = asset('assets/icons/sprite.svg');
@@ -19,8 +19,6 @@ $sprite  = asset('assets/icons/sprite.svg');
       </nav>
 
       <div class="header-actions">
-        <!-- TODO: Search is in the design but not built; the link goes nowhere until a search page exists -->
-        <a class="header-search" href="#">Search</a>
         <button class="theme-toggle" type="button" data-js="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
           <svg class="theme-toggle__icon theme-toggle__icon--sun icon" aria-hidden="true"><use href="<?= e($sprite) ?>#icon-sun"></use></svg>
           <svg class="theme-toggle__icon theme-toggle__icon--moon icon" aria-hidden="true"><use href="<?= e($sprite) ?>#icon-moon"></use></svg>

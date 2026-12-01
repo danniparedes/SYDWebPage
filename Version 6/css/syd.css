@@ -22,7 +22,7 @@ a:hover { color: var(--color-text); }
 
 /* ==========================================================================
    1. HEADER AND MENU
-   Markup : partials/header.php — logo | menu | search, theme toggle, Book a demo
+   Markup : partials/header.php — logo | menu | theme toggle, Book a demo
    ========================================================================== */
 .section.section--header {
   --section-padding-block: 0.6rem;
@@ -44,8 +44,6 @@ html[data-theme="light"] .logo__img--light { display: block; }
 .section--header .nav__link[aria-current="page"],
 .section--header .nav__link[aria-current="true"] { color: var(--t-accent); }
 .header-actions { display: flex; align-items: center; gap: var(--space-3); }
-.header-search { font-size: var(--text-sm); font-weight: 600; color: var(--color-text); text-decoration: none; }
-.header-search:hover { color: var(--t-accent); }
 .theme-toggle { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; padding: 0; border: 1px solid var(--t-line); border-radius: 50%; background: transparent; color: var(--t-accent); cursor: pointer; }
 .theme-toggle:hover { border-color: var(--t-accent); }
 .theme-toggle__icon { width: 1.1rem; height: 1.1rem; }
@@ -57,7 +55,6 @@ html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
   .section--header .column { gap: var(--space-2); }
   .header-actions { order: 1; gap: var(--space-2); }
   .section--header .nav { order: 2; }
-  .header-search { display: none; }
   .js .nav__toggle { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.1rem; border: 1px solid var(--t-line); border-radius: var(--radius-pill); background: var(--t-card); color: var(--color-text); font-weight: 600; font-size: var(--text-sm); }
   .js .nav__toggle::after { content: ""; width: 0.8rem; height: 0.6rem; background: linear-gradient(currentColor, currentColor) 0 0 / 100% 2px no-repeat, linear-gradient(currentColor, currentColor) 0 50% / 100% 2px no-repeat, linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; }
   .js .nav__list { position: absolute; left: 0; right: 0; top: 100%; padding: var(--space-4) 1.375rem; background: var(--color-bg); border-bottom: 1px solid var(--t-line); }

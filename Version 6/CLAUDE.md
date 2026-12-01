@@ -35,7 +35,7 @@ Pages use `index.php?p=<name>`. Names: `index`, `product`, `ai-ceo`, `about`, `c
 - Home restructured to the new layout (hero capture, benefits, how it works, who it's for, outcomes, difference, technology, CTA).
 - Product (hero video, Company DNA panel, 7-tab capability section, AI CEO teaser, verification, security, proposal output, CTA).
 - AI CEO, About, Careers, AI Engineer.
-- Header (team layout): logo, menu (Products, Company [About, Careers], Contact), Search link, theme toggle, "Book a demo". Search is a dead link (`href="#"`): no search built.
+- Header (team layout): logo, menu (Home, Products, Company [About, Careers], Contact), theme toggle, "Book a demo". No search (removed by Daniel 2026-11-30).
 - Contact page: "Let's talk." plus a card form (first/last name, work email, company, topic, message). Topic options are invented: confirm.
 - Footer (own design, themed; the PDFs show a simpler one): brand + tagline + "Book a demo", Product and Company columns, legal line. Address block shows only when `config/site.php` has real values (no `[bracket]` text).
 - Multi-page preview artifact (hash router) rebuilt after each change.
