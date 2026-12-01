@@ -59,24 +59,28 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- Stat band — three business results; every figure is a placeholder until sourced -->
-    <section class="section band--tight" id="results" aria-label="Business results">
+    <!-- Stat band — three industry benchmarks, each with a linked primary source (checked 2026-11-30).
+         These are benchmarks, not SYD results: SYD's own avoided-spend, extra-RFP and turnaround figures stay unpublished until validated. -->
+    <section class="section band--tight" id="results" aria-label="Industry benchmarks">
       <div class="column stack">
         <div class="stat-band">
           <article class="stat">
             <p class="stat__label">Spend less</p>
-            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
-            <p>avoided spend by not chasing pursuits you can’t win</p>
+            <p class="stat__figure">1–3% of contract value</p>
+            <p>Proposal consultancy OCI’s rule of thumb for what a complex, stand-alone bid costs to prepare. Bids you can’t win are spend you can avoid.</p>
+            <p class="source-note">Industry benchmark. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI estimate</a>, checked 2026-11-30.</p>
           </article>
           <article class="stat">
             <p class="stat__label">Bid more</p>
-            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
-            <p>more RFPs with the same team</p>
+            <p class="stat__figure">10 more RFPs per year</p>
+            <p>Loopio reports that teams using RFP software submit 10 more RFPs per year than the survey average (176 vs. 166).</p>
+            <p class="source-note">Industry benchmark for RFP software, not an SYD result. <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio 2026 survey</a>, checked 2026-11-30.</p>
           </article>
           <article class="stat">
             <p class="stat__label">Win faster</p>
-            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
-            <p>faster proposal development</p>
+            <p class="stat__figure">33 hours per RFP response</p>
+            <p>Loopio reports the average time teams spend on a single RFP response. Faster proposal development starts from this baseline.</p>
+            <p class="source-note">Industry benchmark, not an SYD result. <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio 2026 survey</a>, checked 2026-11-30.</p>
           </article>
         </div>
       </div>
