@@ -93,6 +93,7 @@ return [
     /* ---- Switches: true = show, false = hide (same names as data-feature in the HTML) ---- */
     'features' => [
         'chatBubble'         => false,
+        'proof'              => false,   // Home proof section: switch on once real customers give approved reviews
         'form.aboutYou'      => true,
         'form.request'       => true,
         'form.details'       => true,

@@ -288,8 +288,22 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- 06 Proof — wireframe has notes only (logo bar, testimonials, measurable results, case studies, security credentials).
-         TODO: add this section once SYD supplies verified proof; nothing is invented here. -->
+    <!-- 06 Proof — hidden until SYD has real customers. Switch on with features.proof in config/site.php.
+         Only approved, real content goes here: customer logos, testimonials, measurable results, case studies, security credentials.
+         Nothing is invented. Replace each TODO with approved copy first. -->
+    <?php if (!empty(config('features', [])['proof'])): ?>
+    <section class="section" id="proof" aria-labelledby="proof-title">
+      <div class="column stack">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Proof</p>
+          <h2 id="proof-title">TODO: approved headline</h2>
+        </header>
+        <!-- TODO: customer logo bar -->
+        <!-- TODO: customer testimonials (name, role, company, written permission) -->
+        <!-- TODO: measurable results and case studies, each with a source -->
+      </div>
+    </section>
+    <?php endif; ?>
 
     <!-- 07 Conversion — closing band -->
     <section class="section cta-band" id="contact" aria-labelledby="cta-title">

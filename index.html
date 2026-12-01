@@ -22,7 +22,7 @@
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('syd-theme') === 'light' ? 'light' : 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
 
   <!-- Switches come from config/site.php; js/features.js hides what is off before the page is drawn. -->
-    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
+    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"proof":false,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
   <script src="js/features.js?v=1795824979"></script>
 <style>
 /* ==========================================================================
@@ -3268,9 +3268,10 @@ GROUP</span></a>
       </div>
     </section>
 
-    <!-- 06 Proof — wireframe has notes only (logo bar, testimonials, measurable results, case studies, security credentials).
-         TODO: add this section once SYD supplies verified proof; nothing is invented here. -->
-
+    <!-- 06 Proof — hidden until SYD has real customers. Switch on with features.proof in config/site.php.
+         Only approved, real content goes here: customer logos, testimonials, measurable results, case studies, security credentials.
+         Nothing is invented. Replace each TODO with approved copy first. -->
+    
     <!-- 07 Conversion — closing band -->
     <section class="section cta-band" id="contact" aria-labelledby="cta-title">
       <div class="column">
@@ -3991,7 +3992,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="35df64e91563a99696321cdcfd8d61127627fdfb745e4b491cb89bdaf9fade7e">
+            <input type="hidden" name="csrf_token" value="27d6b477b6bec72ace92ec8d78ef72274d967dcda35cdac371ebb6d54a1c3953">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
