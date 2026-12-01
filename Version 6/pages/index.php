@@ -256,33 +256,41 @@ require SITE_ROOT . '/partials/head.php';
           <p class="eyebrow">How it works</p>
           <h2 id="process-title">From opportunity to proposal. One connected process.</h2>
         </header>
-        <div class="split split--top">
-          <ol class="flow">
-            <li class="flow__item flow__item--active">
-              <h3>Discover and qualify opportunities</h3>
+        <!-- Tabs: reuses the capability-tabs behavior (js/main.js, data-js="cap-tabs") -->
+        <div class="steps" data-js="cap-tabs">
+          <div class="steps__list" role="tablist" aria-label="From opportunity to proposal" aria-orientation="vertical">
+            <button class="steps__tab" type="button" role="tab" id="step-tab-1" aria-controls="step-panel-1" aria-selected="true" data-js="cap-tab">Discover and qualify opportunities</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-2" aria-controls="step-panel-2" aria-selected="false" data-js="cap-tab">Analyze RFP requirements and develop strategy</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-3" aria-controls="step-panel-3" aria-selected="false" data-js="cap-tab">Develop pricing and evidence-backed proposals</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-4" aria-controls="step-panel-4" aria-selected="false" data-js="cap-tab">Verify compliance and review</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-5" aria-controls="step-panel-5" aria-selected="false" data-js="cap-tab">Build company intelligence</button>
+          </div>
+          <div class="steps__stage">
+            <div class="steps__panel" role="tabpanel" id="step-panel-1" aria-labelledby="step-tab-1" data-js="cap-panel">
+              <p class="steps__count">Step 1 of 5</p>
               <p>Finds and qualifies opportunities against company-specific capabilities and delivery capacity.</p>
-            </li>
-            <li class="flow__item">
-              <h3>Analyze RFP requirements and develop strategy</h3>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-2" aria-labelledby="step-tab-2" data-js="cap-panel">
+              <p class="steps__count">Step 2 of 5</p>
               <p>Understands solicitation requirements in relation to your company DNA, while identifying gaps and developing strategy.</p>
-            </li>
-            <li class="flow__item">
-              <h3>Develop pricing and evidence-backed proposals</h3>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-3" aria-labelledby="step-tab-3" data-js="cap-panel">
+              <p class="steps__count">Step 3 of 5</p>
               <p>Brings specialized AI expertise and company insight to build strategy, technical response, staffing and pricing to construct a competitive proposal.</p>
-            </li>
-            <li class="flow__item">
-              <h3>Verify compliance and review</h3>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-4" aria-labelledby="step-tab-4" data-js="cap-panel">
+              <p class="steps__count">Step 4 of 5</p>
               <p>Checks proposal content against requirements, supporting evidence with human approval before release.</p>
-            </li>
-            <li class="flow__item">
-              <h3>Build company intelligence</h3>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" data-js="cap-panel">
+              <p class="steps__count">Step 5 of 5</p>
               <p>Builds and retains company knowledge from approved information, validated feedback and contract wins for continuous improvement.</p>
-            </li>
-          </ol>
-          <figure class="capture">
-            <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>"
-                 alt="SYD product screen: mission control with expert panels" width="1195" height="671" loading="lazy">
-          </figure>
+            </div>
+            <figure class="capture">
+              <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>"
+                   alt="SYD product screen: mission control with expert panels" width="1195" height="671" loading="lazy">
+            </figure>
+          </div>
         </div>
         <p><a class="btn btn--outline" href="<?= e(url('about')) ?>">Learn more about SYD</a></p>
       </div>
