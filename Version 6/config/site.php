@@ -81,6 +81,7 @@ return [
           Order: the visitor's journey (Home first). The Library group is A to Z: keep it that way.
           'footer' => false keeps an item out of the footer sitemap. ---- */
     'menu' => [
+        ['label' => 'Home',     'href' => 'index'],
         ['label' => 'Products', 'href' => 'product'],
         ['label' => 'Company',  'href' => 'about', 'children' => [
             ['label' => 'About',   'href' => 'about'],
