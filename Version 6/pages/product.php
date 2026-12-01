@@ -212,32 +212,43 @@ require SITE_ROOT . '/partials/head.php';
             <p>Each Digital Expert shares relevant findings and builds on the work of others, reducing duplication and maintaining consistency. Access the complete bid development team while retaining control over critical work and decisions.</p>
           </div>
         </div>
-        <!-- Meet the Digital Experts — accordion (native <details>, one open at a time, works without JavaScript).
-             Content comes from config/experts.php. -->
-        <div class="expert-accordion" id="meet-the-experts">
-          <h3 class="expert-accordion__title">Meet the Digital Experts</h3>
-          <?php $experts = require SITE_ROOT . '/config/experts.php'; $first = true; ?>
-          <?php foreach ($experts as $expertKey => $expert): ?>
-          <details class="expert-item" name="digital-experts"<?= $first ? ' open' : '' ?>>
-            <summary class="expert-item__summary">
+        <!-- Meet the Digital Experts — tabs (reuses the tab behavior in js/main.js, data-js="cap-tabs";
+             without JavaScript every profile card shows one after another). Content comes from config/experts.php. -->
+        <div class="expert-tabs" id="meet-the-experts" data-js="cap-tabs">
+          <h3 class="expert-tabs__title">Meet the Digital Experts</h3>
+          <?php $experts = require SITE_ROOT . '/config/experts.php'; ?>
+          <div class="expert-tabs__list" role="tablist" aria-label="Digital Experts" aria-orientation="vertical">
+            <?php foreach ($experts as $expertKey => $expert): ?>
+            <button class="expert-tabs__tab" type="button" role="tab" id="expert-tab-<?= e($expertKey) ?>" aria-controls="expert-panel-<?= e($expertKey) ?>" aria-selected="false" data-js="cap-tab">
               <?php if (!empty($expert['portrait'])): ?>
-              <img class="expert-item__img" src="<?= e(asset($expert['portrait'])) ?>" alt="" width="64" height="64" loading="lazy">
+              <img class="expert-tabs__img" src="<?= e(asset($expert['portrait'])) ?>" alt="" width="64" height="64" loading="lazy">
               <?php else: ?>
               <!-- TODO: replace the placeholder tile with the approved portrait -->
-              <span class="expert-item__img expert-item__img--placeholder" aria-hidden="true"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+              <span class="expert-tabs__img expert-tabs__img--placeholder" aria-hidden="true"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
               <?php endif; ?>
-              <span class="expert-item__name">
+              <span class="expert-tabs__name">
                 <strong><?= e($expert['name']) ?></strong>
                 <span><?= e($expert['traits'] !== '' ? $expert['traits'] : $expert['role']) ?></span>
               </span>
-              <svg class="icon icon--small expert-item__chevron" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-arrow-right"></use></svg>
-            </summary>
-            <div class="expert-item__body stack">
-              <p class="expert-item__quote">“<?= e($expert['quote']) ?>”</p>
+            </button>
+            <?php endforeach; ?>
+          </div>
+          <div class="expert-tabs__panels">
+            <?php foreach ($experts as $expertKey => $expert): ?>
+            <div class="expert-tabs__panel stack" role="tabpanel" id="expert-panel-<?= e($expertKey) ?>" aria-labelledby="expert-tab-<?= e($expertKey) ?>" data-js="cap-panel">
+              <?php if (!empty($expert['portrait'])): ?>
+              <img class="expert-tabs__portrait" src="<?= e(asset($expert['portrait'])) ?>" alt="Portrait of <?= e($expert['name']) ?>" width="640" height="640" loading="lazy">
+              <?php else: ?>
+              <!-- TODO: replace the placeholder tile with the approved portrait -->
+              <span class="expert-tabs__portrait expert-tabs__portrait--placeholder" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+              <?php endif; ?>
+              <h4><?= e($expert['name']) ?></h4>
+              <p class="expert-tabs__role"><?= e($expert['role']) ?></p>
+              <p class="expert-tabs__quote">“<?= e($expert['quote']) ?>”</p>
               <p><a class="btn btn--blue btn--small" href="<?= e(url($expertKey)) ?>">View <?= e($expert['name']) ?> profile <svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-arrow-right"></use></svg></a></p>
             </div>
-          </details>
-          <?php $first = false; endforeach; ?>
+            <?php endforeach; ?>
+          </div>
         </div>
       </div>
     </section>
