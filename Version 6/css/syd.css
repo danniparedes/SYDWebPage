@@ -420,3 +420,25 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 :root[data-theme="light"] .photo-fade::before { opacity: 0.18; }
 
 #why-bids-go-wrong { --fade-photo: url("../assets/img/product-security-background.webp"); }
+
+/* Expert profile page: placeholder tile while a portrait is pending */
+.expert-hero__placeholder { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--t-card-border); border-radius: var(--radius-lg); background: var(--t-card); color: var(--color-text-muted); }
+
+/* Digital Experts accordion (Product page) */
+.expert-accordion { display: grid; gap: var(--space-2); margin-top: var(--space-5); }
+.expert-accordion__title { font-size: var(--text-lg); margin-bottom: var(--space-1); }
+.expert-item { border: 1px solid var(--t-card-border); border-radius: var(--radius-lg); background: var(--t-card); }
+.expert-item[open] { border-color: var(--t-accent); }
+.expert-item__summary { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4); cursor: pointer; list-style: none; }
+.expert-item__summary::-webkit-details-marker { display: none; }
+.expert-item__img { flex: none; width: 3rem; height: 3rem; object-fit: cover; border-radius: 50%; }
+.expert-item__img--placeholder { display: grid; place-items: center; background: var(--color-bg); color: var(--color-text-muted); }
+.expert-item__name { display: grid; flex: 1; }
+.expert-item__name span { color: var(--color-text-muted); font-size: var(--text-sm); }
+.expert-item__chevron { flex: none; transition: transform 0.2s; }
+.expert-item[open] .expert-item__chevron { transform: rotate(90deg); }
+.expert-item__body { padding: 0 var(--space-4) var(--space-4) calc(var(--space-4) + 3rem + var(--space-3)); }
+.expert-item__quote { font-size: var(--text-base); }
+@media (max-width: 47.99em) { .expert-item__body { padding-left: var(--space-4); } }
+@media (prefers-reduced-motion: reduce) { .expert-item__chevron { transition: none; } }
+.expert-hero h1 { margin-inline: 0; text-align: left; }

@@ -8,7 +8,6 @@ $real = function ($v) { return $v !== '' && strpos((string) $v, '[') === false; 
 $cols = [
     'Product' => [
         ['Overview',          'product'],
-        ['AI CEO profile',    'ai-ceo'],
         ['Book a demo',       'contact'],
     ],
     'Company' => [

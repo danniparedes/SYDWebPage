@@ -68,3 +68,7 @@ Edit in the cloud container, check with Playwright screenshots, republish the pr
 ## Copy and section order (2026-11-30)
 Home, Product, About, Careers and AI Engineer copy and section order follow Louise's Canva wireframe. Layouts unchanged.
 Every figure is `[NUMBER NEEDED — source required]` (Home stat band, "Why bids go wrong", "faster" badges, expert count). Open: proof section on Home (no copy supplied), AI CEO teaser on Product (not in wireframe).
+
+## Digital Experts (2026-11-30)
+All expert content lives in `config/experts.php` (name, traits, quote, tagline, 3 cards, example question, portrait). One template, `partials/expert-profile.php`, renders every `pages/ai-*.php`. The Product page accordion reads the same file. Add an expert: add an entry, copy a small `pages/ai-*.php`, add it to `build_preview.py`.
+Name, traits and quote are from SYD; taglines, cards and example questions are DRAFT until SYD confirms. Only the AI CEO has a portrait.

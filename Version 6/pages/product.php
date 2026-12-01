@@ -190,7 +190,7 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- Interactive AI + Meet the Digital Expert — tint band: two product captures, then the AI CEO teaser -->
+    <!-- Interactive AI + Meet the Digital Experts — two product captures, then the expert accordion -->
     <section class="section" id="interactive-ai" aria-labelledby="interactive-title">
       <div class="column stack">
         <header class="section-head section-head--center">
@@ -213,15 +213,32 @@ require SITE_ROOT . '/partials/head.php';
             <p>Each Digital Expert shares relevant findings and builds on the work of others, reducing duplication and maintaining consistency. Access the complete bid development team while retaining control over critical work and decisions.</p>
           </div>
         </div>
-        <div class="expert-teaser">
-          <img class="expert-teaser__img" src="<?= e(asset('assets/img/product-ai-ceo-portrait.webp')) ?>"
-               alt="Portrait of the AI CEO Digital Expert" width="900" height="681" loading="lazy">
-          <div class="stack">
-            <p class="eyebrow">Digital Expert</p>
-            <h3>Meet the AI CEO</h3>
-            <p>Get to know the Digital Expert who helps you see the whole bid pipeline.</p>
-          </div>
-          <a class="btn btn--blue btn--small" href="<?= e(url('ai-ceo')) ?>">View AI CEO profile <svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-arrow-right"></use></svg></a>
+        <!-- Meet the Digital Experts — accordion (native <details>, one open at a time, works without JavaScript).
+             Content comes from config/experts.php. -->
+        <div class="expert-accordion" id="meet-the-experts">
+          <h3 class="expert-accordion__title">Meet the Digital Experts</h3>
+          <?php $experts = require SITE_ROOT . '/config/experts.php'; $first = true; ?>
+          <?php foreach ($experts as $expertKey => $expert): ?>
+          <details class="expert-item" name="digital-experts"<?= $first ? ' open' : '' ?>>
+            <summary class="expert-item__summary">
+              <?php if (!empty($expert['portrait'])): ?>
+              <img class="expert-item__img" src="<?= e(asset($expert['portrait'])) ?>" alt="" width="64" height="64" loading="lazy">
+              <?php else: ?>
+              <!-- TODO: replace the placeholder tile with the approved portrait -->
+              <span class="expert-item__img expert-item__img--placeholder" aria-hidden="true"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+              <?php endif; ?>
+              <span class="expert-item__name">
+                <strong><?= e($expert['name']) ?></strong>
+                <span><?= e($expert['traits'] !== '' ? $expert['traits'] : $expert['role']) ?></span>
+              </span>
+              <svg class="icon icon--small expert-item__chevron" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-arrow-right"></use></svg>
+            </summary>
+            <div class="expert-item__body stack">
+              <p class="expert-item__quote">“<?= e($expert['quote']) ?>”</p>
+              <p><a class="btn btn--blue btn--small" href="<?= e(url($expertKey)) ?>">View <?= e($expert['name']) ?> profile <svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-arrow-right"></use></svg></a></p>
+            </div>
+          </details>
+          <?php $first = false; endforeach; ?>
         </div>
       </div>
     </section>
