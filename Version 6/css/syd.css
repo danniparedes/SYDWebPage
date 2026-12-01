@@ -196,9 +196,10 @@ html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 .photo-cards p { color: var(--color-text-muted); font-size: var(--text-sm); }
 /* Copy-alignment blocks (2026-11-30): stat band, tag chips, source note, small label above a heading */
 .stat-band { display: grid; gap: var(--space-4); }
-.stat { display: grid; gap: var(--space-1); padding-top: var(--space-3); border-top: 1px solid var(--t-line); }
+.stat { display: grid; gap: var(--space-1); align-content: start; padding: var(--space-4); border: 1px solid var(--t-card-border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(6px); }
+:root[data-theme="light"] .stat { background: rgba(255, 255, 255, 0.7); }
 .stat__label { color: var(--t-eyebrow); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.stat__figure { font-size: 1.125rem; font-weight: 700; line-height: 1.4; }
+.stat__figure { font-size: 1.0625rem; font-weight: 700; line-height: 1.4; }
 .stat p:last-child { color: var(--color-text-muted); font-size: 0.9375rem; }
 .tags { display: flex; flex-wrap: wrap; gap: var(--space-1); padding: 0; margin-top: var(--space-1); list-style: none; }
 .tags li { padding: 0.15rem 0.7rem; border: 1px solid var(--t-card-border); border-radius: 999px; color: var(--t-accent); font-size: 0.75rem; font-weight: 600; }
@@ -394,3 +395,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 @media (min-width: 64em) {
   .cta-band--knob:not(.cta-band--center) .column { padding-right: 22rem; }
 }
+
+/* Home: more air between the benefits row and the stat cards */
+#benefits { padding-bottom: var(--space-6); }
+#results { padding-top: var(--space-3); }
