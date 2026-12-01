@@ -49,7 +49,7 @@ require SITE_ROOT . '/partials/head.php';
     </section>
 
     <!-- Approach cards — four principles in a two-by-two grid, white and navy cards alternating -->
-    <section class="section" id="approach" aria-labelledby="approach-title">
+    <section class="section photo-fade" id="approach" aria-labelledby="approach-title">
       <div class="column stack">
         <header class="section-head section-head--center">
           <p class="eyebrow">Intelligence you can trust</p>

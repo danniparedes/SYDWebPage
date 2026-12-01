@@ -445,3 +445,5 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 
 /* Leadership photo: same square frame as the placeholder tile */
 .leader__portrait--photo { object-fit: cover; padding: 0; }
+
+#approach { --fade-photo: url("../assets/img/about-story-background.webp"); }
