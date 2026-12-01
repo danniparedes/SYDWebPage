@@ -107,41 +107,57 @@ require SITE_ROOT . '/partials/head.php';
           <img class="photo" src="<?= e(asset('assets/img/about-story-foreground.webp')) ?>"
                alt="Colleagues pointing at building plans on a table" width="1376" height="768" loading="lazy">
         </div>
-        <div class="cols">
-          <article class="col">
+        <ul class="grid grid--3">
+          <li class="card">
+            <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-target"></use></svg></span>
             <h3>Prime contractors</h3>
             <p>Qualify pursuits and keep capture, technical, staffing and pricing teams aligned.</p>
-          </article>
-          <article class="col">
+          </li>
+          <li class="card">
+            <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-history"></use></svg></span>
             <h3>Subcontractors</h3>
             <p>Assess fit, demonstrate past performance and support prime submissions with evidence.</p>
-          </article>
-          <article class="col">
+          </li>
+          <li class="card">
+            <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-layers"></use></svg></span>
             <h3>Small and mid-sized firms</h3>
             <p>Get coordinated bid expertise without a full capture team, and reuse what your company already knows.</p>
-          </article>
-        </div>
-        <header class="section-head">
-          <h2>Why bids go wrong</h2>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02b Problem — three costly surprises, each: the problem, then what SYD does about it -->
+    <section class="section band--tight" id="why-bids-go-wrong" aria-labelledby="problem-title">
+      <div class="column stack stack--loose">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-title">Why bids go wrong</h2>
           <p class="section-head__text">Three costly surprises that hit after you’ve already spent the money.</p>
         </header>
-        <div class="cols">
-          <article class="col">
+        <ol class="grid grid--3 problems">
+          <li class="card problem">
+            <p class="problem__num" aria-hidden="true">1</p>
             <p class="label">Thousands spent per bid</p>
-            <h3>[NUMBER NEEDED — source required]</h3>
-            <p>What a federal proposal typically costs on a [NUMBER NEEDED — source required] bid, about [NUMBER NEEDED — source required] team hours. SYD qualifies the opportunity before you commit the budget.</p>
-          </article>
-          <article class="col">
+            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
+            <p>What a federal proposal typically costs on a <span class="ph">[NUMBER NEEDED — source required]</span> bid, about <span class="ph">[NUMBER NEEDED — source required]</span> team hours.</p>
+            <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
+          </li>
+          <li class="card problem">
+            <p class="problem__num" aria-hidden="true">2</p>
             <p class="label">Rejected after you’ve paid</p>
-            <h3>[NUMBER NEEDED — source required]</h3>
-            <p>of defense contractors have lost or been disqualified over a CMMC Level 2 requirement. SYD surfaces eligibility gaps before you bid.</p>
-          </article>
-          <article class="col">
+            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
+            <p>of defense contractors have lost or been disqualified over a CMMC Level 2 requirement.</p>
+            <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
+          </li>
+          <li class="card problem">
+            <p class="problem__num" aria-hidden="true">3</p>
             <p class="label">“Ready” until review</p>
-            <h3>[NUMBER NEEDED — source required]</h3>
-            <p>of defense contractors can evidence their SPRS score, though [NUMBER NEEDED — source required] are confident it would survive review. SYD checks eligibility against your documented evidence, not assumptions.</p>
-          </article>
-        </div>
+            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
+            <p>of defense contractors can evidence their SPRS score, though <span class="ph">[NUMBER NEEDED — source required]</span> are confident it would survive review.</p>
+            <p class="problem__fix"><strong>SYD</strong> checks eligibility against your documented evidence, not assumptions.</p>
+          </li>
+        </ol>
         <!-- Sources named in the wireframe; verify each against the primary source before any figure goes live -->
         <p class="source-note">Sources (to verify before figures are published): SBA federal contracting guidance; Kiteworks 2026 survey of 273 defense contractors.</p>
       </div>
