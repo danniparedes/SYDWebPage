@@ -21,7 +21,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="hero__text">
           <p class="eyebrow">AI for government contracting</p>
-          <h1 id="hero-title">Find the right opportunities.<br> Bid smarter. Win more contracts.</h1>
+          <h1 id="hero-title">Find the right opportunities.<br> <span class="hero__soft-break">Bid smarter.</span> Win more contracts.</h1>
           <p class="lead">SYD brings opportunity discovery, bid qualification, capture strategy, and proposal development into one workflow.</p>
           <p class="hero__actions">
             <a class="btn btn--primary" href="<?= e(url('contact')) ?>">Book a demo</a>

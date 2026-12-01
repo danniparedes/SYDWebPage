@@ -274,7 +274,8 @@ html[data-theme="dark"] {
   --t-line:        rgba(196, 212, 232, 0.22);   /* hairline dividers */
   --t-accent:      #eff02a;                 /* eyebrows, active menu item, links */
   --t-header-bg:   rgba(11, 25, 44, 0.78);
-  --t-hero-wash:   linear-gradient(rgba(11, 25, 44, 0.8), var(--color-bg) 96%);
+  --t-eyebrow:     #7aa7ff;
+  --t-hero-wash:   linear-gradient(rgba(11, 25, 44, 0.3), var(--color-bg) 96%);
   --t-input-bg:    #0b192c;
   --t-frame:       rgba(196, 212, 232, 0.35);   /* border around product screens */
   --t-photo-wash:  rgba(11, 25, 44, 0.72);      /* overlay on photo bands */
@@ -293,7 +294,8 @@ html[data-theme="light"] {
   --t-line:        #d6deec;
   --t-accent:      #2563eb;
   --t-header-bg:   rgba(248, 249, 253, 0.85);
-  --t-hero-wash:   linear-gradient(rgba(240, 246, 255, 0.78), var(--color-bg) 96%);
+  --t-eyebrow:     #2563eb;
+  --t-hero-wash:   linear-gradient(rgba(240, 246, 255, 0.6), var(--color-bg) 96%);
   --t-input-bg:    #ffffff;
   --t-frame:       #ffffff;
   --t-photo-wash:  rgba(236, 243, 255, 0.78);
@@ -2545,8 +2547,8 @@ a.row__link:hover .row__title { color: var(--color-primary); }
 /* ---- Page frame ---- */
 html { background: var(--color-bg); }
 body { background: var(--color-bg); color: var(--color-text); }
-.column { max-width: 80rem; }
-.section { --section-padding-block: 3.5rem; }
+.column { max-width: 80rem; --column-padding-inline: 1.375rem; }
+.section { --section-padding-block: 2.25rem; }
 h1, h2, h3 { font-family: var(--font-heading); }
 a { color: var(--t-accent); }
 a:hover { color: var(--color-text); }
@@ -2557,7 +2559,7 @@ a:hover { color: var(--color-text); }
    Markup : partials/header.php — logo | menu | search, theme toggle, Book a demo
    ========================================================================== */
 .section.section--header {
-  --section-padding-block: var(--space-3);
+  --section-padding-block: 0.6rem;
   position: sticky; top: 0; z-index: var(--z-dropdown);
   background: var(--t-header-bg);
   -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
@@ -2578,15 +2580,26 @@ html[data-theme="light"] .logo__img--light { display: block; }
 .header-actions { display: flex; align-items: center; gap: var(--space-3); }
 .header-search { font-size: var(--text-sm); font-weight: 600; color: var(--color-text); text-decoration: none; }
 .header-search:hover { color: var(--t-accent); }
-.theme-toggle { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border: 1px solid var(--t-line); border-radius: 50%; background: transparent; color: var(--color-text); cursor: pointer; }
+.theme-toggle { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; padding: 0; border: 1px solid var(--t-line); border-radius: 50%; background: transparent; color: var(--t-accent); cursor: pointer; }
 .theme-toggle:hover { border-color: var(--t-accent); }
 .theme-toggle__icon { width: 1.1rem; height: 1.1rem; }
 .theme-toggle__icon--moon { display: none; }
 html[data-theme="light"] .theme-toggle__icon--sun { display: none; }
 html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
-@media (max-width: 47.99em) {
+/* Below 60em the menu hides behind a pill button (design: tablet and phone). Order: logo, toggle, Book a demo, Menu. */
+@media (max-width: 59.99em) {
+  .section--header .column { gap: var(--space-2); }
+  .header-actions { order: 1; gap: var(--space-2); }
+  .section--header .nav { order: 2; }
   .header-search { display: none; }
-  .logo__tag { display: none; }
+  .js .nav__toggle { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.1rem; border: 1px solid var(--t-line); border-radius: var(--radius-pill); background: var(--t-card); color: var(--color-text); font-weight: 600; font-size: var(--text-sm); }
+  .js .nav__toggle::after { content: ""; width: 0.8rem; height: 0.6rem; background: linear-gradient(currentColor, currentColor) 0 0 / 100% 2px no-repeat, linear-gradient(currentColor, currentColor) 0 50% / 100% 2px no-repeat, linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; }
+  .js .nav__list { position: absolute; left: 0; right: 0; top: 100%; padding: var(--space-4) 1.375rem; background: var(--color-bg); border-bottom: 1px solid var(--t-line); }
+}
+@media (max-width: 47.99em) {
+  .header-actions .btn { display: none; }
+  .logo__tag { padding-left: var(--space-2); font-size: 0.5625rem; }
+  .section--header { --site-logo-width: 4rem; }
 }
 
 /* ==========================================================================
@@ -2600,7 +2613,8 @@ html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
 .btn--blue:hover { background: #3b76f0; color: #fff; }
 .btn--outline { background: transparent; color: var(--color-text); border: 1px solid var(--t-card-border); }
 .btn--outline:hover { background: var(--color-surface); color: var(--color-text); }
-.eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--t-accent); }
+.eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--t-eyebrow); }
+.hero .eyebrow { color: var(--t-accent); }   /* hero label is lime on dark, cobalt on light */
 .eyebrow--bar::before { content: ""; display: block; width: 2rem; height: 0.2rem; margin-bottom: var(--space-3); background: #eff02a; }
 .section-head { display: grid; gap: var(--space-2); max-width: 46rem; text-align: left; margin-inline: 0; }
 .section-head--center { text-align: center; margin-inline: auto; }
@@ -2641,20 +2655,36 @@ html[data-theme="light"] .capture { background: #fff; box-shadow: var(--shadow-c
 /* Columns: a title over a hairline, then text (Home, About) */
 .cols { display: grid; gap: var(--space-4); }
 .col { display: grid; gap: var(--space-2); align-content: start; padding-top: var(--space-3); border-top: 1px solid var(--t-line); }
-.col h2, .col h3 { font-size: var(--text-base); font-weight: 700; }
-.col p { color: var(--color-text-muted); font-size: var(--text-sm); }
+.col h2, .col h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.4; }
+.col p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.65; }
 
 /* ==========================================================================
    3. HEROES — a photo under a wash that fades into the page color
    ========================================================================== */
-.hero { background: var(--t-hero-wash), var(--hero-photo, none) center top / cover no-repeat; padding-block: 3.5rem 2.5rem; text-align: center; }
-.hero h1 { font-size: var(--text-xl); line-height: 1.15; max-width: 56rem; margin-inline: auto; }
+.hero { position: relative; isolation: isolate; overflow: hidden; padding-block: 3.5rem 2.5rem; text-align: center; }
+/* Photo is out of focus (design); the wash on top fades it into the page color */
+.hero::before { content: ""; position: absolute; inset: -1rem; z-index: -2; background: var(--hero-photo, none) center top / cover no-repeat; filter: blur(8px); }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--t-hero-wash); }
+.hero h1 { font-size: 1.95rem; line-height: 1.15; max-width: 72rem; margin-inline: auto; }
 .hero .lead { max-width: 40rem; margin-inline: auto; font-size: var(--text-sm); }
 .hero__text { display: grid; gap: var(--space-3); justify-items: center; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: center; }
+/* Home hero: the two buttons sit in a glass pill */
+.hero--home .hero__actions { flex-wrap: nowrap; width: fit-content; max-width: 100%; margin-inline: auto; padding: 0.4rem; gap: 0.4rem; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: var(--radius-pill); background: rgba(255, 255, 255, 0.08); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.hero--home .hero__actions .btn { flex: 1 1 auto; text-align: center; white-space: nowrap; padding-inline: var(--space-4); font-size: var(--text-sm); }
+.hero--home .btn--outline { background: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.25); color: var(--color-text); }
+html[data-theme="light"] .hero--home .hero__actions { border-color: rgba(11, 25, 44, 0.15); background: rgba(255, 255, 255, 0.55); }
+html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 255, 0.7); border-color: var(--t-card-border); }
 .hero__visual { max-width: 62rem; margin: var(--space-5) auto 0; text-align: left; }
 .hero__notes { display: flex; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-3); font-size: 0.75rem; color: var(--color-text-muted); }
 .hero__notes span::before { content: ""; display: inline-block; width: 0.45rem; height: 0.45rem; margin-right: var(--space-2); border-radius: 50%; background: #eff02a; }
+.hero__notes span:nth-child(2)::before { background: #2563eb; }
+/* Home capture is a smaller frame than the page column */
+.hero--home .hero__visual { max-width: 78%; }
+.hero__soft-break { display: block; }   /* phone: "Bid smarter." gets its own line, as in the design */
+.hero--home { padding-bottom: 1rem; }
+/* Phone: the two notes run wider than the 78% capture so each stays on few lines (design) */
+.hero--home .hero__notes { width: 128%; margin-left: -14%; }
 .hero__visual--small { max-width: 24rem; }
 .hero--product .hero__visual { max-width: 24rem; }
 .hero--left { text-align: left; }
@@ -2686,11 +2716,15 @@ html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 /* ==========================================================================
    5. HOME
    ========================================================================== */
-.flow { display: grid; gap: var(--space-1); padding: 0; list-style: none; }
-.flow__item { padding: var(--space-3); border-left: 0.2rem solid var(--t-line); font-size: var(--text-sm); }
-.flow__item h3 { font-size: var(--text-sm); }
-.flow__item p { color: var(--color-text-muted); font-size: 0.8125rem; }
-.flow__item--active { border-left-color: #eff02a; background: var(--t-card); border-radius: 0 var(--radius) var(--radius) 0; }
+.flow { display: grid; gap: var(--space-2); padding: 0; list-style: none; }
+.flow__item { display: grid; gap: var(--space-2); padding: var(--space-3) var(--space-4) var(--space-3) 2rem; border-radius: var(--radius); }
+.flow__item h3 { position: relative; font-size: 1.0625rem; }
+.flow__item h3::before { content: ""; position: absolute; left: -1.1rem; top: 0.2em; width: 0.2rem; height: 1em; background: #2563eb; }   /* short marker: blue, lime when active */
+.flow__item p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.6; }
+.flow__item--active { background: var(--t-card); }
+.flow__item--active h3::before { background: #eff02a; }
+/* Below 64em the capture comes first, steps under it (design) */
+.split--top .capture { order: -1; }
 .photo { border-radius: var(--radius-lg); width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .photo-cards { display: grid; gap: var(--space-4); }
 .photo-cards img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
@@ -2827,15 +2861,24 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
    TABLET (48em) AND DESKTOP (64em)
    ========================================================================== */
 @media (min-width: 48em) {
-  .section { --section-padding-block: 4.5rem; }
-  .hero { padding-block: 4.5rem 3rem; }
-  .hero h1 { font-size: 2.75rem; }
-  .hero .lead { font-size: var(--text-base); }
+  .column { --column-padding-inline: 2.5rem; }
+  .section { --section-padding-block: 2.75rem; }
+  .section.section--header { --section-padding-block: 1rem; }
+  .col h2, .col h3 { font-size: 1.25rem; }
+  .hero { padding-block: 4rem 2rem; }
+  .hero h1 { font-size: 2.5rem; }
+  .hero__soft-break { display: inline; }
+  .section-head h2 { font-size: 2.375rem; }
+  .section-head { max-width: 36rem; }
+  .hero .lead { font-size: 1.0625rem; }
+  .hero--home .hero__visual { max-width: 37rem; }
+  .hero--home .hero__notes { width: auto; margin-left: 0; }
+  .hero--home .hero__actions .btn { padding-inline: var(--space-4); }
   .grid--2 { grid-template-columns: repeat(2, 1fr); max-width: 50rem; margin-inline: auto; }
   .grid--3, .cols { grid-template-columns: repeat(3, 1fr); }
   .grid--4 { grid-template-columns: repeat(2, 1fr); }
   .grid--5 { grid-template-columns: repeat(2, 1fr); }
-  .split, .advantage, .feature-media { grid-template-columns: 1fr 1fr; }
+  .split:not(.split--top), .advantage, .feature-media { grid-template-columns: 1fr 1fr; }
   .split--wide-left { grid-template-columns: 1.1fr 0.9fr; }
   .photo-cards { grid-template-columns: repeat(3, 1fr); }
   .rows__item { grid-template-columns: 14rem 1fr; gap: var(--space-4); align-items: baseline; }
@@ -2858,7 +2901,19 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
   .grid--4 { grid-template-columns: repeat(4, 1fr); }
   .cap-tabs { grid-template-columns: minmax(14rem, 0.8fr) 2.2fr; }
   .cap-tabs__list { grid-template-columns: 1fr; }
-  .hero h1 { font-size: 3rem; }
+  .section { --section-padding-block: 3.5rem; }
+  .hero h1 { font-size: 3.4rem; }
+  .hero .lead { font-size: 1.125rem; max-width: 46rem; }
+  .section-head h2 { font-size: 2.75rem; }
+  .col { gap: var(--space-3); }
+  .column { --column-padding-inline: 1.5rem; }
+  .section.section--header { --section-padding-block: 1.4rem; }
+  .section-head { max-width: 42rem; }
+  .col h2, .col h3 { font-size: 1.3rem; }
+  .col p { font-size: 1rem; }
+  .hero--home .hero__visual { max-width: 51rem; }
+  .split--top { grid-template-columns: 0.8fr 1.2fr; }
+  .split--top .capture { order: 0; }
   .footer:has(.footer__address) { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; }
 }
 
@@ -2915,7 +2970,7 @@ GROUP</span></a>
       <div class="column">
         <div class="hero__text">
           <p class="eyebrow">AI for government contracting</p>
-          <h1 id="hero-title">Find the right opportunities.<br> Bid smarter. Win more contracts.</h1>
+          <h1 id="hero-title">Find the right opportunities.<br> <span class="hero__soft-break">Bid smarter.</span> Win more contracts.</h1>
           <p class="lead">SYD brings opportunity discovery, bid qualification, capture strategy, and proposal development into one workflow.</p>
           <p class="hero__actions">
             <a class="btn btn--primary" href="#/contact">Book a demo</a>
@@ -3846,7 +3901,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="2a41381f247865280ae58f11ce646456f4efb274e5829d897951a147dc3c1b20">
+            <input type="hidden" name="csrf_token" value="d59989be9ea5009ff0f442f2c33a71eb801353b27a9efc5c42f9ea45bd085129">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>

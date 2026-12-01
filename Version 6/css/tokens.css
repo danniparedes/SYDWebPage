@@ -200,7 +200,8 @@ html[data-theme="dark"] {
   --t-line:        rgba(196, 212, 232, 0.22);   /* hairline dividers */
   --t-accent:      #eff02a;                 /* eyebrows, active menu item, links */
   --t-header-bg:   rgba(11, 25, 44, 0.78);
-  --t-hero-wash:   linear-gradient(rgba(11, 25, 44, 0.8), var(--color-bg) 96%);
+  --t-eyebrow:     #7aa7ff;
+  --t-hero-wash:   linear-gradient(rgba(11, 25, 44, 0.3), var(--color-bg) 96%);
   --t-input-bg:    #0b192c;
   --t-frame:       rgba(196, 212, 232, 0.35);   /* border around product screens */
   --t-photo-wash:  rgba(11, 25, 44, 0.72);      /* overlay on photo bands */
@@ -219,7 +220,8 @@ html[data-theme="light"] {
   --t-line:        #d6deec;
   --t-accent:      #2563eb;
   --t-header-bg:   rgba(248, 249, 253, 0.85);
-  --t-hero-wash:   linear-gradient(rgba(240, 246, 255, 0.78), var(--color-bg) 96%);
+  --t-eyebrow:     #2563eb;
+  --t-hero-wash:   linear-gradient(rgba(240, 246, 255, 0.6), var(--color-bg) 96%);
   --t-input-bg:    #ffffff;
   --t-frame:       #ffffff;
   --t-photo-wash:  rgba(236, 243, 255, 0.78);
