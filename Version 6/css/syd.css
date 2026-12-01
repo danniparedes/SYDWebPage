@@ -410,3 +410,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .problem__fix strong { color: var(--t-accent); }
 
 .stat .source-note a { color: var(--t-accent); text-decoration: underline; }
+
+.problem .source-note a { color: var(--t-accent); text-decoration: underline; }
+
+.problem .problem__figure { font-family: var(--font-heading, inherit); font-size: 2rem; line-height: 1.1; color: var(--t-accent); }

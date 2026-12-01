@@ -143,27 +143,30 @@ require SITE_ROOT . '/partials/head.php';
           <li class="card problem">
             <p class="problem__num" aria-hidden="true">1</p>
             <p class="label">Thousands spent per bid</p>
-            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
-            <p>What a federal proposal typically costs on a <span class="ph">[NUMBER NEEDED — source required]</span> bid, about <span class="ph">[NUMBER NEEDED — source required]</span> team hours.</p>
+            <p class="problem__figure">$30K–$90K</p>
+            <p>is the estimated cost to prepare a complex, stand-alone federal proposal for a $3M contract, using proposal consultancy OCI’s cost guideline (1–3% of contract value). Across industries, Loopio’s survey found teams spend 33 hours per RFP response on average.</p>
+            <p class="source-note">Illustration calculated from OCI’s guideline. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI</a> · <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio</a></p>
             <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
           </li>
           <li class="card problem">
             <p class="problem__num" aria-hidden="true">2</p>
-            <p class="label">Rejected after you’ve paid</p>
-            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
-            <p>of defense contractors have lost or been disqualified over a CMMC Level 2 requirement.</p>
+            <p class="label">Eligibility can cost you the bid</p>
+            <p class="problem__figure">38%</p>
+            <p>of defense contractors surveyed by Kiteworks reported losing work or being disqualified over a CMMC Level 2 requirement in the prior year.</p>
+            <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a> · <a href="https://info.kiteworks.com/the-cmmc-2.0-suspension" target="_blank" rel="noopener">Survey timeframe</a></p>
             <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
           </li>
           <li class="card problem">
             <p class="problem__num" aria-hidden="true">3</p>
             <p class="label">“Ready” until review</p>
-            <p class="problem__figure"><span class="ph">[NUMBER NEEDED — source required]</span></p>
-            <p>of defense contractors can evidence their SPRS score, though <span class="ph">[NUMBER NEEDED — source required]</span> are confident it would survive review.</p>
+            <p class="problem__figure">29% · 96%</p>
+            <p>29% of defense contractors surveyed by Kiteworks had both a current SPRS submission and a FedRAMP-authorized platform. 96% were confident their self-reported SPRS score would hold up under review.</p>
+            <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a></p>
             <p class="problem__fix"><strong>SYD</strong> checks eligibility against your documented evidence, not assumptions.</p>
           </li>
         </ol>
-        <!-- Sources named in the wireframe; verify each against the primary source before any figure goes live -->
-        <p class="source-note">Sources (to verify before figures are published): SBA federal contracting guidance; Kiteworks 2026 survey of 273 defense contractors.</p>
+        <!-- Checked 2026-11-30 against the live pages. Kiteworks: vendor survey, n=273 organizations confirmed to do business with the DoW, fielded July 17–31, 2026. -->
+        <p class="source-note">Industry survey figures, not SYD results. Kiteworks survey of 273 defense contractors (fielded July 17–31, 2026); OCI and Loopio figures as cited. All sources checked 2026-11-30.</p>
       </div>
     </section>
 
