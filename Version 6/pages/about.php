@@ -1,6 +1,6 @@
 <?php
 /* ABOUT — SYD About page, rebuilt from the About desktop/tablet/mobile PDFs (2026-11-27).
-   Leadership names are read from the PDF image: confirm spelling and titles with SYD. Portraits and LinkedIn links are pending. */
+   Leadership names and titles follow the Canva wireframe. Portraits supplied by SYD (2026-11-30). LinkedIn links are pending. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'about',
@@ -90,8 +90,7 @@ require SITE_ROOT . '/partials/head.php';
         </header>
         <ul class="grid grid--3 leaders">
           <li class="leader">
-            <!-- TODO: replace the placeholder tile with the approved portrait -->
-            <span class="leader__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+            <img class="leader__portrait leader__portrait--photo" src="<?= e(asset('assets/img/about-leader-yale-tankus.webp')) ?>" alt="Portrait of Yale Tankus" width="720" height="720" loading="lazy">
             <h3>Yale Tankus</h3>
             <p class="leader__role">Chief Executive Officer</p>
             <p>Business growth, operational leadership, strategy and execution.</p>
@@ -99,8 +98,7 @@ require SITE_ROOT . '/partials/head.php';
             <p><a class="leader__link" href="#">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (profile of Yale Tankus)</span></a></p>
           </li>
           <li class="leader">
-            <!-- TODO: replace the placeholder tile with the approved portrait -->
-            <span class="leader__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+            <img class="leader__portrait leader__portrait--photo" src="<?= e(asset('assets/img/about-leader-diego-alvarez.webp')) ?>" alt="Portrait of Diego Alvarez" width="720" height="720" loading="lazy">
             <h3>Diego Alvarez</h3>
             <p class="leader__role">CFO, Federal Markets &amp; Strategy</p>
             <p>Government contracting, compliance frameworks, data analytics and federal market strategy.</p>
@@ -108,8 +106,7 @@ require SITE_ROOT . '/partials/head.php';
             <p><a class="leader__link" href="#">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (profile of Diego Alvarez)</span></a></p>
           </li>
           <li class="leader">
-            <!-- TODO: replace the placeholder tile with the approved portrait -->
-            <span class="leader__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+            <img class="leader__portrait leader__portrait--photo" src="<?= e(asset('assets/img/about-leader-sergio-marin.webp')) ?>" alt="Portrait of Sergio Marin" width="720" height="720" loading="lazy">
             <h3>Sergio Marin</h3>
             <p class="leader__role">Chief AI Officer</p>
             <p>AI architecture, technology innovation and scalable, secure AI systems.</p>

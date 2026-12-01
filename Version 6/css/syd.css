@@ -442,3 +442,6 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 @media (max-width: 47.99em) { .expert-item__body { padding-left: var(--space-4); } }
 @media (prefers-reduced-motion: reduce) { .expert-item__chevron { transition: none; } }
 .expert-hero h1 { margin-inline: 0; text-align: left; }
+
+/* Leadership photo: same square frame as the placeholder tile */
+.leader__portrait--photo { object-fit: cover; padding: 0; }
