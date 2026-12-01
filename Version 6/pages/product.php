@@ -73,7 +73,7 @@ require SITE_ROOT . '/partials/head.php';
           <p class="eyebrow">Platform capabilities</p>
           <h2 id="capabilities-title">Expand Your Bid &amp; Proposal Capabilities</h2>
           <p>SYD’s Digital Experts bring specialized AI expertise in research, capture strategy, legal, pricing and proposal development into one platform. They work together to analyze information, evaluate options and recommend strategies, giving your business the capabilities of a coordinated bid and proposal team without the cost of expanding your workforce.</p>
-          <p class="label">Your team just got 7 AI experts stronger!</p>
+          <p class="label">Your team just got 7 Digital Experts stronger!</p>
         </header>
         <div class="cap-tabs" data-js="cap-tabs">
           <div class="cap-tabs__list" role="tablist" aria-label="Platform capabilities" aria-orientation="vertical">
