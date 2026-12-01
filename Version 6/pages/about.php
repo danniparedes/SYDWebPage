@@ -135,7 +135,7 @@ require SITE_ROOT . '/partials/head.php';
             <figure class="capture capture--dark capture-stack__inset capture-stack__inset--left">
               <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>" alt="SYD product screen: mission control view" width="1195" height="671" loading="lazy">
             </figure>
-            <p class="figure-note figure-note--top">[NUMBER NEEDED — source required] faster</p>
+            <p class="figure-note figure-note--top">Bid readiness at a glance</p>
           </div>
           <div class="stack">
             <p>We envision a future where businesses can compete for government contracts based on their capabilities, expertise and value, supported by intelligent technology that makes the contracting process more accessible, efficient and accountable.</p>

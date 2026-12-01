@@ -349,7 +349,7 @@ require SITE_ROOT . '/partials/head.php';
             <img class="capture__img" src="<?= e(asset('assets/img/product-capture-strategic-command.webp')) ?>"
                  alt="SYD product screen: strategic command dashboard" width="1195" height="671" loading="lazy">
           </figure>
-          <p class="figure-note">[NUMBER NEEDED — source required] faster</p>
+          <p class="figure-note">Bid readiness at a glance</p>
         </div>
       </div>
     </section>
