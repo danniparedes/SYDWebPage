@@ -20,7 +20,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="hero__text">
           <p class="eyebrow">Build the future with us</p>
-          <h1 id="hero-title">Be Part of What’s Next in AI</h1>
+          <h1 id="hero-title">Be Part of What’s Next in AI.</h1>
           <p class="lead">We’re building a new generation of intelligent technology that changes how businesses compete, operate and grow.</p>
         </div>
         <div class="hero__visual hero__visual--small">
@@ -47,8 +47,8 @@ require SITE_ROOT . '/partials/head.php';
         </div>
         <ul class="icon-list icon-list--dark">
           <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-target"></use></svg></span><div><h3 class="icon-list__title">Innovate with Purpose</h3><p>Work on proprietary AI technology designed to solve real-world business challenges.</p></div></li>
-          <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-trend"></use></svg></span><div><h3 class="icon-list__title">Make an Impact</h3><p>Contribute to a growing technology company where your ideas, expertise and contributions matter.</p></div></li>
-          <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-layers"></use></svg></span><div><h3 class="icon-list__title">Build What’s Next</h3><p>Collaborate across AI engineering, product development and business strategy.</p></div></li>
+          <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-trend"></use></svg></span><div><h3 class="icon-list__title">Make an Impact</h3><p>Contribute to the development of a growing technology company where your ideas, expertise and contributions matter.</p></div></li>
+          <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-layers"></use></svg></span><div><h3 class="icon-list__title">Build What’s Next</h3><p>Collaborate with forward-thinking professionals across AI engineering, product development and business strategy.</p></div></li>
         </ul>
       </div>
     </section>
@@ -63,9 +63,9 @@ require SITE_ROOT . '/partials/head.php';
         <article class="role-card stack">
           <h3>AI Engineer (Inference &amp; Architecture Focus)</h3>
           <p class="eyebrow">Engineering &amp; Technology</p>
-          <p>Bilingual role · English and Spanish</p>
-          <p>We’re looking for an AI Engineer with a strong understanding of the open-source ecosystem and large language model (LLM) architecture.</p>
-          <p>The role calls for someone who learns quickly, enjoys testing new technologies and wants to specialize in efficient AI model deployment.</p>
+          <p>Language: Bilingual (English / Spanish)</p>
+          <p>We are looking for an AI Engineer with a strong understanding of the Open Source ecosystem and Large Language Model (LLM) architecture.</p>
+          <p>We need a professional with excellent learning agility who enjoys staying at the forefront of new technologies and wants to specialize in the efficient deployment of AI models.</p>
           <p><a class="role-card__link" href="<?= e(url('ai-engineer')) ?>">View opportunity <span aria-hidden="true">→</span></a></p>
         </article>
       </div>
@@ -76,10 +76,10 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="stack">
           <h2 id="cta-title">Interested in Joining Our Team?</h2>
-          <p>If you’re excited about what we’re building, we’d love to hear from you, even if there’s no current opportunity that matches your expertise.</p>
+          <p>If you’re excited about what we’re building, we’d love to hear from you, even if you don’t see a current opportunity that matches your expertise.</p>
         </div>
         <!-- TODO: résumé destination (mailbox or form) pending -->
-        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Send us your résumé</a></p>
+        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Send Us Your Resume</a></p>
       </div>
     </section>
 

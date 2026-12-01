@@ -1,12 +1,14 @@
 <?php
 /* INDEX — SYD Home page, rebuilt from the team's new Home layouts (PC, tablet, mobile; 2026-11-30).
    Header, footer, menu and chat bubble come from partials/ and config/site.php.
-   The new layout has no figures: the stats strip and customer proof were dropped. */
+   Copy and section order follow Louise's Canva wireframe (2026-11-30): above the fold, relevance and problem, value,
+   differentiation, how it works, proof, call to action.
+   Figures: every number is [NUMBER NEEDED — source required] until a verified source exists. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'index',
-    'title'       => 'AI for Government Contracting',
-    'description' => 'SYD brings opportunity discovery, bid qualification, capture strategy and proposal development into one workflow.',
+    'title'       => 'AI-Powered Government Contracting Software',
+    'description' => 'SYD delivers specialized government contracting AI to streamline opportunity discovery, bid qualification, capture strategy and proposal development.',
 ];
 require SITE_ROOT . '/partials/head.php';
 ?>
@@ -16,13 +18,13 @@ require SITE_ROOT . '/partials/head.php';
 
   <main id="main">
 
-    <!-- Hero with product screen — centered promise, two actions, framed product capture, two small notes -->
+    <!-- 01 Above the fold — hero with product screen, three benefits, stat band, then the AI architecture message -->
     <section class="section hero hero--home" id="hero" aria-labelledby="hero-title">
       <div class="column">
         <div class="hero__text">
-          <p class="eyebrow">AI for government contracting</p>
+          <p class="eyebrow">AI-powered government contracting software</p>
           <h1 id="hero-title">Find the right opportunities.<br> <span class="hero__soft-break">Bid smarter.</span> Win more contracts.</h1>
-          <p class="lead">SYD brings opportunity discovery, bid qualification, capture strategy, and proposal development into one workflow.</p>
+          <p class="lead">SYD delivers specialized government contracting AI to streamline opportunity discovery, bid qualification, capture strategy and proposal development.</p>
           <p class="hero__actions">
             <a class="btn btn--primary" href="<?= e(url('contact')) ?>">Book a demo</a>
             <a class="btn btn--outline" href="#how-it-works">See how it works</a>
@@ -44,20 +46,190 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column cols">
         <article class="col">
           <h2>Qualify bids before you commit</h2>
-          <p>Compare eligibility, fit, and delivery capacity before committing resources.</p>
+          <p>Assess bid readiness against your company’s capabilities. Identify gaps early to reduce wasted bid investment.</p>
         </article>
         <article class="col">
           <h2>Expand bid and proposal capabilities</h2>
-          <p>Give your team support across research, strategy, pricing, and drafting.</p>
+          <p>Leverage coordinated AI expertise across research, strategy, pricing and proposal development to pursue more opportunities with existing resources.</p>
         </article>
         <article class="col">
-          <h2>Protect business knowledge</h2>
-          <p>Keep proprietary evidence and human review in the proposal workflow.</p>
+          <h2>Protect your business. Reduce bid risk.</h2>
+          <p>Keep proprietary company data private, verify AI-generated outputs against supporting evidence and retain human control over critical decisions.</p>
         </article>
       </div>
     </section>
 
-    <!-- Process steps with capture — five steps beside a product screen -->
+    <!-- Stat band — three business results; every figure is a placeholder until sourced -->
+    <section class="section band--tight" id="results" aria-label="Business results">
+      <div class="column stack">
+        <div class="stat-band">
+          <article class="stat">
+            <p class="stat__label">Spend less</p>
+            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
+            <p>avoided spend by not chasing pursuits you can’t win</p>
+          </article>
+          <article class="stat">
+            <p class="stat__label">Bid more</p>
+            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
+            <p>more RFPs with the same team</p>
+          </article>
+          <article class="stat">
+            <p class="stat__label">Win faster</p>
+            <p class="stat__figure">Up to [NUMBER NEEDED — source required]</p>
+            <p>faster proposal development</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI story — image + text: why the AI architecture matters (the point for technical readers) -->
+    <section class="section band--tight" id="technology" aria-labelledby="technology-title">
+      <div class="column feature-media">
+        <img class="photo" src="<?= e(asset('assets/img/home-technology-architecture.webp')) ?>"
+             alt="Steel and glass building structure seen from below" width="1376" height="768" loading="lazy">
+        <div class="stack">
+          <h2 id="technology-title">Why AI architecture matters</h2>
+          <p>AI agent wrappers introduce security vulnerabilities and unverified outputs. SYD’s proprietary AI architecture delivers isolated intelligence, enhanced cryptographic certification and forensically defensible proposals that off-the-shelf AI agents simply can’t replicate.</p>
+          <p><a class="btn btn--blue" href="<?= e(url('product')) ?>">Explore technology</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Relevance and problem — who it is for, then why bids go wrong -->
+    <section class="section" id="who-its-for" aria-labelledby="audience-title">
+      <div class="column stack stack--loose">
+        <div class="split">
+          <div class="stack">
+            <p class="eyebrow">Who it’s for</p>
+            <h2 id="audience-title">Every bid is an investment. Make sure it’s worth pursuing.</h2>
+            <p class="section-head__text">Whether you prime or subcontract, every bid commits valuable time and resources. SYD helps you identify the opportunities worth pursuing before you commit.</p>
+          </div>
+          <img class="photo" src="<?= e(asset('assets/img/about-story-foreground.webp')) ?>"
+               alt="Colleagues pointing at building plans on a table" width="1376" height="768" loading="lazy">
+        </div>
+        <div class="cols">
+          <article class="col">
+            <h3>Prime contractors</h3>
+            <p>Qualify pursuits and keep capture, technical, staffing and pricing teams aligned.</p>
+          </article>
+          <article class="col">
+            <h3>Subcontractors</h3>
+            <p>Assess fit, demonstrate past performance and support prime submissions with evidence.</p>
+          </article>
+          <article class="col">
+            <h3>Small and mid-sized firms</h3>
+            <p>Get coordinated bid expertise without a full capture team, and reuse what your company already knows.</p>
+          </article>
+        </div>
+        <header class="section-head">
+          <h2>Why bids go wrong</h2>
+          <p class="section-head__text">Three costly surprises that hit after you’ve already spent the money.</p>
+        </header>
+        <div class="cols">
+          <article class="col">
+            <p class="label">Thousands spent per bid</p>
+            <h3>[NUMBER NEEDED — source required]</h3>
+            <p>What a federal proposal typically costs on a [NUMBER NEEDED — source required] bid, about [NUMBER NEEDED — source required] team hours. SYD qualifies the opportunity before you commit the budget.</p>
+          </article>
+          <article class="col">
+            <p class="label">Rejected after you’ve paid</p>
+            <h3>[NUMBER NEEDED — source required]</h3>
+            <p>of defense contractors have lost or been disqualified over a CMMC Level 2 requirement. SYD surfaces eligibility gaps before you bid.</p>
+          </article>
+          <article class="col">
+            <p class="label">“Ready” until review</p>
+            <h3>[NUMBER NEEDED — source required]</h3>
+            <p>of defense contractors can evidence their SPRS score, though [NUMBER NEEDED — source required] are confident it would survive review. SYD checks eligibility against your documented evidence, not assumptions.</p>
+          </article>
+        </div>
+        <!-- Sources named in the wireframe; verify each against the primary source before any figure goes live -->
+        <p class="source-note">Sources (to verify before figures are published): SBA federal contracting guidance; Kiteworks 2026 survey of 273 defense contractors.</p>
+      </div>
+    </section>
+
+    <!-- 03 The value — three photo cards -->
+    <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">Better business outcomes</p>
+          <h2 id="outcomes-title">Make better-informed bid decisions.</h2>
+          <p class="section-head__text">Submit stronger proposals backed by evidence.</p>
+        </header>
+        <div class="photo-cards">
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-opportunity-fit.webp')) ?>"
+                 alt="Row of tall doorways with one open to bright blue light" width="1376" height="768" loading="lazy">
+            <p class="label">Better bid economics</p>
+            <h3>Put your bid budget where you can win.</h3>
+            <p>Spend your time and money on credible opportunities, not long shots, so your team works the pursuits that fit your capabilities and capacity.</p>
+          </article>
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-evidence-review.webp')) ?>"
+                 alt="Panels of glass in a row with metal fixings" width="1376" height="768" loading="lazy">
+            <p class="label">Bid intelligence</p>
+            <h3>Evidence-backed bids, with fewer surprises.</h3>
+            <p>Requirements and proposal statements stay tied to source evidence, so gaps, conflicts and unsupported claims are caught before release, not at final review.</p>
+          </article>
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-data-protection.webp')) ?>"
+                 alt="Frosted glass door set in a pale stone wall" width="1376" height="768" loading="lazy">
+            <p class="label">Data protection</p>
+            <h3>Keep your knowledge protected.</h3>
+            <p>Put your approved company knowledge to work across every pursuit. Retain valuable business intelligence while keeping proprietary information private.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Differentiation — five rows: name left, line and tags right -->
+    <section class="section" id="difference" aria-labelledby="difference-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">The SYD difference</p>
+          <h2 id="difference-title">AI built for government contracting.</h2>
+          <p class="section-head__text">SYD applies specialized government contracting AI expertise to coordinate every stage of the bid and proposal process, reducing manual effort and improving bid decisions.</p>
+        </header>
+        <ul class="rows">
+          <li class="rows__item">
+            <h3>Connected digital experts</h3>
+            <div>
+              <p>Specialized AI roles with embedded government contracting expertise work together across the bid and proposal process.</p>
+              <ul class="tags"><li>Increased bid capacity</li><li>Unified team workspace</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Independent AI verification</h3>
+            <div>
+              <p>Automated review flags requirements gaps and unsupported claims.</p>
+              <ul class="tags"><li>Pre-submission audit</li><li>Independent validation</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Human sign-off</h3>
+            <div>
+              <p>Keep critical decisions, overrides and final approvals firmly under human control.</p>
+              <ul class="tags"><li>Full accountability</li><li>Human-in-the-loop</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Predictable pricing</h3>
+            <div>
+              <p>Fixed subscription model with zero per-token budgeting or credit tracking.</p>
+              <ul class="tags"><li>No token tracking</li><li>Predictable budget</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Private AI environment</h3>
+            <div>
+              <p>Private client enclaves ensure zero cross-client model training on proprietary data.</p>
+              <ul class="tags"><li>Protected data</li><li>Zero cross-training</li></ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05 Product introduction — five steps beside a product screen -->
     <section class="section" id="how-it-works" aria-labelledby="process-title">
       <div class="column stack stack--loose">
         <header class="section-head">
@@ -68,23 +240,23 @@ require SITE_ROOT . '/partials/head.php';
           <ol class="flow">
             <li class="flow__item flow__item--active">
               <h3>Discover and qualify opportunities</h3>
-              <p>Check opportunities against company capabilities and delivery capacity.</p>
+              <p>Finds and qualifies opportunities against company-specific capabilities and delivery capacity.</p>
             </li>
             <li class="flow__item">
-              <h3>Analyze requirements and develop strategy</h3>
-              <p>Identify gaps and map solicitation requirements to the pursuit plan.</p>
+              <h3>Analyze RFP requirements and develop strategy</h3>
+              <p>Understands solicitation requirements in relation to your company DNA, while identifying gaps and developing strategy.</p>
             </li>
             <li class="flow__item">
               <h3>Develop pricing and evidence-backed proposals</h3>
-              <p>Connect pricing, technical inputs, and supporting evidence during drafting.</p>
+              <p>Brings specialized AI expertise and company insight to build strategy, technical response, staffing and pricing to construct a competitive proposal.</p>
             </li>
             <li class="flow__item">
               <h3>Verify compliance and review</h3>
-              <p>Check requirements and evidence before human approval.</p>
+              <p>Checks proposal content against requirements, supporting evidence with human approval before release.</p>
             </li>
             <li class="flow__item">
               <h3>Build company intelligence</h3>
-              <p>Keep approved knowledge available for future pursuits.</p>
+              <p>Builds and retains company knowledge from approved information, validated feedback and contract wins for continuous improvement.</p>
             </li>
           </ol>
           <figure class="capture">
@@ -96,150 +268,16 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- Who it is for + why bids go wrong — photo beside the promise, then two rows of three columns -->
-    <section class="section" id="who-its-for" aria-labelledby="audience-title">
-      <div class="column stack stack--loose">
-        <div class="split">
-          <div class="stack">
-            <p class="eyebrow">Who it’s for</p>
-            <h2 id="audience-title">Every bid is an investment. Make sure it’s worth pursuing.</h2>
-            <p class="section-head__text">Evaluate fit before you commit your team’s time and budget.</p>
-          </div>
-          <img class="photo" src="<?= e(asset('assets/img/about-story-foreground.webp')) ?>"
-               alt="Colleagues pointing at building plans on a table" width="1376" height="768" loading="lazy">
-        </div>
-        <div class="cols">
-          <article class="col">
-            <h3>Prime contractors</h3>
-            <p>Qualify pursuits and keep capture, technical, staffing, and pricing teams aligned.</p>
-          </article>
-          <article class="col">
-            <h3>Subcontractors</h3>
-            <p>Assess fit, document past performance, and support prime submissions with evidence.</p>
-          </article>
-          <article class="col">
-            <h3>Small and mid-sized firms</h3>
-            <p>Coordinate bidding work across a lean team and reuse approved company knowledge.</p>
-          </article>
-        </div>
-        <header class="section-head">
-          <h2>Why bids go wrong</h2>
-          <p class="section-head__text">Common problems that surface after the team has already invested time and money.</p>
-        </header>
-        <div class="cols">
-          <article class="col">
-            <h3>Costly pursuits</h3>
-            <p>Check fit and delivery capacity before committing your bid budget.</p>
-          </article>
-          <article class="col">
-            <h3>Eligibility gaps</h3>
-            <p>Surface requirements your team may need to address before bidding.</p>
-          </article>
-          <article class="col">
-            <h3>Evidence gaps</h3>
-            <p>Check whether you can support proposal claims with documented evidence.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    <!-- 06 Proof — wireframe has notes only (logo bar, testimonials, measurable results, case studies, security credentials).
+         TODO: add this section once SYD supplies verified proof; nothing is invented here. -->
 
-    <!-- Outcomes — three photo cards, then three short promises -->
-    <section class="section" id="outcomes" aria-labelledby="outcomes-title">
-      <div class="column stack stack--loose">
-        <header class="section-head">
-          <p class="eyebrow">Better business outcomes</p>
-          <h2 id="outcomes-title">Make better-informed bid decisions.</h2>
-          <p class="section-head__text">Build stronger proposals with evidence your team can review.</p>
-        </header>
-        <div class="photo-cards">
-          <article>
-            <img src="<?= e(asset('assets/img/home-outcome-opportunity-fit.webp')) ?>"
-                 alt="Row of tall doorways with one open to bright blue light" width="1376" height="768" loading="lazy">
-            <h3>Put your bid budget where it counts</h3>
-            <p>Focus your time and budget on pursuits that match your capabilities and capacity.</p>
-          </article>
-          <article>
-            <img src="<?= e(asset('assets/img/home-outcome-evidence-review.webp')) ?>"
-                 alt="Panels of glass in a row with metal fixings" width="1376" height="768" loading="lazy">
-            <h3>Build bids with evidence</h3>
-            <p>Link requirements and proposal claims to source evidence so reviewers can spot gaps.</p>
-          </article>
-          <article>
-            <img src="<?= e(asset('assets/img/home-outcome-data-protection.webp')) ?>"
-                 alt="Frosted glass door set in a pale stone wall" width="1376" height="768" loading="lazy">
-            <h3>Keep your knowledge protected</h3>
-            <p>Give your team access to approved company knowledge within the bid workflow.</p>
-          </article>
-        </div>
-        <div class="cols">
-          <article class="col">
-            <h3>Spend less</h3>
-            <p>Avoid spending on poor-fit pursuits.</p>
-          </article>
-          <article class="col">
-            <h3>Bid more</h3>
-            <p>Increase pursuit capacity with your existing team.</p>
-          </article>
-          <article class="col">
-            <h3>Move faster</h3>
-            <p>Reduce manual work during proposal development.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Difference rows — five rows: name left, one line right -->
-    <section class="section" id="difference" aria-labelledby="difference-title">
-      <div class="column stack stack--loose">
-        <header class="section-head">
-          <p class="eyebrow">The SYD difference</p>
-          <h2 id="difference-title">AI built for government contracting.</h2>
-          <p class="section-head__text">Specialized bid and proposal support, with review and approval built into the workflow.</p>
-        </header>
-        <ul class="rows">
-          <li class="rows__item">
-            <h3>Connected digital experts</h3>
-            <p>Coordinate research, strategy, pricing, and writing in one workspace.</p>
-          </li>
-          <li class="rows__item">
-            <h3>Independent verification</h3>
-            <p>Review evidence, requirements gaps, and unsupported claims before submission.</p>
-          </li>
-          <li class="rows__item">
-            <h3>Human sign-off</h3>
-            <p>Keep final decisions, overrides, and approvals with your team.</p>
-          </li>
-          <li class="rows__item">
-            <h3>Predictable pricing</h3>
-            <p>Explain the pricing model and what the client receives.</p>
-          </li>
-          <li class="rows__item">
-            <h3>Private AI environment</h3>
-            <p>Show how proprietary information is handled in a client environment.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Image + text — why the AI architecture matters -->
-    <section class="section band--tight" id="technology" aria-labelledby="technology-title">
-      <div class="column feature-media">
-        <img class="photo" src="<?= e(asset('assets/img/home-technology-architecture.webp')) ?>"
-             alt="Steel and glass building structure seen from below" width="1376" height="768" loading="lazy">
-        <div class="stack">
-          <h2 id="technology-title">Why AI architecture matters</h2>
-          <p>See how SYD approaches private AI environments, evidence verification, and human approval throughout the bid process.</p>
-          <p><a class="btn btn--blue" href="<?= e(url('product')) ?>">Explore technology</a></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Call to action — closing band -->
+    <!-- 07 Conversion — closing band -->
     <section class="section cta-band" id="contact" aria-labelledby="cta-title">
       <div class="column">
         <div class="stack">
-          <h2 id="cta-title">Pursue the right contracts. Build a better bid with less work.</h2>
-          <p>Make better pursuit decisions and develop evidence-backed proposals with the team you have.</p>
+          <p class="label">Find your next contract.</p>
+          <h2 id="cta-title">Pursue the right contracts. Build a better bid and proposal with less work.</h2>
+          <p>Make better pursuit decisions and develop more consistent, evidence-backed proposals without building a large internal bid team.</p>
           <p><a class="btn btn--primary" href="<?= e(url('contact')) ?>">Book a demo</a></p>
         </div>
       </div>

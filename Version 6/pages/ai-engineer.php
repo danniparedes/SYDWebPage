@@ -23,25 +23,25 @@ require SITE_ROOT . '/partials/head.php';
             <p class="eyebrow eyebrow--bar">Engineering &amp; Technology</p>
             <h1 id="job-title">AI Engineer</h1>
             <p>Language: Bilingual (English / Spanish)</p>
-            <p>We are looking for an AI Engineer with a strong understanding of the open-source ecosystem and large language model (LLM) architecture.</p>
-            <p>We’re looking for someone who learns quickly, keeps up with new technologies and wants to specialize in efficient AI model deployment.</p>
+            <p>We are looking for an AI Engineer with a strong understanding of the Open Source ecosystem and Large Language Model (LLM) architecture.</p>
+            <p>We need a professional with excellent learning agility who enjoys staying at the forefront of new technologies and wants to specialize in the efficient deployment of AI models.</p>
           </header>
           <section class="job-card__part stack" aria-labelledby="req-title">
             <h2 id="req-title">Requirements</h2>
-            <p>Background and experience: Technical background in software engineering, computer science, machine learning or a related field, with hands-on experience working with AI APIs and open-source models.</p>
-            <p>Languages: Advanced or fluent Spanish and native or fluent English.</p>
-            <p>Communication skills: Bridge engineering and business stakeholders. Explain complex technical concepts and architecture in clear language for nontechnical audiences.</p>
+            <p><strong>Background/Experience:</strong> Technical background (Software Engineering, Computer Science, ML Engineer, or related fields) with hands-on experience working with AI APIs and open-source models.</p>
+            <p><strong>Languages:</strong> Bilingual (Advanced/Fluent Spanish and Native/Fluent English).</p>
+            <p><strong>Communication Skills:</strong> Ability to act as a bridge between the engineering team and stakeholders. You must be able to translate complex technical concepts and architecture details into clear, everyday language for non-technical audiences.</p>
           </section>
           <section class="job-card__part stack" aria-labelledby="stack-title">
             <h2 id="stack-title">Core Tech Stack</h2>
-            <ul class="list-bullets"><li>Proficiency in Python.</li><li>Familiarity with ecosystems like Hugging Face.</li><li>Knowledge of open-source model management.</li><li>Understanding of inference engine orchestration. Experience with vLLM is a plus.</li><li>Understanding of LoRA adapters, quantization and retrieval-augmented generation (RAG).</li><li>Knowledge of operational fine-tuning.</li></ul>
+            <ul class="list-bullets"><li>Proficiency in Python.</li><li>Familiarity with ecosystems like Hugging Face.</li><li>Knowledge of open-source model management.</li><li>Conceptual and/or practical understanding of inference engine orchestration (vLLM is a huge plus).</li><li>Clear understanding of concepts such as LoRA adapters, Quantization, and RAG.</li><li>Knowledge of operational fine-tuning.</li></ul>
           </section>
           <section class="job-card__part stack" aria-labelledby="mindset-title">
             <h2 id="mindset-title">Mindset</h2>
-            <p>We’re looking for someone who enjoys researching and testing new technologies and can tackle unfamiliar challenges to find effective solutions.</p>
+            <p><strong>High learning agility (Learnability).</strong> We are looking for someone who enjoys researching, testing new technologies, and has the ability to tackle unknown challenges to find effective solutions.</p>
           </section>
           <!-- TODO: Apply now destination (mailbox or form) pending -->
-          <p><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Apply now</a></p>
+          <p><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Apply Now <span aria-hidden="true">→</span></a></p>
         </article>
       </div>
     </section>

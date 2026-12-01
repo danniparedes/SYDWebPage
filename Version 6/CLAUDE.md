@@ -64,3 +64,7 @@ Pages use `index.php?p=<name>`. Names: `index`, `product`, `ai-ceo`, `about`, `c
 
 ## Sync workflow
 Edit in the cloud container, check with Playwright screenshots, republish the preview, then write changed files to `D:\ClaudeCowork\SYD-Louise-Site\05-Website`. Earlier builds sit in `05-Website/_archive/`.
+
+## Copy and section order (2026-11-30)
+Home, Product, About, Careers and AI Engineer copy and section order follow Louise's Canva wireframe. Layouts unchanged.
+Every figure is `[NUMBER NEEDED — source required]` (Home stat band, "Why bids go wrong", "faster" badges, expert count). Open: proof section on Home (no copy supplied), AI CEO teaser on Product (not in wireframe).

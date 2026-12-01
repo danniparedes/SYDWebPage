@@ -22,7 +22,7 @@ require SITE_ROOT . '/partials/head.php';
         <div class="hero__text">
           <p class="eyebrow">AI bid and proposal software</p>
           <h1 id="hero-title">Pursue better-fit contracts. Build more competitive bids.</h1>
-          <p class="lead">SYD brings specialized government contracting expertise into opportunity discovery, bid qualification, capture strategy, and proposal development.</p>
+          <p class="lead">SYD applies specialized government contracting AI expertise across opportunity discovery, bid qualification, capture strategy and proposal development, reducing bid preparation time and improving competitiveness.</p>
           <p class="hero__actions">
             <a class="btn btn--primary" href="<?= e(url('contact')) ?>">Book a demo</a>
           </p>
@@ -45,22 +45,22 @@ require SITE_ROOT . '/partials/head.php';
         <div class="stack">
           <p class="eyebrow eyebrow--bar">The SYD bid advantage</p>
           <h2 id="advantage-title">Intelligence built around your business.</h2>
-          <p>Bring past performance, capabilities, pricing, and approved company knowledge into bid decisions.</p>
+          <p>SYD applies its embedded government contracting expertise to your company’s capabilities, past performance, technical differentiators, personnel and pricing models to inform smarter bid decisions.</p>
           <ul class="icon-list">
-            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-target"></use></svg></span><div><h3 class="icon-list__title">Better-fit opportunities</h3><p>Find contracts aligned with your capabilities and qualifications.</p></div></li>
-            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-database"></use></svg></span><div><h3 class="icon-list__title">Smarter bid investment</h3><p>Identify gaps before committing time and resources.</p></div></li>
-            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-trend"></use></svg></span><div><h3 class="icon-list__title">Stronger competitive positioning</h3><p>Build strategy around the strengths your team can demonstrate.</p></div></li>
-            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-layers"></use></svg></span><div><h3 class="icon-list__title">Growing business intelligence</h3><p>Keep approved knowledge available for future pursuits.</p></div></li>
+            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-target"></use></svg></span><div><h3 class="icon-list__title">Better-fit opportunities</h3><p>Identify contracts aligned with your company’s strengths and qualifications.</p></div></li>
+            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-database"></use></svg></span><div><h3 class="icon-list__title">Smarter bid investment</h3><p>Identify qualification gaps before committing valuable resources.</p></div></li>
+            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-trend"></use></svg></span><div><h3 class="icon-list__title">Stronger competitive positioning</h3><p>Build strategies and proposals around your proven differentiators.</p></div></li>
+            <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-layers"></use></svg></span><div><h3 class="icon-list__title">Growing business intelligence</h3><p>Preserve and build on valuable company knowledge across staff changes and future pursuits.</p></div></li>
           </ul>
         </div>
         <div class="dna-panel">
           <h3 class="dna-panel__title">Company DNA</h3>
           <ul class="dna-panel__list">
-            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-history"></use></svg><span>Past performance</span></li>
-            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-receipt"></use></svg><span>Pricing and cost models</span></li>
-            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg><span>Human capital</span></li>
-            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-cpu"></use></svg><span>Intellectual property and capabilities</span></li>
-            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-document"></use></svg><span>Historical bids</span></li>
+            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-history"></use></svg><span>Past Performance</span></li>
+            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-receipt"></use></svg><span>Pricing &amp; Cost Models</span></li>
+            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg><span>Human Capital</span></li>
+            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-cpu"></use></svg><span>IP &amp; Capabilities</span></li>
+            <li><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-document"></use></svg><span>Historical Bids</span></li>
           </ul>
         </div>
       </div>
@@ -71,8 +71,10 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <header class="section-head section-head--center">
           <p class="eyebrow">Platform capabilities</p>
-          <h2 id="capabilities-title">Expand your bid and proposal capabilities</h2>
-          <p>Digital Experts support research, strategy, risk, pricing, and proposal development within one workflow.</p>
+          <h2 id="capabilities-title">Expand Your Bid &amp; Proposal Capabilities</h2>
+          <p>SYD’s Digital Experts bring specialized AI expertise in research, capture strategy, legal, pricing and proposal development into one platform. They work together to analyze information, evaluate options and recommend strategies, giving your business the capabilities of a coordinated bid and proposal team without the cost of expanding your workforce.</p>
+          <!-- Count conflict in the wireframe: tagline says 11, the list shows 7 capabilities. Confirm with SYD. -->
+          <p class="label">Your team just got [NUMBER NEEDED — confirm count] AI experts stronger!</p>
         </header>
         <div class="cap-tabs" data-js="cap-tabs">
           <div class="cap-tabs__list" role="tablist" aria-label="Platform capabilities" aria-orientation="vertical">
@@ -207,9 +209,8 @@ require SITE_ROOT . '/partials/head.php';
             </figure>
           </div>
           <div class="stack">
-            <h3>Work directly with Digital Experts</h3>
-            <p>Ask questions, discuss findings, and refine your approach throughout the bid and proposal process.</p>
-            <p>Experts build on relevant findings from other stages so your team can review the work and decide how to proceed.</p>
+            <p>Engage directly with Digital Experts throughout the bid and proposal process. Ask questions, discuss findings, explore alternative strategies and refine recommendations.</p>
+            <p>Each Digital Expert shares relevant findings and builds on the work of others, reducing duplication and maintaining consistency. Access the complete bid development team while retaining control over critical work and decisions.</p>
           </div>
         </div>
         <div class="expert-teaser">
@@ -230,51 +231,51 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <header class="section-head section-head--center">
           <p class="eyebrow">Verification and accountability</p>
-          <h2 id="verification-title">Identify critical bid issues before submission</h2>
-          <p>Trace requirements and proposed claims to evidence, then review gaps before sign-off.</p>
+          <h2 id="verification-title">Identify Critical Bid Issues Before Submission</h2>
+          <p>SYD traces solicitation requirements and proposal statements to supporting evidence. Independent AI verification and comprehensive auditing identifies gaps, inconsistencies and unsupported claims for correction or human approval.</p>
         </header>
         <ul class="grid grid--5 issue-grid">
           <li class="card">
             <h3>Missing solicitation requirements</h3>
-            <p>Identify requirements the proposal still needs to address.</p>
-            <p class="card__link">Check coverage</p>
+            <p>Identify solicitation requirements that have not been addressed in the proposal.</p>
+            <p class="card__link">Reduce disqualification risk</p>
           </li>
           <li class="card">
             <h3>Unsupported proposal statements</h3>
-            <p>Flag claims without supporting company evidence.</p>
-            <p class="card__link">Check evidence</p>
+            <p>Flag proposal claims that lack supporting company evidence or documentation.</p>
+            <p class="card__link">Strengthen credibility</p>
           </li>
           <li class="card card--lime">
             <h3>Conflicting source information</h3>
-            <p>Spot contradictions across solicitation, company, and proposal content.</p>
-            <p class="card__link">Check consistency</p>
+            <p>Identify contradictions across solicitation documents, company information and proposal content.</p>
+            <p class="card__link">Improve consistency</p>
           </li>
           <li class="card">
-            <h3>Pricing discrepancies</h3>
-            <p>Review inconsistencies in calculations, assumptions, and commitments.</p>
-            <p class="card__link">Review pricing</p>
+            <h3>Pricing calculation discrepancies</h3>
+            <p>Flag inconsistencies in pricing calculations, cost assumptions and proposed commitments.</p>
+            <p class="card__link">Reduce financial risk</p>
           </li>
           <li class="card">
             <h3>Company policy conflicts</h3>
-            <p>Check proposed commitments against approved company policies.</p>
-            <p class="card__link">Review alignment</p>
+            <p>Identify potential conflicts between proposed commitments and approved company policies.</p>
+            <p class="card__link">Protect business interests</p>
           </li>
         </ul>
         <ul class="grid grid--3 safeguards">
           <li class="safeguard">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-shield-check"></use></svg></span>
             <h3>Separate AI review</h3>
-            <p>Add a verification pass before finalizing the proposal.</p>
+            <p>Additional verification before proposal finalization.</p>
           </li>
           <li class="safeguard">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-user-check"></use></svg></span>
             <h3>Human approval</h3>
-            <p>Keep approvals and corrections with the people who own the decision.</p>
+            <p>Control critical decisions, corrections and approvals.</p>
           </li>
           <li class="safeguard">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-history"></use></svg></span>
             <h3>Documented audit trail</h3>
-            <p>Keep a record of findings, approvals, and overrides.</p>
+            <p>Maintain a record of findings, approvals and overrides.</p>
           </li>
         </ul>
       </div>
@@ -285,29 +286,29 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <header class="section-head section-head--center">
           <p class="eyebrow">Security and data privacy</p>
-          <h2 id="security-title">Keep sensitive bid work under your control</h2>
-          <p>Review how SYD handles proprietary information, uses supporting evidence, and structures the commercial model.</p>
+          <h2 id="security-title">Adopt AI Without Compromising Security, Bid Integrity or Driving Up Costs</h2>
+          <p>SYD is designed to protect proprietary company information, ground AI-generated outputs in supporting evidence and identify unsupported claims before they become costly business risks.</p>
         </header>
         <ul class="grid grid--4">
           <li class="card card--center">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-lock"></use></svg></span>
             <h3>Data protection</h3>
-            <p>Review how proprietary information is handled in the client environment.</p>
+            <p>Isolate proprietary company information and protect sensitive business data.</p>
           </li>
           <li class="card card--center">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-link"></use></svg></span>
-            <h3>Evidence-backed outputs</h3>
-            <p>Review the sources behind AI-generated material before it goes into a bid.</p>
+            <h3>Reliable intelligence</h3>
+            <p>Reduce the risk of AI hallucinations, unsupported claims and costly proposal errors.</p>
           </li>
           <li class="card card--center">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-cpu"></use></svg></span>
             <h3>Proprietary AI</h3>
-            <p>See how SYD’s AI environment supports company-specific bid workflows.</p>
+            <p>Reduce dependency on external AI model providers.</p>
           </li>
           <li class="card card--center">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-receipt"></use></svg></span>
-            <h3>AI cost model</h3>
-            <p>Review how pricing works as your team expands its use.</p>
+            <h3>Predictable AI costs</h3>
+            <p>Avoid escalating token-based costs as your AI usage grows, making it easier to scale your bid and proposal operations.</p>
           </li>
         </ul>
       </div>
@@ -318,9 +319,9 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column split">
         <div class="stack">
           <p class="eyebrow">Proposal output</p>
-          <h2 id="output-title">Accelerate proposal development. Increase bid capacity.</h2>
-          <p>Bring requirements, capture strategy, evidence, and pricing together in a structured proposal aligned with the solicitation and your company’s voice.</p>
-          <p>Review, refine, and download your proposal for final preparation.</p>
+          <h2 id="output-title">Accelerate Proposal Development. Increase Bid Capacity.</h2>
+          <p>Bring your requirements, capture strategy, supporting evidence and pricing together into a structured proposal aligned with the solicitation and your company’s voice.</p>
+          <p>Review, refine and download your proposal for final preparation.</p>
         </div>
         <div class="capture-stack">
           <figure class="capture capture--dark">
@@ -331,7 +332,7 @@ require SITE_ROOT . '/partials/head.php';
             <img class="capture__img" src="<?= e(asset('assets/img/product-capture-strategic-command.webp')) ?>"
                  alt="SYD product screen: strategic command dashboard" width="1195" height="671" loading="lazy">
           </figure>
-          <p class="figure-note">[NUMBER NEEDED — source required]</p>
+          <p class="figure-note">[NUMBER NEEDED — source required] faster</p>
         </div>
       </div>
     </section>
@@ -341,7 +342,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="stack">
           <h2 id="cta-title">Pursue the right bids. Make every bid hour count.</h2>
-          <p>See how SYD brings company knowledge, specialized AI, and proposal verification into your government contracting process.</p>
+          <p>See how SYD brings company intelligence, specialized AI functionality and proposal verification together to streamline your government contracting process.</p>
         </div>
         <p><a class="btn btn--primary" href="<?= e(url('contact')) ?>">Book a demo</a></p>
       </div>

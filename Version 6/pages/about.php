@@ -36,14 +36,14 @@ require SITE_ROOT . '/partials/head.php';
           <div class="stack">
             <p class="eyebrow">Our story</p>
             <h2 id="story-title">Built from Real Government Contracting Experience</h2>
-            <p>SYD was born out of firsthand experience with the complexities of government contracting. Identifying relevant opportunities, interpreting solicitation documents, evaluating competition, developing pricing strategies and preparing proposals requires time, resources and specialized expertise.</p>
+            <p>SYD was born out of firsthand experience with the complexities of government contracting. Identifying relevant opportunities, interpreting extensive solicitation documents, evaluating competition, developing pricing strategies and preparing proposals requires considerable time, resources and specialized expertise.</p>
             <p><a class="btn btn--primary btn--small" href="<?= e(url('product')) ?>">Explore product</a></p>
           </div>
         </div>
         <div class="grid grid--3 story-notes">
-          <p>We began exploring how Digital Experts could support government contracting. Accuracy gaps, disconnected workflows, and rising token-based costs showed us we needed a different approach.</p>
-          <p>This led to the development of SYD, a purpose-built AI platform that brings specialized government contracting intelligence, coordinated Digital Experts and company-specific knowledge together in one environment.</p>
-          <p>Our goal is to give contractors the capabilities of a coordinated bid and proposal team, supported by technology they can trust.</p>
+          <p>Recognizing the potential of AI, our team began exploring how AI agents could streamline these processes. However, limitations around accuracy, disconnected workflows and escalating token-based costs highlighted the need for a fundamentally different approach.</p>
+          <p>This led to the development of SYD, a purpose-built AI platform that brings specialized government contracting intelligence, coordinated Digital Experts and company-specific knowledge together in one secure environment.</p>
+          <p>Our goal is to give contractors the capabilities of a highly coordinated bid and proposal team, supported by technology they can trust.</p>
         </div>
       </div>
     </section>
@@ -54,7 +54,7 @@ require SITE_ROOT . '/partials/head.php';
         <header class="section-head section-head--center">
           <p class="eyebrow">Intelligence you can trust</p>
           <h2 id="approach-title">Our Approach to AI</h2>
-          <p>We believe AI should strengthen human expertise, support informed decisions and protect the proprietary knowledge that gives businesses their competitive advantage.</p>
+          <p>We believe AI should strengthen human expertise, support informed decision-making and protect the proprietary knowledge that gives businesses their competitive advantage.</p>
         </header>
         <ul class="grid grid--2">
           <li class="card">
@@ -65,7 +65,7 @@ require SITE_ROOT . '/partials/head.php';
           <li class="card">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-lock"></use></svg></span>
             <h3>Data Sovereignty</h3>
-            <p>Private, isolated intelligence environments designed to protect proprietary company information and knowledge.</p>
+            <p>Private, isolated intelligence environments that protect proprietary company information and knowledge.</p>
           </li>
           <li class="card">
             <span class="icon-badge"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-shield-check"></use></svg></span>
@@ -86,7 +86,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <header class="section-head section-head--center">
           <h2 id="leadership-title">Our Leadership</h2>
-          <p>SYD’s leadership brings together experience in government contracting, advanced AI architecture, business strategy and operational leadership.</p>
+          <p>SYD’s leadership brings together experience in government contracting, advanced AI architecture, business strategy and operational leadership, united by a vision to develop intelligent technology that solves real business challenges.</p>
         </header>
         <ul class="grid grid--3 leaders">
           <li class="leader">
@@ -135,11 +135,11 @@ require SITE_ROOT . '/partials/head.php';
             <figure class="capture capture--dark capture-stack__inset capture-stack__inset--left">
               <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>" alt="SYD product screen: mission control view" width="1195" height="671" loading="lazy">
             </figure>
-            <p class="figure-note figure-note--top">[NUMBER NEEDED — source required]</p>
+            <p class="figure-note figure-note--top">[NUMBER NEEDED — source required] faster</p>
           </div>
           <div class="stack">
             <p>We envision a future where businesses can compete for government contracts based on their capabilities, expertise and value, supported by intelligent technology that makes the contracting process more accessible, efficient and accountable.</p>
-            <p>We are building toward that future through proprietary AI, specialized intelligence and a commitment to data sovereignty, reliability and human empowerment.</p>
+            <p>We are building that future through proprietary AI innovation, specialized intelligence and an unwavering commitment to data sovereignty, reliability and human empowerment.</p>
           </div>
         </div>
       </div>
@@ -149,10 +149,10 @@ require SITE_ROOT . '/partials/head.php';
     <section class="section band--tight" id="careers-band" aria-labelledby="careers-band-title">
       <div class="column band-row">
         <div class="stack">
-          <h2 id="careers-band-title">Be Part of What’s Next in AI</h2>
-          <p>We’re bringing together people passionate about AI innovation, solving complex business challenges and creating technology that makes a meaningful impact.</p>
+          <h2 id="careers-band-title">Be Part of What’s Next in AI.</h2>
+          <p>We’re bringing together talented people who are passionate about AI innovation, solving complex business challenges and creating technology that makes a meaningful impact.</p>
         </div>
-        <p><a class="btn btn--primary btn--small" href="<?= e(url('careers')) ?>">Explore career opportunities</a></p>
+        <p><a class="btn btn--primary btn--small" href="<?= e(url('careers')) ?>">Explore Career Opportunities</a></p>
       </div>
     </section>
 
@@ -160,7 +160,7 @@ require SITE_ROOT . '/partials/head.php';
     <section class="section cta-band cta-band--knob cta-band--center" id="contact" aria-labelledby="cta-title">
       <div class="column">
         <div class="stack">
-          <h2 id="cta-title">Building the Future of Intelligent Government Contracting</h2>
+          <h2 id="cta-title">Building the Future of Intelligent Government Contracting.</h2>
           <p>Discover how SYD can transform your bid and proposal capabilities.</p>
         </div>
         <p class="cta-band__buttons">
