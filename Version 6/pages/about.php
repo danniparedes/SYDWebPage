@@ -30,8 +30,8 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack stack--loose">
         <div class="split">
           <div class="photo-pair">
-            <img class="photo-pair__back" src="<?= e(asset('assets/img/about-story-background.webp')) ?>" alt="Modern office building with glass and steel" width="1376" height="768" loading="lazy">
-            <img class="photo-pair__front" src="<?= e(asset('assets/img/about-story-foreground.webp')) ?>" alt="Two professionals reviewing plans together at a table" width="1376" height="768" loading="lazy">
+            <img class="photo-pair__back" src="<?= e(asset('assets/img/about-story-background-people.webp')) ?>" alt="Two professionals reviewing plans spread across a table" width="1376" height="768" loading="lazy">
+            <img class="photo-pair__front" src="<?= e(asset('assets/img/about-story-foreground-people.webp')) ?>" alt="Two colleagues in discussion at a desk with documents between them" width="1376" height="768" loading="lazy">
           </div>
           <div class="stack">
             <p class="eyebrow">Our story</p>
