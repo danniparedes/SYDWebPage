@@ -2759,7 +2759,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    7. ABOUT
    ========================================================================== */
-.photo-pair { position: relative; padding-bottom: 50%; } /* two photos, different sizes, staggered with a gap so both stay fully visible */
+.photo-pair { position: relative; padding-bottom: 42%; } /* two photos, different sizes; the front one overlaps only the back one’s lower-right corner */
 .photo-pair img { display: block; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
 .photo-pair__back { width: 54%; aspect-ratio: 4 / 3; object-fit: cover; }
 .photo-pair__front { position: absolute; right: 0; bottom: 0; width: 64%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -4594,7 +4594,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="8e80ed01fdfdbdd581e3bbcd1607ff6b8d70081f5a7761d5404fc3618f9f6376">
+            <input type="hidden" name="csrf_token" value="e50e40dc48517c5aa77ef811f60db6a006e543befc14d4d8af8b31a78451fb95">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
