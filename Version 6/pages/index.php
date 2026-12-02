@@ -63,22 +63,38 @@ require SITE_ROOT . '/partials/head.php';
          These are benchmarks, not SYD results: SYD's own avoided-spend, extra-RFP and turnaround figures stay unpublished until validated. -->
     <section class="section band--tight" id="results" aria-label="Industry benchmarks">
       <div class="column stack">
+        <!-- Benchmark infographics. Every figure is sourced (checked 2026-11-30); the graphics only draw those figures. -->
         <div class="stat-band">
           <article class="stat">
             <p class="stat__label">Spend less</p>
-            <p class="stat__figure">1–3% of contract value</p>
+            <p class="stat__big">1–3%<span> of contract value</span></p>
+            <!-- 100 blocks = a contract value of 100. Block 1 is the low end of the range, blocks 2–3 the high end. -->
+            <div class="viz viz--grid" role="img" aria-label="Of every 100 units of contract value, 1 to 3 go to preparing the bid">
+              <?php for ($block = 1; $block <= 100; $block++): ?><i class="<?= $block === 1 ? 'is-on' : ($block <= 3 ? 'is-range' : '') ?>"></i><?php endfor; ?>
+            </div>
+            <p class="viz__caption">Each block is 1% of contract value.</p>
             <p>Proposal consultancy OCI’s rule of thumb for what a complex, stand-alone bid costs to prepare. Bids you can’t win are spend you can avoid.</p>
             <p class="source-note">Industry benchmark. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI estimate</a>, checked 2026-11-30.</p>
           </article>
           <article class="stat">
             <p class="stat__label">Bid more</p>
-            <p class="stat__figure">10 more RFPs per year</p>
+            <p class="stat__big">+10<span> RFPs per year</span></p>
+            <!-- Bar widths are the real figures on one scale starting at zero: 166 and 176 out of 176. -->
+            <div class="viz viz--bars" role="img" aria-label="Survey average: 166 RFPs per year. Teams using RFP software: 176 RFPs per year">
+              <div class="bar"><span class="bar__name">Survey average</span><span class="bar__track"><b class="bar__fill" style="--w: <?= round(166 / 176 * 100, 1) ?>%"></b></span><span class="bar__value">166</span></div>
+              <div class="bar bar--hi"><span class="bar__name">Teams using RFP software</span><span class="bar__track"><b class="bar__fill" style="--w: 100%"></b></span><span class="bar__value">176</span></div>
+            </div>
             <p>Loopio reports that teams using RFP software submit 10 more RFPs per year than the survey average (176 vs. 166).</p>
             <p class="source-note">Industry benchmark for RFP software, not an SYD result. <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio 2026 survey</a>, checked 2026-11-30.</p>
           </article>
           <article class="stat">
             <p class="stat__label">Win faster</p>
-            <p class="stat__figure">33 hours per RFP response</p>
+            <p class="stat__big">33<span> hours per RFP response</span></p>
+            <!-- 33 blocks = 33 hours, one block per hour. -->
+            <div class="viz viz--hours" role="img" aria-label="33 hours, shown as 33 one-hour blocks">
+              <?php for ($hour = 1; $hour <= 33; $hour++): ?><i class="is-on"></i><?php endfor; ?>
+            </div>
+            <p class="viz__caption">Each block is one hour.</p>
             <p>Loopio reports the average time teams spend on a single RFP response. Faster proposal development starts from this baseline.</p>
             <p class="source-note">Industry benchmark, not an SYD result. <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio 2026 survey</a>, checked 2026-11-30.</p>
           </article>
