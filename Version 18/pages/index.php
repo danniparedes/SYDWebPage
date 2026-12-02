@@ -58,21 +58,21 @@ require SITE_ROOT . '/partials/head.php';
         <!-- Image tiles: photo fills the card, a dark gradient keeps the white text readable on any image (and in both themes) -->
         <ul class="outcome-tiles">
           <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-opportunity-fit.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <img src="<?= e(asset('assets/img/home-outcome-more-bids.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">More Bids</p>
               <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
             </div>
           </li>
           <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-data-protection.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <img src="<?= e(asset('assets/img/home-outcome-win-more.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Spend Less</p>
               <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
             </div>
           </li>
           <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-evidence-review.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <img src="<?= e(asset('assets/img/home-outcome-spend-less.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Win More</p>
               <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
