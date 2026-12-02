@@ -305,7 +305,7 @@ require SITE_ROOT . '/partials/head.php';
             </div>
             <div class="steps__panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" data-js="cap-panel">
               <p class="steps__count">Step 5 of 5</p>
-              <p>Checks proposal content against requirements and supporting evidence, then prepares it for submission. Your team keeps control of every decision and step, with human approval before release.</p>
+              <p>Checks proposal content against requirements and supporting evidence, then prepares it for submission. Defensible BID never submits anything: a member of your team reviews, approves and submits the final proposal.</p>
             </div>
             <figure class="capture">
               <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>"

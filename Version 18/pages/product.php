@@ -61,7 +61,7 @@ require SITE_ROOT . '/partials/head.php';
           <li><strong>Qualify</strong> each bid before you commit.</li>
           <li><strong>Plan and Team</strong> with strategy and the right partners.</li>
           <li><strong>Develop</strong> a competitive, evidence-backed proposal.</li>
-          <li><strong>Verify and Prepare for Submission</strong> with human approval.</li>
+          <li><strong>Verify and Prepare for Submission</strong>, then your team approves and submits.</li>
         </ol>
         <p class="overview__benefits">Benefits: more bid capacity with your existing team, lower proposal preparation costs, and better-qualified pursuits.</p>
       </div>
@@ -376,7 +376,7 @@ require SITE_ROOT . '/partials/head.php';
           <p class="eyebrow">Proposal output</p>
           <h2 id="output-title">Accelerate Proposal Development. Increase Bid Capacity.</h2>
           <p>Bring your requirements, capture strategy, supporting evidence and pricing together into a structured proposal aligned with the solicitation and your company’s voice.</p>
-          <p>Review, refine and download your proposal for final preparation.</p>
+          <p>Review, refine and download your proposal. Your team makes the final submission.</p>
         </div>
         <div class="capture-stack">
           <figure class="capture capture--dark">
