@@ -1,7 +1,7 @@
 <?php
 /* PRODUCT — SYD Product page, rebuilt from the Product desktop/tablet/mobile PDFs (2026-11-27).
    Capability tabs: all panels show without JavaScript; js/main.js (initCapabilityTabs) shows one at a time.
-   Figures: every number is [NUMBER NEEDED — source required] until a verified source exists. */
+   Figures: no sourced numbers on this page yet; any new number needs a source first, else [NUMBER NEEDED — source required]. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'product',

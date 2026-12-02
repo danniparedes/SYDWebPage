@@ -3,7 +3,7 @@
    Header, footer, menu and chat bubble come from partials/ and config/site.php.
    Copy and section order follow Louise's Canva wireframe (2026-11-30): above the fold, relevance and problem, value,
    differentiation, how it works, proof, call to action.
-   Figures: every number is [NUMBER NEEDED — source required] until a verified source exists. */
+   Figures: every number shown (stat band, problem cards) is sourced and checked 2026-11-30; infographics draw only those figures. Any new number needs a source first, else [NUMBER NEEDED — source required]. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'index',
@@ -159,6 +159,13 @@ require SITE_ROOT . '/partials/head.php';
           <li class="card problem">
             <p class="label">Thousands spent per bid</p>
             <p class="problem__figure">$30K–$90K</p>
+            <!-- Scale $0 to $90K. The lit segment runs from $30K (1% of $3M) to $90K (3% of $3M). -->
+            <div class="viz viz--bars" role="img" aria-label="Estimated bid preparation cost for a $3 million contract: between $30,000 and $90,000">
+              <div class="bar">
+                <span class="bar__track bar__track--range"><b class="bar__fill" style="--from: <?= round(30 / 90 * 100, 1) ?>%; --w: <?= round(60 / 90 * 100, 1) ?>%"></b></span>
+                <span class="bar__scale"><span>$0</span><span>$30K</span><span>$90K</span></span>
+              </div>
+            </div>
             <p>is the estimated cost to prepare a complex, stand-alone federal proposal for a $3M contract, using proposal consultancy OCI’s cost guideline (1–3% of contract value). Across industries, Loopio’s survey found teams spend 33 hours per RFP response on average.</p>
             <p class="source-note">Illustration calculated from OCI’s guideline. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI</a> · <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio</a></p>
             <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
@@ -166,6 +173,14 @@ require SITE_ROOT . '/partials/head.php';
           <li class="card problem">
             <p class="label">Eligibility can cost you the bid</p>
             <p class="problem__figure">38%</p>
+            <!-- Full bar = all surveyed defense contractors; the lit part is the 38% share. -->
+            <div class="viz viz--bars" role="img" aria-label="38 percent of surveyed defense contractors lost work or were disqualified over a CMMC Level 2 requirement">
+              <div class="bar bar--hi">
+                <span class="bar__name">Lost work or were disqualified</span>
+                <span class="bar__track"><b class="bar__fill" style="--w: 38%"></b></span>
+                <span class="bar__value">38%</span>
+              </div>
+            </div>
             <p>of defense contractors surveyed by Kiteworks reported losing work or being disqualified over a CMMC Level 2 requirement in the prior year.</p>
             <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a> · <a href="https://info.kiteworks.com/the-cmmc-2.0-suspension" target="_blank" rel="noopener">Survey timeframe</a></p>
             <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
@@ -173,6 +188,19 @@ require SITE_ROOT . '/partials/head.php';
           <li class="card problem">
             <p class="label">“Ready” until review</p>
             <p class="problem__figure">29% · 96%</p>
+            <!-- Both bars use the same 0–100% scale, so the gap between readiness and confidence is visible. -->
+            <div class="viz viz--bars" role="img" aria-label="29 percent had both a current SPRS submission and a FedRAMP-authorized platform; 96 percent were confident their SPRS score would hold up">
+              <div class="bar bar--hi">
+                <span class="bar__name">Had a current SPRS submission and a FedRAMP-authorized platform</span>
+                <span class="bar__track"><b class="bar__fill" style="--w: 29%"></b></span>
+                <span class="bar__value">29%</span>
+              </div>
+              <div class="bar">
+                <span class="bar__name">Confident their SPRS score would hold up</span>
+                <span class="bar__track"><b class="bar__fill" style="--w: 96%"></b></span>
+                <span class="bar__value">96%</span>
+              </div>
+            </div>
             <p>29% of defense contractors surveyed by Kiteworks had both a current SPRS submission and a FedRAMP-authorized platform. 96% were confident their self-reported SPRS score would hold up under review.</p>
             <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a></p>
             <p class="problem__fix"><strong>SYD</strong> checks eligibility against your documented evidence, not assumptions.</p>

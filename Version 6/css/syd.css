@@ -484,3 +484,9 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .bar--hi .bar__fill { background: var(--t-accent); }
 .bar__value { font-weight: 700; font-variant-numeric: tabular-nums; }
 @media (max-width: 47.99em) { .viz--grid { grid-template-columns: repeat(25, 1fr); } }
+
+/* Range bar (Home problem card 1): the lit segment starts at --from and is --w wide */
+.bar__track--range { position: relative; }
+.bar__track--range .bar__fill { position: absolute; left: var(--from); background: var(--t-accent); }
+.bar__scale { grid-column: 1 / -1; display: flex; justify-content: space-between; color: var(--color-text-muted); font-size: 0.8125rem; }
+.problem .viz { margin-block: var(--space-3); }
