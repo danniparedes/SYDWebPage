@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img">
+  <title>Connected Digital Experts</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path aria-label="Hub to expert connections" d="M24 15V20 M15 30l5-3 M33 30l-5-3" fill="none" stroke="#2563EB" stroke-width="2.8"/>
+    <path aria-label="Central hub" d="M24 19l5 3v6l-5 3-5-3v-6z" fill="#EFF02A" stroke="#0B192C" stroke-width="2.8"/>
+    <path aria-label="Expert nodes" d="M20.5 7.5h7v7h-7z M8 28.5h7v7H8z M33 28.5h7v7h-7z" fill="none" stroke="#0B192C" stroke-width="2.8"/>
+  </g>
+</svg>
