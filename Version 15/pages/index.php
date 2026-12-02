@@ -1,0 +1,359 @@
+<?php
+/* INDEX — SYD Home page, rebuilt from the team's new Home layouts (PC, tablet, mobile; 2026-11-30).
+   Header, footer, menu and chat bubble come from partials/ and config/site.php.
+   Copy and section order follow Louise's Canva wireframe (2026-11-30): above the fold, relevance and problem, value,
+   differentiation, how it works, proof, call to action.
+   Team review 2026-12-01 (Diego): SYD technology first, then Defensible BID; outcome boxes carry no numbers until SYD has its own results;
+   "Why bids go wrong" replaced by "Measure what matters". Any number shown needs a source first, else [NUMBER NEEDED — source required].
+   Items waiting on product confirmation are marked CONFIRM in comments. */
+require_once dirname(__DIR__) . '/php/bootstrap.php';
+$page = [
+    'id'          => 'index',
+    'title'       => 'AI-Powered Government Contracting Software',
+    'description' => 'SYD delivers specialized government contracting AI to streamline opportunity discovery, bid qualification, capture strategy and proposal development.',
+];
+require SITE_ROOT . '/partials/head.php';
+?>
+<body>
+
+<?php require SITE_ROOT . '/partials/header.php'; ?>
+
+  <main id="main">
+
+    <!-- 01 Above the fold — hero with product screen and three callouts, stat band, then the AI architecture message -->
+    <section class="section hero hero--home" id="hero" aria-labelledby="hero-title">
+      <div class="column">
+        <div class="hero__text">
+          <p class="eyebrow">AI-powered government contracting software</p>
+          <h1 id="hero-title">Find the right opportunities.<br> <span class="hero__soft-break">Bid smarter.</span> Win more contracts.</h1>
+          <p class="lead">SYD delivers specialized government contracting AI to streamline opportunity discovery, bid qualification, capture strategy and proposal development.</p>
+          <p class="hero__actions">
+            <a class="btn btn--primary" href="<?= e(url('contact')) ?>">Ask us for more information</a>
+            <a class="btn btn--outline" href="<?= e(url('product#overview-video')) ?>">See how it works</a>
+          </p>
+        </div>
+        <div class="hero__visual">
+          <!-- Callouts: the three promises sit over the product screen's edges (copy lives lower on the page) -->
+          <div class="hero__stage">
+            <figure class="capture">
+              <img class="capture__img" src="<?= e(asset('assets/img/product-capture-strategic-command.webp')) ?>"
+                   alt="SYD product screen: strategic command dashboard with pipeline indicators"
+                   width="1195" height="671">
+            </figure>
+            <ul class="callouts" aria-label="What SYD does for your team">
+              <li class="callout callout--a">Qualify bids before you commit</li>
+              <li class="callout callout--b">Expand bid and proposal capabilities</li>
+              <li class="callout callout--c">Protect your business. Reduce bid risk.</li>
+            </ul>
+          </div>
+          <p class="hero__notes"><span>Bid Fit · Ready for review</span><span>Evidence Linked · Requirements and sources</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcome boxes — More Bids, Spend Less, Win More. One line each, no numbers: SYD's own results are not validated yet.
+         Held until supporting results exist: "Increase your bids by at least 25%", "Reduce proposal costs by 50%", and a win-rate figure. -->
+    <section class="section band--tight" id="results" aria-label="What SYD helps you achieve">
+      <div class="column stack">
+        <!-- Image tiles: photo fills the card, a dark gradient keeps the white text readable on any image (and in both themes) -->
+        <ul class="outcome-tiles">
+          <li class="outcome-tile">
+            <img src="<?= e(asset('assets/img/home-outcome-opportunity-fit.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <div class="outcome-tile__body">
+              <p class="outcome-tile__label">More Bids</p>
+              <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
+            </div>
+          </li>
+          <li class="outcome-tile">
+            <img src="<?= e(asset('assets/img/home-outcome-data-protection.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <div class="outcome-tile__body">
+              <p class="outcome-tile__label">Spend Less</p>
+              <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
+            </div>
+          </li>
+          <li class="outcome-tile">
+            <img src="<?= e(asset('assets/img/home-outcome-evidence-review.webp')) ?>" alt="" width="1376" height="768" loading="lazy">
+            <div class="outcome-tile__body">
+              <p class="outcome-tile__label">Win More</p>
+              <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SYD technology — why the AI architecture matters, in plain language (CONFIRM: Sergio to verify wording against launch capabilities).
+         Safeguards are described, never promised as "no hallucinations". -->
+    <section class="section band--tight" id="technology" aria-labelledby="technology-title">
+      <div class="column feature-media">
+        <img class="photo" src="<?= e(asset('assets/img/home-technology-architecture.webp')) ?>"
+             alt="Steel and glass building structure seen from below" width="1376" height="768" loading="lazy">
+        <div class="stack">
+          <h2 id="technology-title">Why AI architecture matters</h2>
+          <p>SYD brings specialized Digital Experts together in a private environment, with independent verification, traceable work and human control throughout the process.</p>
+          <ul class="points">
+            <li><strong>Private company intelligence.</strong> Keep each organization’s proprietary information isolated.</li>
+            <li><strong>Specialized Digital Experts.</strong> Give each function a defined role within a coordinated workflow.</li>
+            <li><strong>Independent verification.</strong> Check outputs against evidence, calculations and applicable requirements, and block outputs that fail verification.</li>
+            <li><strong>Traceable work.</strong> Maintain a record of sources, checks and approvals.</li>
+            <li><strong>Predictable pricing.</strong> Avoid variable per-token billing.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Defensible BID — the government contracting product built on SYD technology -->
+    <section class="section band--tight" id="defensible-bid" aria-labelledby="defensible-bid-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">Defensible BID</p>
+          <h2 id="defensible-bid-title">The government contracting product built on SYD.</h2>
+          <p class="section-head__text">Built on SYD’s proprietary AI technology, Defensible BID brings opportunity discovery, bid qualification, capture strategy and proposal development into one coordinated platform.</p>
+        </header>
+        <ul class="grid grid--2">
+          <li class="card card--bar">
+            <h3>Expand bid and proposal capabilities</h3>
+            <p>Pursue more opportunities with your existing team, supported by AI experts in research, strategy, pricing and proposal development.</p>
+          </li>
+          <li class="card card--bar">
+            <h3>Protect your business and reduce bid risk</h3>
+            <p>Keep proprietary company data private, verify AI-generated outputs against supporting evidence, and maintain human control over all decisions and steps.</p>
+          </li>
+        </ul>
+        <p><a class="btn btn--blue" href="<?= e(url('product')) ?>">Explore Defensible BID</a></p>
+      </div>
+    </section>
+
+    <!-- 02 Relevance — who it is for: a Go/No-Go assessment (illustrative) and one teaming message -->
+    <section class="section" id="who-its-for" aria-labelledby="audience-title">
+      <div class="column stack stack--loose">
+        <div class="split">
+          <div class="stack">
+            <p class="eyebrow">Who it’s for</p>
+            <h2 id="audience-title">Every bid is an investment. Make sure it’s worth pursuing.</h2>
+            <p class="section-head__text">Whether you prime or subcontract, every bid commits valuable time and resources. SYD helps you identify the opportunities worth pursuing before you commit.</p>
+          </div>
+          <!-- Go/No-Go example. Ratings are illustrative, not real results, and carry no numbers. -->
+          <div class="gonogo card" role="group" aria-labelledby="gonogo-title">
+            <div class="gonogo__head">
+              <p class="label" id="gonogo-title">Go / No-Go assessment</p>
+              <span class="gonogo__example">Example</span>
+            </div>
+            <ul class="gonogo__list">
+              <li><span>Eligibility</span><span class="gonogo__meter" data-level="high"><i></i><i></i><i></i></span><span class="gonogo__word">Strong</span></li>
+              <li><span>Capability fit</span><span class="gonogo__meter" data-level="high"><i></i><i></i><i></i></span><span class="gonogo__word">Strong</span></li>
+              <li><span>Past performance</span><span class="gonogo__meter" data-level="mid"><i></i><i></i><i></i></span><span class="gonogo__word">Partial</span></li>
+              <li><span>Team readiness</span><span class="gonogo__meter" data-level="mid"><i></i><i></i><i></i></span><span class="gonogo__word">Partial</span></li>
+              <li><span>Bid investment</span><span class="gonogo__meter" data-level="low"><i></i><i></i><i></i></span><span class="gonogo__word">Review</span></li>
+            </ul>
+            <p class="gonogo__result"><strong>Recommendation:</strong> Go, after the open items are reviewed.</p>
+            <p class="source-note">Illustrative example, not real bid data.</p>
+          </div>
+        </div>
+        <!-- Teaming message (CONFIRM: partner-discovery capability before publishing this wording) -->
+        <div class="callout-card stack">
+          <h3>Build the right team for every opportunity</h3>
+          <p>Defensible BID helps you manage existing teaming partners, identify potential new partners and assess which combination best fits an opportunity—all in one place.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02b Measure what matters — six metrics (CONFIRM: mark each as "Available now" or "Planned" once product confirms) -->
+    <section class="section band--tight photo-fade" id="measure" aria-labelledby="measure-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">Bid metrics</p>
+          <h2 id="measure-title">Measure what matters in every bid</h2>
+          <p class="section-head__text">Understand where your team spends time and money, identify gaps earlier, and track proposal readiness.</p>
+        </header>
+        <ul class="rows">
+          <li class="rows__item"><h3>Proposal cost</h3><div><p>Track internal effort and external spending per bid.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Preparation time</h3><div><p>Measure time from qualification to a submission-ready proposal.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Requirements coverage</h3><div><p>Identify missing responses and supporting evidence.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Teaming readiness</h3><div><p>Assess partner capabilities, gaps and responsibilities.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Submission readiness</h3><div><p>Check required forms, formats, attachments and page limits.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Win rate</h3><div><p>Track outcomes and use lessons learned to improve future pursuits.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 03 The value — three photo cards -->
+    <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">Better business outcomes</p>
+          <h2 id="outcomes-title">Make better-informed bid decisions.</h2>
+          <p class="section-head__text">Submit stronger proposals backed by evidence.</p>
+        </header>
+        <!-- Overlap layout: each text card sits over the lower edge of its photo; the label is the pill on the card edge. -->
+        <div class="photo-cards">
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-bid-economics-people.webp')) ?>"
+                 alt="A woman studying a printed spreadsheet at her desk" width="1376" height="768" loading="lazy">
+            <div class="photo-cards__card">
+              <p class="label">Better bid economics</p>
+              <h3>Put your bid budget where you can win.</h3>
+              <p>Spend your time and money on credible opportunities, not long shots, so your team works the pursuits that fit your capabilities and capacity.</p>
+            </div>
+          </article>
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-evidence-review-people.webp')) ?>"
+                 alt="A man marking up a printed proposal with a pencil" width="1376" height="768" loading="lazy">
+            <div class="photo-cards__card">
+              <p class="label">Bid intelligence</p>
+              <h3>Evidence-backed bids, with fewer surprises.</h3>
+              <p>Requirements and proposal statements stay tied to source evidence, so gaps, conflicts and unsupported claims are caught before release, not at final review.</p>
+            </div>
+          </article>
+          <article>
+            <img src="<?= e(asset('assets/img/home-outcome-data-protection-people.webp')) ?>"
+                 alt="A woman working quietly at a laptop in a calm office" width="1376" height="768" loading="lazy">
+            <div class="photo-cards__card">
+              <p class="label">Data protection</p>
+              <h3>Keep your knowledge protected.</h3>
+              <p>Put your approved company knowledge to work across every pursuit. Retain valuable business intelligence while keeping proprietary information private.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Differentiation — five rows: name left, line and tags right -->
+    <section class="section" id="difference" aria-labelledby="difference-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">The SYD difference</p>
+          <h2 id="difference-title">AI built for government contracting.</h2>
+          <p class="section-head__text">Your team of Digital Experts, each trained for a specific function, works through coordinated steps to achieve your desired outcome logically and efficiently.</p>
+        </header>
+        <ul class="rows">
+          <li class="rows__item">
+            <h3>Connected digital experts</h3>
+            <div>
+              <p>Specialized AI roles with embedded government contracting expertise work together across the bid and proposal process.</p>
+              <ul class="tags"><li>Increased bid capacity</li><li>Unified team workspace</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Independent AI verification</h3>
+            <div>
+              <p>Automated review flags requirements gaps and unsupported claims.</p>
+              <ul class="tags"><li>Pre-submission audit</li><li>Independent validation</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Human sign-off</h3>
+            <div>
+              <p>Keep human control over all decisions and steps, from critical decisions and overrides to final approvals.</p>
+              <ul class="tags"><li>Full accountability</li><li>Human-in-the-loop</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Predictable pricing</h3>
+            <div>
+              <p>Fixed subscription model with zero per-token budgeting or credit tracking.</p>
+              <ul class="tags"><li>No token tracking</li><li>Predictable budget</li></ul>
+            </div>
+          </li>
+          <li class="rows__item">
+            <h3>Private AI environment</h3>
+            <div>
+              <p>Private client enclaves ensure zero cross-client model training on proprietary data.</p>
+              <ul class="tags"><li>Protected data</li><li>Zero cross-training</li></ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05 Product introduction — five steps beside a product screen -->
+    <section class="section" id="how-it-works" aria-labelledby="process-title">
+      <div class="column stack stack--loose">
+        <header class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="process-title">From finding the right opportunity to preparing your proposal for submission, one app to manage the process.</h2>
+        </header>
+        <!-- Tabs: reuses the capability-tabs behavior (js/main.js, data-js="cap-tabs") -->
+        <div class="steps" data-js="cap-tabs">
+          <div class="steps__list" role="tablist" aria-label="From opportunity to proposal" aria-orientation="vertical">
+            <button class="steps__tab" type="button" role="tab" id="step-tab-1" aria-controls="step-panel-1" aria-selected="true" data-js="cap-tab">Discover</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-2" aria-controls="step-panel-2" aria-selected="false" data-js="cap-tab">Qualify</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-3" aria-controls="step-panel-3" aria-selected="false" data-js="cap-tab">Plan and Team</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-4" aria-controls="step-panel-4" aria-selected="false" data-js="cap-tab">Develop</button>
+            <button class="steps__tab" type="button" role="tab" id="step-tab-5" aria-controls="step-panel-5" aria-selected="false" data-js="cap-tab">Verify and Prepare for Submission</button>
+          </div>
+          <div class="steps__stage">
+            <div class="steps__panel" role="tabpanel" id="step-panel-1" aria-labelledby="step-tab-1" data-js="cap-panel">
+              <p class="steps__count">Step 1 of 5</p>
+              <p>Finds opportunities that match your company’s capabilities, past performance and target markets.</p>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-2" aria-labelledby="step-tab-2" data-js="cap-panel">
+              <p class="steps__count">Step 2 of 5</p>
+              <p>Assesses each opportunity against your company-specific capabilities and delivery capacity, so you decide which bids are worth pursuing.</p>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-3" aria-labelledby="step-tab-3" data-js="cap-panel">
+              <p class="steps__count">Step 3 of 5</p>
+              <p>Analyzes solicitation requirements, identifies gaps, develops capture strategy and helps you assess the teaming partners that best fit the opportunity.</p>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-4" aria-labelledby="step-tab-4" data-js="cap-panel">
+              <p class="steps__count">Step 4 of 5</p>
+              <p>Brings specialized AI expertise and company insight to build the technical response, staffing and pricing into a competitive proposal.</p>
+            </div>
+            <div class="steps__panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" data-js="cap-panel">
+              <p class="steps__count">Step 5 of 5</p>
+              <p>Checks proposal content against requirements and supporting evidence, then prepares it for submission with human approval before release.</p>
+            </div>
+            <figure class="capture">
+              <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>"
+                   alt="SYD product screen: mission control with expert panels" width="1195" height="671" loading="lazy">
+            </figure>
+          </div>
+        </div>
+        <!-- Ongoing benefit, not a step: company intelligence grows underneath the whole process -->
+        <p class="steps__ongoing"><strong>Ongoing:</strong> Company intelligence. SYD builds and retains company knowledge from approved information, validated feedback and contract wins for continuous improvement.</p>
+        <p><a class="btn btn--outline" href="<?= e(url('about')) ?>">Learn more about SYD</a></p>
+      </div>
+    </section>
+
+    <!-- 06 Proof — hidden until SYD has real customers. Switch on with features.proof in config/site.php.
+         Only approved, real content goes here: customer logos, testimonials, measurable results, case studies, security credentials.
+         Nothing is invented. Replace each TODO with approved copy first. -->
+    <?php if (!empty(config('features', [])['proof'])): ?>
+    <section class="section" id="proof" aria-labelledby="proof-title">
+      <div class="column stack">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Proof</p>
+          <h2 id="proof-title">[Headline pending]</h2>
+          <p class="section-head__text">Review placeholder: nothing below is real customer content yet.</p>
+        </header>
+        <!-- Each slot waits for approved, real content with written permission. Nothing is invented. -->
+        <ul class="grid grid--3 proof-slots">
+          <li class="card"><p class="label">Customer logos</p><p>[Placeholder: logo bar, pending customers]</p></li>
+          <li class="card"><p class="label">Testimonials</p><p>[Placeholder: customer quote, name, role and company, pending written permission]</p></li>
+          <li class="card"><p class="label">Results and case studies</p><p>[Placeholder: measurable results, each with a source]</p></li>
+        </ul>
+      </div>
+    </section>
+    <?php endif; ?>
+
+    <!-- 07 Conversion — closing band -->
+    <section class="section cta-band" id="contact" aria-labelledby="cta-title">
+      <div class="column">
+        <div class="stack">
+          <p class="label">Find your next contract.</p>
+          <h2 id="cta-title">Pursue the right contracts. Build a better bid and proposal with less work.</h2>
+          <p>Make better pursuit decisions and develop more consistent, evidence-backed proposals without building a large internal bid team.</p>
+          <p><a class="btn btn--primary" href="<?= e(url('contact')) ?>">Ask us for more information</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+<?php
+require SITE_ROOT . '/partials/footer.php';
+require SITE_ROOT . '/partials/chat-bubble.php';
+require SITE_ROOT . '/partials/scripts.php';
+?>
+</body>
+</html>
