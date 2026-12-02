@@ -1,6 +1,6 @@
 # SYD website (Louise design) — project record
 
-Last updated: 2026-11-30 (team layouts adopted: dark/light themes)
+Last updated: 2026-12-01 (Diego round items 1-5 done, spacing and tint pass, email lists to the team drafted)
 
 ## What this is
 Rebuild of the SYD Technology Group website. Current design: the team's layouts of 2026-11-30 (PDFs mobile, tablet, pc; each page in dark and light). Earlier design (Louise, 2026-11) is backed up and replaced. Built from the agency PHP/HTML starter (`https://github.com/danniparedes/web-starter`), using the `web-starter-agency` skill. No WordPress, no database, no build step.
@@ -41,17 +41,24 @@ Pages use `index.php?p=<name>`. Names: `index`, `product`, `ai-ceo`, `about`, `c
 - Multi-page preview artifact (hash router) rebuilt after each change.
 
 ## Open items (do not ship until resolved)
-- `[NUMBER NEEDED — source required]` placeholders: one on Product, one on About (Home has none now). No unsourced figures allowed.
-- Leadership names and titles on About were read from the PDF image and are unverified (Yale Tankus, Diego Alvarez, Sergio Marin). Daniel must confirm.
-- LinkedIn links are `#`.
-- "Watch product overview" has no video.
-- "Send us your résumé", "Apply now" and every "Book a demo" go to Contact. HubSpot or inbox routing pending.
-- Contact form handler: set the real inbox in `config/site.local.php` (mail driver is `log`).
-- Footer and config company details still `[Street address, City, Country]`, `[Phone]`, `[Email]`; social URLs empty.
-- Product captures show the old "AI Gov" logo. Needs approval.
-- `seo.indexable` is false until launch. Favicon, apple-touch-icon and `share.jpg` missing.
-- Skill checklist, contrast tool and keyboard pass not run. Tablet/mobile checked visually in both themes.
-- Contact copy mentions "Defensible Bid" (from design): confirm product name.
+Waiting on others (questions are in the email to the SYD team):
+- Sergio: confirm the five "Why AI architecture matters" points against launch capabilities.
+- Partner discovery: can Defensible BID find NEW teaming partners, or only manage existing ones? ("Build the right team" card on Home.)
+- Metrics: which of the six "Measure what matters" items are available now vs planned. The status tags were removed from the page; add an Available/Planned tag per row only if the team wants it shown.
+- Held numbers: "at least 25%", "50%" and any win-rate figure stay off the site until SYD has sourced results.
+- Diego: approve the drafted step 1-5 descriptions under How it works. Answered 2026-12-01: the platform never submits proposals; the client's team submits (site text updated).
+- Video: embed link with "Anyone with the link" access, or an mp4 to host. Until then the pop-up shows "Open the video in a new tab".
+- Lawyer text for privacy and terms (brackets remain).
+- SYD review of the six experts' drafted taglines, cards and example questions.
+- Product captures show the old "AI Gov" logo; updated screenshots needed.
+- Louise has not been told yet that Diego removed the charts and competitor references she asked for (note drafted, Daniel to send with before screenshots).
+For Daniel or the site build:
+- LinkedIn URLs are `#`; leadership names/titles on About are unverified (Yale Tankus, Diego Alvarez, Sergio Marin).
+- Resume, Apply now, header/footer CTAs and the contact form need the real destination (mailbox or HubSpot form); mail driver is `log`. Handled when the site moves to WordPress/Elementor.
+- Company address, phone, email and WhatsApp in `config/site.php` are still bracketed; social URLs empty.
+- `seo.indexable` is false until launch (indexing waits for WordPress). Favicon, apple-touch-icon and `share.jpg` missing.
+- Contact topic list is invented: confirm with the team.
+- Skill checklist and contrast tool not run. Keyboard, overflow and tap-size checks pass on every page (2026-12-01).
 
 ## Rules
 - No statistic, price or figure without a checked primary source. Use `[NUMBER NEEDED — source required]`.
@@ -85,3 +92,15 @@ Name, traits and quote are from SYD; taglines, cards and example questions are D
 - Proof placeholders hidden (`features.proof` false). Privacy and terms pages rewritten for SYD (no admissions or newsletter text); brackets remain for SYD's lawyer. Preview routes /privacy and /terms to their own pages.
 - Mobile hero buttons stack. Keyboard order, focus rings and mobile menu checked on Home.
 - Contact form validates; delivery needs `mail.to`/`from` in config/site.local.php (log driver until then). Video link points to SYD SharePoint (confirm public access). Roster count is 6. Indexing waits for the WordPress move.
+
+## 2026-12-01 Diego round, items 1-5 and polish
+- Naming rule: SYD = company and technology; Defensible BID = the product. Applied to Product, About, Careers, page titles and descriptions, footer tagline, `config/site.php` description and expert page descriptions.
+- Human control wording ("human control over all decisions and steps") on Product, About, the AI CEO page cards and Home step 5; repeated lines trimmed.
+- Product capability panels use the six real experts (eyebrow "Digital Expert · <name>" and matching portrait). Two repeat by design: Capture Analyst (Bid qualification, Capture strategy) and Pricing & Contracts Specialist (Legal & risk, Pricing). Daniel approved.
+- Spacing: all `main > section` use the same vertical padding (4.5rem mobile, 6rem tablet, 8rem desktop via `--section-padding-block`); `.band--tight`, hero and cta-band follow it. Do not add per-section padding overrides.
+- Tint rhythm: every even plain section gets a faint tint plus hairlines (end of `css/syd.css`). Sections with their own background are excluded: `.hero`, `.photo-band`, `.job-band`, `.cta-band`, `.statement-band`, `.roles-band`. Add new photo sections to that exclusion list.
+- Careers: statement text enlarged with network background; Open roles has the grid background; icon-list icons 30% larger; "Back to" links 44px tap height.
+- Closing CTA band uses one background image (the duplicate `::after` image was removed). Footer has a darker tint in both themes. Go/No-Go card no longer overflows on mobile. The yellow left border on the teaming callout card was removed.
+
+## Sync workflow (current)
+Edit in `/home/claude/syd-site`, check with Playwright, rebuild the preview (`build_preview.py`), copy changed files into the `Version N` folder of the GitHub repo `danniparedes/SYDWebPage` (branch `main`, also refresh the repo-root `index.html`), push, then republish the "SYD Site Preview" artifact (private). Latest folder: `Version 18`. Tag pushes get 403, so versions are folders, not tags. Never delete files; archive instead.
