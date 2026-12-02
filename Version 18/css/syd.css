@@ -229,8 +229,9 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 .advantage h2 { font-size: var(--text-xl); }
 .icon-list { padding: 0; list-style: none; display: grid; gap: var(--space-3); }
 .icon-list li { display: flex; gap: var(--space-2); align-items: flex-start; }
-.icon-list__icon { display: grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; border-radius: 0.375rem; background: rgba(239, 240, 42, 0.14); color: var(--t-accent); }
+.icon-list__icon { display: grid; place-items: center; flex: none; width: 1.95rem; height: 1.95rem; border-radius: 0.5rem; background: rgba(239, 240, 42, 0.14); color: var(--t-accent); }
 html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
+.icon-list__icon .icon { width: 1.3em; height: 1.3em; }
 .icon-list__title { font-size: var(--text-sm); }
 .icon-list p { font-size: 0.8125rem; color: var(--color-text-muted); }
 .dna-panel { padding: var(--space-4); border: 1px solid var(--t-card-border); border-radius: var(--radius-lg); background: var(--t-card); }
