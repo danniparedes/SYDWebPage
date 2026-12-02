@@ -534,3 +534,15 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 @media (min-width: 48em) {
   .problem { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: var(--space-6); align-items: start; }
 }
+
+/* Two-point line chart (Home problem card 3): a dot per figure on one 0–100% axis, joined by a line */
+.viz--line svg { display: block; width: 100%; height: auto; overflow: visible; }
+.viz__grid { stroke: var(--t-line); stroke-width: 1; }
+.viz__tick { fill: var(--color-text-muted); font-size: 11px; }
+.viz__link { stroke: var(--t-accent); stroke-width: 3; stroke-linecap: round; opacity: 0.55; }
+.viz__dot { fill: var(--t-accent); }
+.viz__dot--ring { fill: var(--t-card); stroke: var(--t-accent); stroke-width: 3; }
+.viz__legend { display: grid; gap: var(--space-2); margin: var(--space-3) 0 0; padding: 0; list-style: none; color: var(--color-text-muted); font-size: var(--text-sm); }
+.viz__legend li { display: flex; align-items: center; gap: var(--space-2); }
+.viz__key { flex: none; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--t-accent); }
+.viz__key--ring { background: transparent; border: 3px solid var(--t-accent); }

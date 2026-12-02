@@ -187,18 +187,23 @@ require SITE_ROOT . '/partials/head.php';
             <div class="problem__graphic">
               <p class="label">“Ready” until review</p>
               <p class="problem__figure">29% · 96%</p>
-              <!-- Both bars use the same 0–100% scale, so the gap between readiness and confidence is visible. -->
-              <div class="viz viz--bars" role="img" aria-label="29 percent had both a current SPRS submission and a FedRAMP-authorized platform; 96 percent were confident their SPRS score would hold up">
-                <div class="bar bar--hi">
-                  <span class="bar__name">Had a current SPRS submission and a FedRAMP-authorized platform</span>
-                  <span class="bar__track"><b class="bar__fill" style="--w: 29%"></b></span>
-                  <span class="bar__value">29%</span>
-                </div>
-                <div class="bar">
-                  <span class="bar__name">Confident their SPRS score would hold up</span>
-                  <span class="bar__track"><b class="bar__fill" style="--w: 96%"></b></span>
-                  <span class="bar__value">96%</span>
-                </div>
+              <!-- Two-point line chart on one 0–100% axis: the line between the dots is the gap between readiness and confidence.
+               x = 20 + 4.4 * percent. Gridlines only mark the scale; no extra figures are shown. -->
+              <?php $x29 = 20 + 4.4 * 29; $x96 = 20 + 4.4 * 96; ?>
+              <div class="viz viz--line" role="img" aria-label="On a 0 to 100 percent scale: 29 percent had both a current SPRS submission and a FedRAMP-authorized platform; 96 percent were confident their SPRS score would hold up">
+                <svg viewBox="0 0 480 120" aria-hidden="true" focusable="false">
+                  <?php foreach ([0, 25, 50, 75, 100] as $tick): $x = 20 + 4.4 * $tick; ?>
+                  <line class="viz__grid" x1="<?= $x ?>" y1="14" x2="<?= $x ?>" y2="74"/>
+                  <text class="viz__tick" x="<?= $x ?>" y="96" text-anchor="middle"><?= $tick ?>%</text>
+                  <?php endforeach; ?>
+                  <line class="viz__link" x1="<?= $x29 ?>" y1="44" x2="<?= $x96 ?>" y2="44"/>
+                  <circle class="viz__dot" cx="<?= $x29 ?>" cy="44" r="9"/>
+                  <circle class="viz__dot viz__dot--ring" cx="<?= $x96 ?>" cy="44" r="9"/>
+                </svg>
+                <ul class="viz__legend">
+                  <li><span class="viz__key"></span>29% had a current SPRS submission and a FedRAMP-authorized platform</li>
+                  <li><span class="viz__key viz__key--ring"></span>96% were confident their SPRS score would hold up</li>
+                </ul>
               </div>
             </div>
             <div class="problem__body">
