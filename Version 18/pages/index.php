@@ -162,7 +162,7 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- 02b Measure what matters — six metrics (CONFIRM: mark each as "Available now" or "Planned" once product confirms) -->
+    <!-- 02b Measure what matters — six metrics (CONFIRM: product to say which metrics are available now and which are planned; a status tag is added per row only if the team wants one shown) -->
     <section class="section band--tight photo-fade" id="measure" aria-labelledby="measure-title">
       <div class="column stack stack--loose">
         <header class="section-head">
@@ -171,12 +171,12 @@ require SITE_ROOT . '/partials/head.php';
           <p class="section-head__text">Understand where your team spends time and money, identify gaps earlier, and track proposal readiness.</p>
         </header>
         <ul class="rows">
-          <li class="rows__item"><h3>Proposal cost</h3><div><p>Track internal effort and external spending per bid.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
-          <li class="rows__item"><h3>Preparation time</h3><div><p>Measure time from qualification to a submission-ready proposal.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
-          <li class="rows__item"><h3>Requirements coverage</h3><div><p>Identify missing responses and supporting evidence.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
-          <li class="rows__item"><h3>Teaming readiness</h3><div><p>Assess partner capabilities, gaps and responsibilities.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
-          <li class="rows__item"><h3>Submission readiness</h3><div><p>Check required forms, formats, attachments and page limits.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
-          <li class="rows__item"><h3>Win rate</h3><div><p>Track outcomes and use lessons learned to improve future pursuits.</p><ul class="tags"><li>Status to confirm</li></ul></div></li>
+          <li class="rows__item"><h3>Proposal cost</h3><div><p>Track internal effort and external spending per bid.</p></div></li>
+          <li class="rows__item"><h3>Preparation time</h3><div><p>Measure time from qualification to a submission-ready proposal.</p></div></li>
+          <li class="rows__item"><h3>Requirements coverage</h3><div><p>Identify missing responses and supporting evidence.</p></div></li>
+          <li class="rows__item"><h3>Teaming readiness</h3><div><p>Assess partner capabilities, gaps and responsibilities.</p></div></li>
+          <li class="rows__item"><h3>Submission readiness</h3><div><p>Check required forms, formats, attachments and page limits.</p></div></li>
+          <li class="rows__item"><h3>Win rate</h3><div><p>Track outcomes and use lessons learned to improve future pursuits.</p></div></li>
         </ul>
       </div>
     </section>
