@@ -2759,10 +2759,10 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    7. ABOUT
    ========================================================================== */
-.photo-pair { position: relative; padding-bottom: 20%; }
+.photo-pair { position: relative; padding-bottom: 50%; } /* two photos, different sizes, staggered with a gap so both stay fully visible */
 .photo-pair img { display: block; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
-.photo-pair__back { width: 62%; aspect-ratio: 4 / 3; object-fit: cover; }
-.photo-pair__front { position: absolute; right: 0; bottom: 0; width: 78%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-pair__back { width: 54%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-pair__front { position: absolute; right: 0; bottom: 0; width: 64%; aspect-ratio: 4 / 3; object-fit: cover; }
 .leaders { padding: 0; list-style: none; }
 .leader { display: grid; justify-items: center; align-content: start; gap: var(--space-1); text-align: center; font-size: var(--text-sm); }
 .leader p { color: var(--color-text-muted); }
@@ -4594,7 +4594,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="3ddd1c0ac95e393d3688b627d3709c2152cd486d68222a5311c8fb592a47aaf3">
+            <input type="hidden" name="csrf_token" value="8e80ed01fdfdbdd581e3bbcd1607ff6b8d70081f5a7761d5404fc3618f9f6376">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>

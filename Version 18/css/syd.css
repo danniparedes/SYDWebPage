@@ -272,10 +272,10 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    7. ABOUT
    ========================================================================== */
-.photo-pair { position: relative; padding-bottom: 20%; }
+.photo-pair { position: relative; padding-bottom: 50%; } /* two photos, different sizes, staggered with a gap so both stay fully visible */
 .photo-pair img { display: block; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
-.photo-pair__back { width: 62%; aspect-ratio: 4 / 3; object-fit: cover; }
-.photo-pair__front { position: absolute; right: 0; bottom: 0; width: 78%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-pair__back { width: 54%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-pair__front { position: absolute; right: 0; bottom: 0; width: 64%; aspect-ratio: 4 / 3; object-fit: cover; }
 .leaders { padding: 0; list-style: none; }
 .leader { display: grid; justify-items: center; align-content: start; gap: var(--space-1); text-align: center; font-size: var(--text-sm); }
 .leader p { color: var(--color-text-muted); }
