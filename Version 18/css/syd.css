@@ -567,7 +567,7 @@ html[data-theme="light"] .section.section--footer { background: color-mix(in srg
 .gonogo__meter[data-level="low"] i:first-child { background: var(--t-accent); }
 .gonogo__result { color: var(--color-text); font-size: var(--text-sm); }
 
-.callout-card { padding: var(--space-5); border: 1px solid var(--t-card-border); border-left: 0.25rem solid var(--t-accent); border-radius: var(--radius); background: var(--t-card); }
+.callout-card { padding: var(--space-5); border: 1px solid var(--t-card-border); border-radius: var(--radius); background: var(--t-card); }
 .callout-card p { color: var(--color-text-muted); }
 
 .steps__ongoing { padding-top: var(--space-3); border-top: 1px solid var(--t-line); color: var(--color-text-muted); font-size: var(--text-sm); }
