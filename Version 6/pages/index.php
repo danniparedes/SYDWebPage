@@ -18,7 +18,7 @@ require SITE_ROOT . '/partials/head.php';
 
   <main id="main">
 
-    <!-- 01 Above the fold — hero with product screen, three benefits, stat band, then the AI architecture message -->
+    <!-- 01 Above the fold — hero with product screen and three callouts, stat band, then the AI architecture message -->
     <section class="section hero hero--home" id="hero" aria-labelledby="hero-title">
       <div class="column">
         <div class="hero__text">
@@ -31,31 +31,21 @@ require SITE_ROOT . '/partials/head.php';
           </p>
         </div>
         <div class="hero__visual">
-          <figure class="capture">
-            <img class="capture__img" src="<?= e(asset('assets/img/product-capture-strategic-command.webp')) ?>"
-                 alt="SYD product screen: strategic command dashboard with pipeline indicators"
-                 width="1195" height="671">
-          </figure>
+          <!-- Callouts: the three promises sit over the product screen's edges (copy lives lower on the page) -->
+          <div class="hero__stage">
+            <figure class="capture">
+              <img class="capture__img" src="<?= e(asset('assets/img/product-capture-strategic-command.webp')) ?>"
+                   alt="SYD product screen: strategic command dashboard with pipeline indicators"
+                   width="1195" height="671">
+            </figure>
+            <ul class="callouts" aria-label="What SYD does for your team">
+              <li class="callout callout--a">Qualify bids before you commit</li>
+              <li class="callout callout--b">Expand bid and proposal capabilities</li>
+              <li class="callout callout--c">Protect your business. Reduce bid risk.</li>
+            </ul>
+          </div>
           <p class="hero__notes"><span>Bid Fit · Ready for review</span><span>Evidence Linked · Requirements and sources</span></p>
         </div>
-      </div>
-    </section>
-
-    <!-- Triple benefits — three short promises, each under a hairline -->
-    <section class="section band--tight" id="benefits" aria-label="What SYD does for your team">
-      <div class="column cols">
-        <article class="col">
-          <h2>Qualify bids before you commit</h2>
-          <p>Assess bid readiness against your company’s capabilities. Identify gaps early to reduce wasted bid investment.</p>
-        </article>
-        <article class="col">
-          <h2>Expand bid and proposal capabilities</h2>
-          <p>Leverage coordinated AI expertise across research, strategy, pricing and proposal development to pursue more opportunities with existing resources.</p>
-        </article>
-        <article class="col">
-          <h2>Protect your business. Reduce bid risk.</h2>
-          <p>Keep proprietary company data private, verify AI-generated outputs against supporting evidence and retain human control over critical decisions.</p>
-        </article>
       </div>
     </section>
 
@@ -155,55 +145,67 @@ require SITE_ROOT . '/partials/head.php';
           <h2 id="problem-title">Why bids go wrong</h2>
           <p class="section-head__text">Three costly surprises that hit after you’ve already spent the money.</p>
         </header>
-        <ol class="grid grid--3 problems">
+        <ol class="problems">
           <li class="card problem">
-            <p class="label">Thousands spent per bid</p>
-            <p class="problem__figure">$30K–$90K</p>
-            <!-- Scale $0 to $90K. The lit segment runs from $30K (1% of $3M) to $90K (3% of $3M). -->
-            <div class="viz viz--bars" role="img" aria-label="Estimated bid preparation cost for a $3 million contract: between $30,000 and $90,000">
-              <div class="bar">
-                <span class="bar__track bar__track--range"><b class="bar__fill" style="--from: <?= round(30 / 90 * 100, 1) ?>%; --w: <?= round(60 / 90 * 100, 1) ?>%"></b></span>
-                <span class="bar__scale"><span>$0</span><span>$30K</span><span>$90K</span></span>
+            <div class="problem__graphic">
+              <p class="label">Thousands spent per bid</p>
+              <p class="problem__figure">$30K–$90K</p>
+              <!-- Scale $0 to $90K. The lit segment runs from $30K (1% of $3M) to $90K (3% of $3M). -->
+              <div class="viz viz--bars" role="img" aria-label="Estimated bid preparation cost for a $3 million contract: between $30,000 and $90,000">
+                <div class="bar">
+                  <span class="bar__track bar__track--range"><b class="bar__fill" style="--from: <?= round(30 / 90 * 100, 1) ?>%; --w: <?= round(60 / 90 * 100, 1) ?>%"></b></span>
+                  <span class="bar__scale"><span>$0</span><span>$30K</span><span>$90K</span></span>
+                </div>
               </div>
             </div>
-            <p>is the estimated cost to prepare a complex, stand-alone federal proposal for a $3M contract, using proposal consultancy OCI’s cost guideline (1–3% of contract value). Across industries, Loopio’s survey found teams spend 33 hours per RFP response on average.</p>
-            <p class="source-note">Illustration calculated from OCI’s guideline. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI</a> · <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio</a></p>
-            <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
+            <div class="problem__body">
+              <p>is the estimated cost to prepare a complex, stand-alone federal proposal for a $3M contract, using proposal consultancy OCI’s cost guideline (1–3% of contract value). Across industries, Loopio’s survey found teams spend 33 hours per RFP response on average.</p>
+              <p class="source-note">Illustration calculated from OCI’s guideline. <a href="https://ociwins.com/c51-proposal-management/cost-of-preparing-proposals/" target="_blank" rel="noopener">OCI</a> · <a href="https://loopio.com/blog/rfp-statistics-win-rates/" target="_blank" rel="noopener">Loopio</a></p>
+              <p class="problem__fix"><strong>SYD</strong> qualifies the opportunity before you commit the budget.</p>
+            </div>
           </li>
           <li class="card problem">
-            <p class="label">Eligibility can cost you the bid</p>
-            <p class="problem__figure">38%</p>
-            <!-- Full bar = all surveyed defense contractors; the lit part is the 38% share. -->
-            <div class="viz viz--bars" role="img" aria-label="38 percent of surveyed defense contractors lost work or were disqualified over a CMMC Level 2 requirement">
-              <div class="bar bar--hi">
-                <span class="bar__name">Lost work or were disqualified</span>
-                <span class="bar__track"><b class="bar__fill" style="--w: 38%"></b></span>
-                <span class="bar__value">38%</span>
+            <div class="problem__graphic">
+              <p class="label">Eligibility can cost you the bid</p>
+              <p class="problem__figure">38%</p>
+              <!-- Full bar = all surveyed defense contractors; the lit part is the 38% share. -->
+              <div class="viz viz--bars" role="img" aria-label="38 percent of surveyed defense contractors lost work or were disqualified over a CMMC Level 2 requirement">
+                <div class="bar bar--hi">
+                  <span class="bar__name">Lost work or were disqualified</span>
+                  <span class="bar__track"><b class="bar__fill" style="--w: 38%"></b></span>
+                  <span class="bar__value">38%</span>
+                </div>
               </div>
             </div>
-            <p>of defense contractors surveyed by Kiteworks reported losing work or being disqualified over a CMMC Level 2 requirement in the prior year.</p>
-            <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a> · <a href="https://info.kiteworks.com/the-cmmc-2.0-suspension" target="_blank" rel="noopener">Survey timeframe</a></p>
-            <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
+            <div class="problem__body">
+              <p>of defense contractors surveyed by Kiteworks reported losing work or being disqualified over a CMMC Level 2 requirement in the prior year.</p>
+              <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a> · <a href="https://info.kiteworks.com/the-cmmc-2.0-suspension" target="_blank" rel="noopener">Survey timeframe</a></p>
+              <p class="problem__fix"><strong>SYD</strong> surfaces eligibility gaps before you bid.</p>
+            </div>
           </li>
           <li class="card problem">
-            <p class="label">“Ready” until review</p>
-            <p class="problem__figure">29% · 96%</p>
-            <!-- Both bars use the same 0–100% scale, so the gap between readiness and confidence is visible. -->
-            <div class="viz viz--bars" role="img" aria-label="29 percent had both a current SPRS submission and a FedRAMP-authorized platform; 96 percent were confident their SPRS score would hold up">
-              <div class="bar bar--hi">
-                <span class="bar__name">Had a current SPRS submission and a FedRAMP-authorized platform</span>
-                <span class="bar__track"><b class="bar__fill" style="--w: 29%"></b></span>
-                <span class="bar__value">29%</span>
-              </div>
-              <div class="bar">
-                <span class="bar__name">Confident their SPRS score would hold up</span>
-                <span class="bar__track"><b class="bar__fill" style="--w: 96%"></b></span>
-                <span class="bar__value">96%</span>
+            <div class="problem__graphic">
+              <p class="label">“Ready” until review</p>
+              <p class="problem__figure">29% · 96%</p>
+              <!-- Both bars use the same 0–100% scale, so the gap between readiness and confidence is visible. -->
+              <div class="viz viz--bars" role="img" aria-label="29 percent had both a current SPRS submission and a FedRAMP-authorized platform; 96 percent were confident their SPRS score would hold up">
+                <div class="bar bar--hi">
+                  <span class="bar__name">Had a current SPRS submission and a FedRAMP-authorized platform</span>
+                  <span class="bar__track"><b class="bar__fill" style="--w: 29%"></b></span>
+                  <span class="bar__value">29%</span>
+                </div>
+                <div class="bar">
+                  <span class="bar__name">Confident their SPRS score would hold up</span>
+                  <span class="bar__track"><b class="bar__fill" style="--w: 96%"></b></span>
+                  <span class="bar__value">96%</span>
+                </div>
               </div>
             </div>
-            <p>29% of defense contractors surveyed by Kiteworks had both a current SPRS submission and a FedRAMP-authorized platform. 96% were confident their self-reported SPRS score would hold up under review.</p>
-            <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a></p>
-            <p class="problem__fix"><strong>SYD</strong> checks eligibility against your documented evidence, not assumptions.</p>
+            <div class="problem__body">
+              <p>29% of defense contractors surveyed by Kiteworks had both a current SPRS submission and a FedRAMP-authorized platform. 96% were confident their self-reported SPRS score would hold up under review.</p>
+              <p class="source-note"><a href="https://www.kiteworks.com/cmmc-compliance/cmmc-2-0-dib-compliance-report/" target="_blank" rel="noopener">Kiteworks survey</a></p>
+              <p class="problem__fix"><strong>SYD</strong> checks eligibility against your documented evidence, not assumptions.</p>
+            </div>
           </li>
         </ol>
         <!-- Checked 2026-11-30 against the live pages. Kiteworks: vendor survey, n=273 organizations confirmed to do business with the DoW, fielded July 17–31, 2026. -->
