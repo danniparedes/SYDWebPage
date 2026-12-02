@@ -126,7 +126,7 @@ html[data-theme="light"] .capture { background: #fff; box-shadow: var(--shadow-c
    ========================================================================== */
 .hero { position: relative; isolation: isolate; overflow: hidden; padding-block: 3.5rem 2.5rem; text-align: center; }
 /* Photo is out of focus (design); the wash on top fades it into the page color */
-.hero::before { content: ""; position: absolute; inset: -1rem; z-index: -2; background: var(--hero-photo, none) center top / cover no-repeat; filter: blur(8px); }
+.hero::before { content: ""; position: absolute; inset: -1rem; z-index: -2; background: var(--hero-photo, none) center top / cover no-repeat; filter: blur(4px); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--t-hero-wash); }
 .hero h1 { font-size: 1.95rem; line-height: 1.15; max-width: 72rem; margin-inline: auto; }
 .hero .lead { max-width: 40rem; margin-inline: auto; font-size: var(--text-sm); }
