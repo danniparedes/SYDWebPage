@@ -2814,7 +2814,8 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    11. FOOTER — hairline on top, brand and tagline left, two link columns, legal line
    ========================================================================== */
-.section.section--footer { --section-padding-block: var(--space-5); background: var(--color-bg); color: var(--color-text-muted); border-top: 1px solid var(--t-line); font-size: var(--text-sm); }
+.section.section--footer { --section-padding-block: var(--space-5); background: color-mix(in srgb, #000 38%, var(--color-bg)); color: var(--color-text-muted); border-top: 1px solid var(--t-line); font-size: var(--text-sm); }
+html[data-theme="light"] .section.section--footer { background: color-mix(in srgb, var(--color-text) 9%, var(--color-bg)); }
 .footer { display: grid; gap: var(--space-5); padding-bottom: var(--space-4); border-bottom: 1px solid var(--t-line); }
 .footer__brand { align-content: start; max-width: 22rem; }
 .footer__brand .logo img { width: 6.5rem; height: auto; }
@@ -4586,7 +4587,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="3c55d61446b2e683e507d8173be31f444412e47be721d60ca47db739a9b301a7">
+            <input type="hidden" name="csrf_token" value="651ca7019d83c806390ee0e0377432d4e8af2819c73daa1425e7f2c8a73208fb">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>

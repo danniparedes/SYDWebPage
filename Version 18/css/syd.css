@@ -327,7 +327,8 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    11. FOOTER — hairline on top, brand and tagline left, two link columns, legal line
    ========================================================================== */
-.section.section--footer { --section-padding-block: var(--space-5); background: var(--color-bg); color: var(--color-text-muted); border-top: 1px solid var(--t-line); font-size: var(--text-sm); }
+.section.section--footer { --section-padding-block: var(--space-5); background: color-mix(in srgb, #000 38%, var(--color-bg)); color: var(--color-text-muted); border-top: 1px solid var(--t-line); font-size: var(--text-sm); }
+html[data-theme="light"] .section.section--footer { background: color-mix(in srgb, var(--color-text) 9%, var(--color-bg)); }
 .footer { display: grid; gap: var(--space-5); padding-bottom: var(--space-4); border-bottom: 1px solid var(--t-line); }
 .footer__brand { align-content: start; max-width: 22rem; }
 .footer__brand .logo img { width: 6.5rem; height: auto; }
