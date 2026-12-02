@@ -124,7 +124,7 @@ html[data-theme="light"] .capture { background: #fff; box-shadow: var(--shadow-c
 /* ==========================================================================
    3. HEROES — a photo under a wash that fades into the page color
    ========================================================================== */
-.hero { position: relative; isolation: isolate; overflow: hidden; padding-block: 3.5rem 2.5rem; text-align: center; }
+.hero { position: relative; isolation: isolate; overflow: hidden; padding-block: var(--section-padding-block); text-align: center; }
 /* Photo is out of focus (design); the wash on top fades it into the page color */
 .hero::before { content: ""; position: absolute; inset: -1rem; z-index: -2; background: var(--hero-photo, none) center top / cover no-repeat; filter: blur(4px); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--t-hero-wash); }
@@ -145,7 +145,6 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 /* Home capture is a smaller frame than the page column */
 .hero--home .hero__visual { max-width: 78%; }
 .hero__soft-break { display: block; }   /* phone: "Bid smarter." gets its own line, as in the design */
-.hero--home { padding-bottom: 1rem; }
 /* Phone: the two notes run wider than the 78% capture so each stays on few lines (design) */
 .hero--home .hero__notes { width: 128%; margin-left: -14%; }
 .hero__visual--small { max-width: 24rem; }
@@ -162,10 +161,10 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
    4. SHARED BANDS
    ========================================================================== */
 .band { padding-block: var(--section-padding-block); }
-.band--tight { padding-block: var(--space-6, 3rem); }
+.band--tight { padding-block: var(--section-padding-block); }  /* same rhythm as every other section */
 
 /* Closing call to action: text left, button right, steel knob fading in at the right edge */
-.cta-band { position: relative; overflow: hidden; padding-block: 6rem; border-top: 1px solid var(--t-line); background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/shared-closing-cta-background.webp") center / cover no-repeat; }
+.cta-band { position: relative; overflow: hidden; padding-block: var(--section-padding-block); border-top: 1px solid var(--t-line); background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/shared-closing-cta-background.webp") center / cover no-repeat; }
 .cta-band .column { position: relative; z-index: 1; display: grid; gap: var(--space-4); align-items: center; }
 .cta-band h2 { font-size: var(--text-xl); max-width: 36rem; }
 .cta-band p { color: var(--color-text-muted); max-width: 36rem; }
@@ -350,7 +349,6 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
   .section { --section-padding-block: 6rem; }
   .section.section--header { --section-padding-block: 1rem; }
   .col h2, .col h3 { font-size: 1.25rem; }
-  .hero { padding-block: 4rem 2rem; }
   .hero h1 { font-size: 2.5rem; }
   .hero__soft-break { display: inline; }
   .section-head h2 { font-size: 2.375rem; }
@@ -407,7 +405,6 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 
 /* Home: more air between the benefits row and the stat cards */
 #benefits { padding-bottom: var(--space-6); }
-#results { padding-top: var(--space-3); }
 
 /* Home problem cards: number, label, placeholder figure, problem text, then what SYD does */
 .problems { padding: 0; list-style: none; counter-reset: none; }
