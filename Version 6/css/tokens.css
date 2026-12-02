@@ -83,7 +83,7 @@
   /* ---- Typography ---- */
   --font-body:    "Poppins", system-ui, sans-serif;
   --font-heading: "Montserrat", system-ui, sans-serif;
-  --line-height-body:    1.6;
+  --line-height-body:    1.7;
   --line-height-heading: 1.2;
 
   /* Type scale (rem = relative to the user's browser font size) */

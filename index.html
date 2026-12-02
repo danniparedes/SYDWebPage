@@ -110,7 +110,7 @@
   /* ---- Typography ---- */
   --font-body:    "Poppins", system-ui, sans-serif;
   --font-heading: "Montserrat", system-ui, sans-serif;
-  --line-height-body:    1.6;
+  --line-height-body:    1.7;
   --line-height-heading: 1.2;
 
   /* Type scale (rem = relative to the user's browser font size) */
@@ -2501,7 +2501,7 @@ a.row__link:hover .row__title { color: var(--color-primary); }
 html { background: var(--color-bg); }
 body { background: var(--color-bg); color: var(--color-text); }
 .column { max-width: 80rem; --column-padding-inline: 1.375rem; }
-.section { --section-padding-block: 2.25rem; }
+.section { --section-padding-block: 3rem; }
 h1, h2, h3 { font-family: var(--font-heading); }
 a { color: var(--t-accent); }
 a:hover { color: var(--color-text); }
@@ -2566,7 +2566,7 @@ html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
 .eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--t-eyebrow); }
 .hero .eyebrow { color: var(--t-accent); }   /* hero label is lime on dark, cobalt on light */
 .eyebrow--bar::before { content: ""; display: block; width: 2rem; height: 0.2rem; margin-bottom: var(--space-3); background: #eff02a; }
-.section-head { display: grid; gap: var(--space-2); max-width: 46rem; text-align: left; margin-inline: 0; }
+.section-head { display: grid; gap: var(--space-3); max-width: 46rem; text-align: left; margin-inline: 0; }
 .section-head--center { text-align: center; margin-inline: auto; }
 .section-head h2 { font-size: var(--text-xl); }
 .section-head__text { color: var(--color-text-muted); }
@@ -2603,10 +2603,10 @@ html[data-theme="light"] .capture { background: #fff; box-shadow: var(--shadow-c
 .card--bar::before { content: ""; display: block; width: 1.75rem; height: 0.2rem; margin-bottom: var(--space-1); background: var(--t-accent); }
 
 /* Columns: a title over a hairline, then text (Home, About) */
-.cols { display: grid; gap: var(--space-4); }
-.col { display: grid; gap: var(--space-2); align-content: start; padding-top: var(--space-3); border-top: 1px solid var(--t-line); }
+.cols { display: grid; gap: var(--space-5); }
+.col { display: grid; gap: var(--space-3); align-content: start; padding-top: var(--space-4); border-top: 1px solid var(--t-line); }
 .col h2, .col h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.4; }
-.col p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.65; }
+.col p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.75; }
 
 /* ==========================================================================
    3. HEROES — a photo under a wash that fades into the page color
@@ -2669,14 +2669,14 @@ html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 /* Below 64em the capture comes first, steps under it (design) */
 .split--top .capture { order: -1; }
 .photo { border-radius: var(--radius-lg); width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-.photo-cards { display: grid; gap: var(--space-4); }
+.photo-cards { display: grid; gap: var(--space-5); }
 .photo-cards img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
 .photo-cards .label { margin-top: var(--space-3); }
-.photo-cards h3 { margin-top: var(--space-1); font-size: var(--text-base); }
+.photo-cards h3 { margin-top: var(--space-2); font-size: var(--text-base); }
 .photo-cards p { color: var(--color-text-muted); font-size: var(--text-sm); }
 /* Copy-alignment blocks (2026-11-30): stat band, tag chips, source note, small label above a heading */
-.stat-band { display: grid; gap: var(--space-4); }
-.stat { display: grid; gap: var(--space-1); align-content: start; padding: var(--space-4); border: 1px solid var(--t-card-border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(6px); }
+.stat-band { display: grid; gap: var(--space-5); }
+.stat { display: grid; gap: var(--space-2); align-content: start; padding: var(--space-5); border: 1px solid var(--t-card-border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(6px); }
 :root[data-theme="light"] .stat { background: rgba(255, 255, 255, 0.7); }
 .stat__label { color: var(--t-eyebrow); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .stat__figure { font-size: 1.0625rem; font-weight: 700; line-height: 1.4; }
@@ -2686,13 +2686,14 @@ html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 .source-note { color: var(--color-text-muted); font-size: 0.8125rem; }
 .label { color: var(--t-eyebrow); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .rows { padding: 0; list-style: none; border-top: 1px solid var(--t-line); }
-.rows__item { display: grid; gap: var(--space-1); padding-block: var(--space-3); border-bottom: 1px solid var(--t-line); }
+.rows__item { display: grid; gap: var(--space-2); padding-block: var(--space-4); border-bottom: 1px solid var(--t-line); }
 .rows__item h3 { font-size: var(--text-sm); }
 .rows__item p { color: var(--color-text-muted); font-size: var(--text-sm); }
 .feature-media { display: grid; gap: var(--space-5); align-items: center; }
 .feature-media h2 { font-size: var(--text-lg); }
 .feature-media p { color: var(--color-text-muted); font-size: var(--text-sm); }
-.stack--loose { gap: var(--space-5); }
+.stack { gap: var(--space-4); }
+.stack--loose { gap: var(--space-6); }
 
 /* ==========================================================================
    6. PRODUCT
@@ -2817,7 +2818,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
    ========================================================================== */
 @media (min-width: 48em) {
   .column { --column-padding-inline: 2.5rem; }
-  .section { --section-padding-block: 2.75rem; }
+  .section { --section-padding-block: 4rem; }
   .section.section--header { --section-padding-block: 1rem; }
   .col h2, .col h3 { font-size: 1.25rem; }
   .hero { padding-block: 4rem 2rem; }
@@ -2856,7 +2857,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
   .grid--4 { grid-template-columns: repeat(4, 1fr); }
   .cap-tabs { grid-template-columns: minmax(14rem, 0.8fr) 2.2fr; }
   .cap-tabs__list { grid-template-columns: 1fr; }
-  .section { --section-padding-block: 3.5rem; }
+  .section { --section-padding-block: 5.5rem; }
   .hero h1 { font-size: 3.4rem; }
   .hero .lead { font-size: 1.125rem; max-width: 46rem; }
   .section-head h2 { font-size: 2.75rem; }
@@ -4430,7 +4431,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="54897be7dc039859c52aab96af6fba5a1a4b290630de81393ac854b2ad096e57">
+            <input type="hidden" name="csrf_token" value="0bdd9130cddd1587df6a9e04de93cf433c899222b48a271136a232d74d1614dd">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
