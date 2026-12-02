@@ -97,7 +97,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Discover government contracts matched to your company’s capabilities, past performance, qualifications and target markets.</p>
                   <ul class="list-plain"><li>Company DNA matching to SAM.gov opportunities</li><li>NAICS and set-aside filtering</li><li>Opportunity fit scoring</li><li>Opportunity monitoring</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-opportunity-scout-portrait.webp')) ?>" alt="Opportunity Scout, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-bid-qualification" aria-labelledby="tab-bid-qualification" data-js="cap-panel">
@@ -111,7 +111,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Evaluate opportunities against your company’s capabilities, eligibility and readiness before committing valuable bid and proposal resources.</p>
                   <ul class="list-plain"><li>Bid readiness scoring</li><li>Contractor eligibility and qualification gaps</li><li>Go/No-Go assessment</li><li>Probability of Win (Pwin)</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-capture-analyst-portrait.webp')) ?>" alt="Capture Analyst, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-rfp-requirements" aria-labelledby="tab-rfp-requirements" data-js="cap-panel">
@@ -125,7 +125,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Break down lengthy solicitations into actionable requirements, identify response gaps and connect requirements to supporting evidence.</p>
                   <ul class="list-plain"><li>Solicitation summaries</li><li>Requirements and compliance matrices</li><li>Source references and evidence mapping</li><li>Ambiguity and contradiction detection</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-project-manager-portrait.webp')) ?>" alt="Project Manager, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-capture-strategy" aria-labelledby="tab-capture-strategy" data-js="cap-panel">
@@ -139,7 +139,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Evaluate your competitive position, identify differentiators and develop persuasive win themes aligned with solicitation requirements and company strengths.</p>
                   <ul class="list-plain"><li>Competitor and incumbent analysis</li><li>SWOT analysis</li><li>Win theme development</li><li>Competitive positioning and differentiation</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-ceo-portrait.webp')) ?>" alt="AI CEO, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-legal-risk" aria-labelledby="tab-legal-risk" data-js="cap-panel">
@@ -153,7 +153,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Review solicitation terms, contractual obligations and regulatory requirements to surface potential risks and inform mitigation strategies.</p>
                   <ul class="list-plain"><li>Contract clause and regulatory analysis</li><li>Risk identification and mitigation strategies</li><li>Clarification questions</li><li>Required documentation identification</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-project-manager-portrait.webp')) ?>" alt="Project Manager, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-financial-pricing" aria-labelledby="tab-financial-pricing" data-js="cap-panel">
@@ -167,7 +167,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Develop pricing strategies informed by company cost models, solicitation requirements and market intelligence to support commercially sound bids.</p>
                   <ul class="list-plain"><li>Cost breakdowns and margin analysis</li><li>Pricing scenarios and contingencies</li><li>Price-to-win analysis</li><li>Deterministic financial calculations</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-pricing-contracts-specialist-portrait.webp')) ?>" alt="Pricing &amp; Contracts Specialist, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
             <div class="cap-tabs__panel" role="tabpanel" id="panel-proposal-development" aria-labelledby="tab-proposal-development" data-js="cap-panel">
@@ -181,7 +181,7 @@ require SITE_ROOT . '/partials/head.php';
                   <p>Bring approved requirements, capture strategy, supporting evidence and pricing into a structured proposal aligned with the solicitation and your company’s voice.</p>
                   <ul class="list-plain"><li>Solicitation-aligned proposal generation</li><li>Evidence-backed proposal content</li><li>Company branding and writing style</li><li>Editable Microsoft Word export</li></ul>
                 </div>
-                <span class="expert-card__portrait" aria-hidden="true"><svg class="icon icon--large" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-person-card"></use></svg></span>
+                <span class="expert-card__portrait"><img src="<?= e(asset('assets/img/product-ai-proposal-manager-portrait.webp')) ?>" alt="Proposal Manager, Digital Expert" width="900" height="681" loading="lazy"></span>
               </div>
             </div>
           </div>
