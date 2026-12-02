@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img">
+  <title>Independent Verification</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path aria-label="Shield" d="M24 7c4.3 3.5 9 4.5 13 5v10.7c0 7.6-4.4 12.9-13 17.3-8.6-4.4-13-9.7-13-17.3V12c4-.5 8.7-1.5 13-5Z" fill="none" stroke="#0B192C" stroke-width="2.8"/>
+    <path aria-label="Verification tick" d="M17.7 23.6l4.3 4.6 8.5-9.5" fill="none" stroke="#2563EB" stroke-width="3.4"/>
+    <path aria-label="Shield status" d="M34 12.5a3 3 0 1 0 6 0 3 3 0 1 0-6 0" fill="#EFF02A" stroke="#0B192C" stroke-width="2"/>
+  </g>
+</svg>
