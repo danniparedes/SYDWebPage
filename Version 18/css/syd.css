@@ -610,3 +610,13 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* Defensible BID split (Home): text and cards on the left, product screen on the right */
 .cards-stack { display: grid; gap: var(--space-3); padding: 0; list-style: none; }
 #defensible-bid .split { align-items: center; }
+
+/* Section rhythm: every second plain section gets a faint tint so neighbours read as separate blocks.
+   Photo bands, the hero and the closing CTA keep their own backgrounds. */
+main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band) {
+  background: color-mix(in srgb, var(--color-text) 4%, var(--color-bg));
+  border-block: 1px solid var(--t-line);
+}
+html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band) {
+  background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg));
+}

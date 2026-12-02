@@ -3098,6 +3098,16 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .cards-stack { display: grid; gap: var(--space-3); padding: 0; list-style: none; }
 #defensible-bid .split { align-items: center; }
 
+/* Section rhythm: every second plain section gets a faint tint so neighbours read as separate blocks.
+   Photo bands, the hero and the closing CTA keep their own backgrounds. */
+main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band) {
+  background: color-mix(in srgb, var(--color-text) 4%, var(--color-bg));
+  border-block: 1px solid var(--t-line);
+}
+html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band) {
+  background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg));
+}
+
 </style>
 </head>
 <body>
@@ -4579,7 +4589,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="411b97428036255e04d2e140552560118fb008263ba3373f74c9564491f091cc">
+            <input type="hidden" name="csrf_token" value="646d40172b27b44a3979defb095b392a81d2bdb04f0ed4ce3645bc4b7163e7c5">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
