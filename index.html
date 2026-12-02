@@ -22,7 +22,7 @@
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('syd-theme') === 'light' ? 'light' : 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
 
   <!-- Switches come from config/site.php; js/features.js hides what is off before the page is drawn. -->
-    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"proof":true,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
+    <script>window.SITE_CONFIG = { features: {"chatBubble":false,"proof":false,"form.aboutYou":true,"form.request":true,"form.details":true,"form.preferences":true,"form.address":true,"form.attachment":true,"form.consent":true,"form.antispam":true,"newsletter":true,"store.filters":true,"store.cart":true,"store.trust":true,"post.author":true,"post.related":true,"admissions.dates":true,"admissions.tuition":true,"admissions.faq":true,"admissions.form":true}, analytics: {"ga4":"","metaPixel":""} };</script>
   <script src="js/features.js?v=1795824979"></script>
 <style>
 /* ==========================================================================
@@ -3068,6 +3068,13 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .overview__steps strong { color: var(--color-text); }
 .overview__benefits { color: var(--color-text-muted); }
 
+/* Mobile: the two hero buttons stack (the longer "Ask us for more information" label no longer fits side by side) */
+.hero__text, .hero__visual { min-width: 0; }
+@media (max-width: 47.99em) {
+  .hero--home .hero__actions { flex-direction: column; width: 100%; border-radius: var(--radius-lg); }
+  .hero--home .hero__actions .btn { width: 100%; white-space: normal; }
+}
+
 </style>
 </head>
 <body>
@@ -3447,21 +3454,6 @@ GROUP</span></a>
     <!-- 06 Proof — hidden until SYD has real customers. Switch on with features.proof in config/site.php.
          Only approved, real content goes here: customer logos, testimonials, measurable results, case studies, security credentials.
          Nothing is invented. Replace each TODO with approved copy first. -->
-        <section class="section" id="proof" aria-labelledby="proof-title">
-      <div class="column stack">
-        <header class="section-head section-head--center">
-          <p class="eyebrow">Proof</p>
-          <h2 id="proof-title">[Headline pending]</h2>
-          <p class="section-head__text">Review placeholder: nothing below is real customer content yet.</p>
-        </header>
-        <!-- Each slot waits for approved, real content with written permission. Nothing is invented. -->
-        <ul class="grid grid--3 proof-slots">
-          <li class="card"><p class="label">Customer logos</p><p>[Placeholder: logo bar, pending customers]</p></li>
-          <li class="card"><p class="label">Testimonials</p><p>[Placeholder: customer quote, name, role and company, pending written permission]</p></li>
-          <li class="card"><p class="label">Results and case studies</p><p>[Placeholder: measurable results, each with a source]</p></li>
-        </ul>
-      </div>
-    </section>
     
     <!-- 07 Conversion — closing band -->
     <section class="section cta-band" id="contact" aria-labelledby="cta-title">
@@ -4545,7 +4537,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="dcdc7da5bec345dd2f92baaf395b4d301a339406b8ddb9769264b2f49b07c1d3">
+            <input type="hidden" name="csrf_token" value="dd62722bb966efcc7fb8d2ad9677e407c6ab64ec4d797ec0e36b4018443bcaa9">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
@@ -4554,6 +4546,102 @@ GROUP</span></a>
         </div>
       </div>
     </section>
+
+  </main>
+<main id="main" data-route="/contact" hidden>
+
+    <section class="section section--page-banner" id="page-banner" aria-labelledby="page-title">
+      <div class="column stack">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="#/">Home</a></li>
+            <li aria-current="page">Privacy policy</li>
+          </ol>
+        </nav>
+        <h1 id="page-title">Privacy policy</h1>
+        <p class="lead">What we collect through this website, why, and what you can ask of us.</p>
+      </div>
+    </section>
+
+    <article class="section section--article" id="article" aria-label="Privacy policy">
+      <div class="column stack stack--loose">
+        <div class="prose">
+          <p>Last updated: [Date]</p>
+
+          <h2>Who we are</h2>
+          <p>This website belongs to SYD Technology Group, [Street address, City, Country]. You can reach us at <a href="mailto:[Email]">[Email]</a>.</p>
+
+          <h2>What we collect, and why</h2>
+          <ul>
+            <li><strong>Contact form:</strong> your name, work email, company, the topic you choose and your message. We use it to answer your request.</li>
+            <li><strong>Spam protection:</strong> a scrambled code made from your internet address (never the address itself), kept for a short time to stop automatic abuse.</li>
+          </ul>
+
+          <h2>How we store it</h2>
+          <p>Each message is emailed to [Email] and a copy is saved on our web server, in a folder that visitors cannot open. We keep messages for [how long, for example 12 months]. [CONFIRM: if messages also go to a CRM such as HubSpot, say so here.]</p>
+
+          <h2>Who can see it</h2>
+          <p>Our staff who answer messages ([roles]), and the companies that run our website and email ([hosting company], [email provider]). We do not sell your information.</p>
+
+          <h2>Cookies</h2>
+          <p>The site uses one technical cookie that keeps our forms safe. It is deleted when you close your browser.</p>
+
+          <h2>Your rights</h2>
+          <p>You can ask to see, correct or delete the information we hold about you by writing to <a href="mailto:[Email]">[Email]</a>. [Name the data-protection law that applies to SYD and the authority people can contact.]</p>
+
+          <h2>Changes</h2>
+          <p>If we change this page, we update the date at the top.</p>
+        </div>
+      </div>
+    </article>
+
+  </main>
+<main id="main" data-route="/contact" hidden>
+
+    <section class="section section--page-banner" id="page-banner" aria-labelledby="page-title">
+      <div class="column stack">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="#/">Home</a></li>
+            <li aria-current="page">Terms of use</li>
+          </ol>
+        </nav>
+        <h1 id="page-title">Terms of use</h1>
+        <p class="lead">The simple rules for using this website.</p>
+      </div>
+    </section>
+
+    <article class="section section--article" id="article" aria-label="Terms of use">
+      <div class="column stack stack--loose">
+        <div class="prose">
+          <p>Last updated: [Date]</p>
+
+          <h2>Using this website</h2>
+          <p>By using this website you agree to these terms. If you do not agree, please do not use it.</p>
+
+          <h2>Our content</h2>
+          <p>The texts, images, logos and designs on this website belong to SYD Technology Group or are used with permission. Please ask us before you copy or republish them.</p>
+
+          <h2>Messages and inquiries</h2>
+          <p>Sending a message does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="#/contact">privacy policy</a>.</p>
+
+          <h2>Information on this site</h2>
+          <p>We work to keep the information correct, but product capabilities and descriptions can change as the platform develops. Please confirm with us before you decide. [CONFIRM: product descriptions on this site describe Defensible BID capabilities that the team still has to verify against what is available at launch.]</p>
+
+          <h2>Links to other websites</h2>
+          <p>We link to other websites for your convenience. We are not responsible for their content.</p>
+
+          <h2>Limits of liability</h2>
+          <p>[Text from SYD's lawyer.]</p>
+
+          <h2>Governing law</h2>
+          <p>[Country and courts that apply.]</p>
+
+          <h2>Contact</h2>
+          <p>Questions about these terms: <a href="mailto:[Email]">[Email]</a>.</p>
+        </div>
+      </div>
+    </article>
 
   </main>
 

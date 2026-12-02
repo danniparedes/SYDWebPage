@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img">
+  <title>Predictable Pricing</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path aria-label="Price sheet" d="M13 8h22a3 3 0 0 1 3 3v26l-4-2.5-5 3-5-3-5 3-5-3-4 2.5V11a3 3 0 0 1 3-3Z" fill="none" stroke="#0B192C" stroke-width="2.8"/>
+    <path aria-label="Pricing rows" d="M16 17h8 M16 24h8" fill="none" stroke="#2563EB" stroke-width="2.8"/>
+    <path aria-label="Fixed amount badge" d="M29 16h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H29a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3Z" fill="#EFF02A" stroke="#0B192C" stroke-width="2"/>
+    <path aria-label="Equals" d="M30.5 21h7 M30.5 25h7" fill="none" stroke="#0B192C" stroke-width="2"/>
+  </g>
+</svg>
