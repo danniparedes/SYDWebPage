@@ -614,12 +614,14 @@ html[data-theme="light"] .section.section--footer { background: color-mix(in srg
 /* Careers statement: network background under the navy wash. Excluded from the tint rule below like the other photo bands. */
 .statement-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/about-approach-background.webp") center / cover no-repeat; }
 
+.roles-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/home-problem-background.webp") center / cover no-repeat; }
+
 /* Section rhythm: every second plain section gets a faint tint so neighbours read as separate blocks.
    Photo bands, the hero and the closing CTA keep their own backgrounds. */
-main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band):not(.statement-band) {
+main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band):not(.statement-band):not(.roles-band) {
   background: color-mix(in srgb, var(--color-text) 4%, var(--color-bg));
   border-block: 1px solid var(--t-line);
 }
-html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band):not(.statement-band) {
+html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band):not(.statement-band):not(.roles-band) {
   background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg));
 }

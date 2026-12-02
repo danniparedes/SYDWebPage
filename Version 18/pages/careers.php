@@ -54,7 +54,7 @@ require SITE_ROOT . '/partials/head.php';
     </section>
 
     <!-- Open roles — title left, one navy role card right -->
-    <section class="section" id="open-roles" aria-labelledby="roles-title">
+    <section class="section roles-band" id="open-roles" aria-labelledby="roles-title">
       <div class="column split split--top">
         <div class="stack">
           <p class="eyebrow">Open roles</p>
