@@ -166,8 +166,6 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 
 /* Closing call to action: text left, button right, steel knob fading in at the right edge */
 .cta-band { position: relative; overflow: hidden; padding-block: 4rem; border-top: 1px solid var(--t-line); background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/shared-closing-cta-background.webp") center / cover no-repeat; }
-.cta-band--knob::after { display: none; content: ""; position: absolute; inset: 0 0 0 auto; width: min(34rem, 55%); background: linear-gradient(90deg, var(--color-bg), transparent 55%), url("../assets/img/shared-closing-cta-background.webp") right center / cover no-repeat; opacity: 0.9; pointer-events: none; }
-html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 .cta-band .column { position: relative; z-index: 1; display: grid; gap: var(--space-4); align-items: center; }
 .cta-band h2 { font-size: var(--text-xl); max-width: 36rem; }
 .cta-band p { color: var(--color-text-muted); max-width: 36rem; }
@@ -376,7 +374,6 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
   .example-question { grid-template-columns: 1fr auto; }
   .band-row { grid-template-columns: 1fr auto; }
   .cta-band .column { grid-template-columns: 1fr auto; }
-  .cta-band--knob::after { display: block; }
   .cta-band--knob:not(.cta-band--center) .column { padding-right: 14rem; }
   .cta-band--center .column { grid-template-columns: 1fr; }
   .contact-card { padding: var(--space-5); }
