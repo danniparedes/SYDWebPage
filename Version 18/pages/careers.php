@@ -32,7 +32,7 @@ require SITE_ROOT . '/partials/head.php';
     </section>
 
     <!-- Statement — one centered paragraph -->
-    <section class="section band--tight" id="statement" aria-label="Why SYD hires">
+    <section class="section band--tight statement-band" id="statement" aria-label="Why SYD hires">
       <div class="column">
         <p class="statement">At SYD, we’re bringing together talented people who are passionate about AI innovation, solving complex business challenges and creating technology that makes a meaningful impact.</p>
       </div>
