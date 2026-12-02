@@ -32,7 +32,7 @@ $cols = [
 
 <?php foreach ($cols as $title => $links): ?>
       <nav class="footer__col" aria-label="<?= e($title) ?>">
-        <h2 class="footer__heading"><?= e($title) ?></h2>
+        <p class="footer__heading"><?= e($title) ?></p>
         <ul class="footer__list">
 <?php foreach ($links as [$label, $href]): ?>
           <li><a class="footer__link" href="<?= e(url($href)) ?>"<?= $href === $current ? ' aria-current="page"' : '' ?>><?= e($label) ?></a></li>
@@ -43,7 +43,7 @@ $cols = [
 
 <?php if ($real($co['address'] ?? '') || $real($co['phone'] ?? '') || $real($co['email'] ?? '')): ?>
       <address class="footer__col footer__address">
-        <h2 class="footer__heading"><?= e($co['name'] ?? '') ?></h2>
+        <p class="footer__heading"><?= e($co['name'] ?? '') ?></p>
 <?php if ($real($co['address'] ?? '')): ?>        <?= e($co['address']) ?><br>
 <?php endif; ?>
 <?php if ($real($co['phone'] ?? '')): ?>        <a href="tel:<?= e(preg_replace('/[^0-9+]/', '', (string) $co['phone'])) ?>"><?= e($co['phone']) ?></a><br>
