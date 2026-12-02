@@ -219,27 +219,34 @@ require SITE_ROOT . '/partials/head.php';
           <h2 id="outcomes-title">Make better-informed bid decisions.</h2>
           <p class="section-head__text">Submit stronger proposals backed by evidence.</p>
         </header>
+        <!-- Overlap layout: each text card sits over the lower edge of its photo; the label is the pill on the card edge. -->
         <div class="photo-cards">
           <article>
             <img src="<?= e(asset('assets/img/home-outcome-bid-economics-people.webp')) ?>"
                  alt="A woman studying a printed spreadsheet at her desk" width="1376" height="768" loading="lazy">
-            <p class="label">Better bid economics</p>
-            <h3>Put your bid budget where you can win.</h3>
-            <p>Spend your time and money on credible opportunities, not long shots, so your team works the pursuits that fit your capabilities and capacity.</p>
+            <div class="photo-cards__card">
+              <p class="label">Better bid economics</p>
+              <h3>Put your bid budget where you can win.</h3>
+              <p>Spend your time and money on credible opportunities, not long shots, so your team works the pursuits that fit your capabilities and capacity.</p>
+            </div>
           </article>
           <article>
             <img src="<?= e(asset('assets/img/home-outcome-evidence-review-people.webp')) ?>"
                  alt="A man marking up a printed proposal with a pencil" width="1376" height="768" loading="lazy">
-            <p class="label">Bid intelligence</p>
-            <h3>Evidence-backed bids, with fewer surprises.</h3>
-            <p>Requirements and proposal statements stay tied to source evidence, so gaps, conflicts and unsupported claims are caught before release, not at final review.</p>
+            <div class="photo-cards__card">
+              <p class="label">Bid intelligence</p>
+              <h3>Evidence-backed bids, with fewer surprises.</h3>
+              <p>Requirements and proposal statements stay tied to source evidence, so gaps, conflicts and unsupported claims are caught before release, not at final review.</p>
+            </div>
           </article>
           <article>
             <img src="<?= e(asset('assets/img/home-outcome-data-protection-people.webp')) ?>"
                  alt="A woman working quietly at a laptop in a calm office" width="1376" height="768" loading="lazy">
-            <p class="label">Data protection</p>
-            <h3>Keep your knowledge protected.</h3>
-            <p>Put your approved company knowledge to work across every pursuit. Retain valuable business intelligence while keeping proprietary information private.</p>
+            <div class="photo-cards__card">
+              <p class="label">Data protection</p>
+              <h3>Keep your knowledge protected.</h3>
+              <p>Put your approved company knowledge to work across every pursuit. Retain valuable business intelligence while keeping proprietary information private.</p>
+            </div>
           </article>
         </div>
       </div>
