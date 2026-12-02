@@ -289,7 +289,8 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* ==========================================================================
    8. CAREERS AND AI ENGINEER
    ========================================================================== */
-.statement { max-width: 44rem; margin-inline: auto; text-align: center; font-size: var(--text-sm); }
+.statement { max-width: 52rem; margin-inline: auto; text-align: center; font-size: 1.375rem; font-weight: 500; line-height: 1.5; text-wrap: balance; }
+@media (min-width: 64em) { .statement { font-size: 1.75rem; } }
 .role-card { padding: var(--space-4); border: 1px solid var(--t-card-border); border-radius: var(--radius-lg); background: var(--t-card); }
 .role-card p { color: var(--color-text-muted); font-size: var(--text-sm); }
 .role-card h3 { font-size: var(--text-base); }
