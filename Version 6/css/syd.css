@@ -153,10 +153,10 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 .hero--left { text-align: left; }
 .hero__caption { margin-top: var(--space-3); text-align: center; font-weight: 700; font-size: var(--text-sm); }
 .hero--home    { --hero-photo: url("../assets/img/home-hero-background.webp"); }
-.hero--product { --hero-photo: url("../assets/img/home-hero-background.webp"); }
-.hero--about   { --hero-photo: url("../assets/img/about-banner-background.webp"); }
+.hero--product { --hero-photo: url("../assets/img/product-hero-background.webp"); }
+.hero--about   { --hero-photo: url("../assets/img/about-hero-background.webp"); }
 .hero--careers { --hero-photo: url("../assets/img/careers-hero-background.webp"); }
-.hero--contact { --hero-photo: url("../assets/img/careers-hero-background.webp"); }
+.hero--contact { --hero-photo: url("../assets/img/contact-hero-background.webp"); }
 
 /* ==========================================================================
    4. SHARED BANDS
@@ -165,7 +165,7 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 .band--tight { padding-block: var(--space-5); }
 
 /* Closing call to action: text left, button right, steel knob fading in at the right edge */
-.cta-band { position: relative; overflow: hidden; padding-block: 4rem; border-top: 1px solid var(--t-line); }
+.cta-band { position: relative; overflow: hidden; padding-block: 4rem; border-top: 1px solid var(--t-line); background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/shared-closing-cta-background.webp") center / cover no-repeat; }
 .cta-band--knob::after { display: none; content: ""; position: absolute; inset: 0 0 0 auto; width: min(34rem, 55%); background: linear-gradient(90deg, var(--color-bg), transparent 55%), url("../assets/img/shared-closing-cta-background.webp") right center / cover no-repeat; opacity: 0.9; pointer-events: none; }
 html[data-theme="light"] .cta-band--knob::after { opacity: 0.55; }
 .cta-band .column { position: relative; z-index: 1; display: grid; gap: var(--space-4); align-items: center; }
@@ -266,7 +266,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .safeguard h3 { font-size: var(--text-base); }
 .safeguard p { font-size: var(--text-sm); color: var(--color-text-muted); max-width: 20rem; }
 
-.photo-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/about-banner-background.webp") center / cover no-repeat; }
+.photo-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/product-security-background.webp") center / cover no-repeat; }
 .photo-band ul { padding: 0; list-style: none; }
 .photo-band .card { background: var(--t-card); }
 
@@ -303,7 +303,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .job-card h2 { font-size: var(--text-base); }
 .job-card p, .job-card li { color: var(--color-text-muted); font-size: var(--text-sm); }
 .job-card__part { padding-top: var(--space-4); border-top: 1px solid var(--t-line); }
-.job-band { background: linear-gradient(var(--t-photo-wash), var(--color-bg) 92%), url("../assets/img/careers-hero-background.webp") center top / cover no-repeat; }
+.job-band { background: linear-gradient(var(--t-photo-wash), var(--color-bg) 92%), url("../assets/img/ai-engineer-header-background.webp") center top / cover no-repeat; }
 
 /* ==========================================================================
    9. AI CEO
@@ -430,7 +430,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 .photo-fade::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--fade-photo) center / cover no-repeat; opacity: 0.3; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%); }
 :root[data-theme="light"] .photo-fade::before { opacity: 0.18; }
 
-#why-bids-go-wrong { --fade-photo: url("../assets/img/product-security-background.webp"); }
+#why-bids-go-wrong { --fade-photo: url("../assets/img/home-problem-background.webp"); }
 
 /* Expert profile page: placeholder tile while a portrait is pending */
 .expert-hero__placeholder { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--t-card-border); border-radius: var(--radius-lg); background: var(--t-card); color: var(--color-text-muted); }
@@ -465,7 +465,7 @@ html[data-theme="light"] .icon-list__icon { background: #eaf2ff; }
 /* Leadership photo: same square frame as the placeholder tile */
 .leader__portrait--photo { object-fit: cover; padding: 0; }
 
-#approach { --fade-photo: url("../assets/img/about-story-background.webp"); }
+#approach { --fade-photo: url("../assets/img/about-approach-background.webp"); }
 
 /* Home "How it works": five step tabs beside the product screen */
 .steps { display: grid; gap: var(--space-4); }
