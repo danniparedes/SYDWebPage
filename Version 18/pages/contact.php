@@ -22,7 +22,7 @@ require SITE_ROOT . '/partials/head.php';
         <div class="hero__text">
           <p class="eyebrow">Contact SYD</p>
           <h1 id="contact-title">Let’s talk.</h1>
-          <p class="lead">Ask about Defensible BID, request more information, or tell us how we can help.</p>
+          <p class="lead">Ask about SYD Bid, request more information, or tell us how we can help.</p>
         </div>
 
         <div class="contact-card">

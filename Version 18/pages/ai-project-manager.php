@@ -4,7 +4,7 @@ require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'ai-project-manager',
     'title'       => 'Project Manager',
-    'description' => 'Meet the Project Manager, the Defensible BID Digital Expert who carries proposal commitments into delivery.',
+    'description' => 'Meet the Project Manager, the SYD Bid Digital Expert who carries proposal commitments into delivery.',
 ];
 $expertKey = 'ai-project-manager';
 require SITE_ROOT . '/partials/head.php';

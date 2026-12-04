@@ -27,7 +27,7 @@ $cols = [
           <img class="logo__img--dark" src="<?= e(asset('assets/img/syd-logo-white.png')) ?>" alt="<?= e(config('site_name')) ?>" width="140" height="44">
           <img class="logo__img--light" src="<?= e(asset('assets/img/syd-logo.png')) ?>" alt="" width="140" height="44">
         </a>
-        <p class="footer__tagline">Defensible BID: AI bid and proposal software for government contracting, built on SYD.</p>
+        <p class="footer__tagline">SYD Bid: AI bid and proposal software for government contracting, built on SYD technology.</p>
         <p><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Ask us for more information</a></p>
       </div>
 

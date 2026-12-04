@@ -11,7 +11,7 @@
 return [
 
     'site_name'   => 'SYD Technology Group',
-    'description' => 'Defensible BID, built on SYD, brings opportunity discovery, bid qualification, capture strategy and proposal development into one workflow for government contractors.',
+    'description' => 'SYD Bid brings opportunity discovery, bid qualification, capture strategy and proposal development into one workflow for government contractors.',
     'lang'        => 'en',
     /* How page links look:
        'query'  index.php?p=contact   works on ANY server (default)

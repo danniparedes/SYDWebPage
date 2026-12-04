@@ -43,7 +43,7 @@ Pages use `index.php?p=<name>`. Names: `index`, `product`, `ai-ceo`, `about`, `c
 ## Open items (do not ship until resolved)
 Waiting on others (questions are in the email to the SYD team):
 - Sergio: confirm the five "Why AI architecture matters" points against launch capabilities.
-- Partner discovery: can Defensible BID find NEW teaming partners, or only manage existing ones? ("Build the right team" card on Home.)
+- Partner discovery: can SYD Bid find NEW teaming partners, or only manage existing ones? ("Build the right team" card on Home.)
 - Metrics: which of the six "Measure what matters" items are available now vs planned. The status tags were removed from the page; add an Available/Planned tag per row only if the team wants it shown.
 - Held numbers: "at least 25%", "50%" and any win-rate figure stay off the site until SYD has sourced results.
 - Diego: approve the drafted step 1-5 descriptions under How it works. Answered 2026-12-01: the platform never submits proposals; the client's team submits (site text updated).
@@ -83,7 +83,7 @@ Name, traits and quote are from SYD; taglines, cards and example questions are D
 
 ## 2026-12-01 team review round (Diego) — items A and B applied
 - "Book a demo" is now "Ask us for more information" (Contact); "See how it works" links to `product#overview-video` (written overview placeholder until the video exists).
-- Home order: hero, outcome boxes (More Bids / Spend Less / Win More, no numbers), Why AI architecture matters, Defensible BID, Who it's for (Go/No-Go example + teaming message), Measure what matters, outcomes photo cards, AI built for government contracting, How it works, proof, CTA.
+- Home order: hero, outcome boxes (More Bids / Spend Less / Win More, no numbers), Why AI architecture matters, SYD Bid, Who it's for (Go/No-Go example + teaming message), Measure what matters, outcomes photo cards, AI built for government contracting, How it works, proof, CTA.
 - Dark-theme logo: Y is yellow (old white-Y file kept in assets/img/_archive/).
 - Waiting on confirmation: Sergio (architecture wording), partner discovery, metric status (Available/Planned), step 1-5 copy under How it works was drafted by us.
 - Held numbers: "at least 25%", "50%", win-rate figure.
@@ -94,7 +94,7 @@ Name, traits and quote are from SYD; taglines, cards and example questions are D
 - Contact form validates; delivery needs `mail.to`/`from` in config/site.local.php (log driver until then). Video link points to SYD SharePoint (confirm public access). Roster count is 6. Indexing waits for the WordPress move.
 
 ## 2026-12-01 Diego round, items 1-5 and polish
-- Naming rule: SYD = company and technology; Defensible BID = the product. Applied to Product, About, Careers, page titles and descriptions, footer tagline, `config/site.php` description and expert page descriptions.
+- Naming rule: SYD = company and technology; SYD Bid = the product (renamed from Defensible BID on 2026-12-04). Applied to Product, About, Careers, page titles and descriptions, footer tagline, `config/site.php` description and expert page descriptions.
 - Human control wording ("human control over all decisions and steps") on Product, About, the AI CEO page cards and Home step 5; repeated lines trimmed.
 - Product capability panels use the six real experts (eyebrow "Digital Expert · <name>" and matching portrait). Two repeat by design: Capture Analyst (Bid qualification, Capture strategy) and Pricing & Contracts Specialist (Legal & risk, Pricing). Daniel approved.
 - Spacing: all `main > section` use the same vertical padding (4.5rem mobile, 6rem tablet, 8rem desktop via `--section-padding-block`); `.band--tight`, hero and cta-band follow it. Do not add per-section padding overrides.

@@ -42,7 +42,7 @@ require SITE_ROOT . '/partials/head.php';
         </div>
         <div class="grid grid--3 story-notes">
           <p>Recognizing the potential of AI, our team began exploring how AI agents could streamline these processes. However, limitations around accuracy, disconnected workflows and escalating token-based costs highlighted the need for a fundamentally different approach.</p>
-          <p>This led to SYD’s proprietary AI technology and Defensible BID, a purpose-built platform that brings specialized government contracting intelligence, coordinated Digital Experts and company-specific knowledge together in one secure environment.</p>
+          <p>This led to SYD’s proprietary AI technology and SYD Bid, a purpose-built platform that brings specialized government contracting intelligence, coordinated Digital Experts and company-specific knowledge together in one secure environment.</p>
           <p>Our goal is to give contractors the capabilities of a highly coordinated bid and proposal team, supported by technology they can trust.</p>
         </div>
       </div>
@@ -158,7 +158,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="stack">
           <h2 id="cta-title">Building the Future of Intelligent Government Contracting.</h2>
-          <p>Discover how Defensible BID can transform your bid and proposal capabilities.</p>
+          <p>Discover how SYD Bid can transform your bid and proposal capabilities.</p>
         </div>
         <p class="cta-band__buttons">
           <a class="btn btn--outline btn--small" href="<?= e(url('product')) ?>">Explore the platform</a>

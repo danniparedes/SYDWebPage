@@ -5,7 +5,7 @@ require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'careers',
     'title'       => 'Careers',
-    'description' => 'Join SYD and help build proprietary AI technology and Defensible BID for government contracting.',
+    'description' => 'Join SYD and help build proprietary AI technology and SYD Bid for government contracting.',
 ];
 require SITE_ROOT . '/partials/head.php';
 ?>

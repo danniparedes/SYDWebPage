@@ -41,7 +41,7 @@ require SITE_ROOT . '/partials/head.php';
           <p>Sending a message does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="<?= e(url('privacy')) ?>">privacy policy</a>.</p>
 
           <h2>Information on this site</h2>
-          <p>We work to keep the information correct, but product capabilities and descriptions can change as the platform develops. Please confirm with us before you decide. [CONFIRM: product descriptions on this site describe Defensible BID capabilities that the team still has to verify against what is available at launch.]</p>
+          <p>We work to keep the information correct, but product capabilities and descriptions can change as the platform develops. Please confirm with us before you decide. [CONFIRM: product descriptions on this site describe SYD Bid capabilities that the team still has to verify against what is available at launch.]</p>
 
           <h2>Links to other websites</h2>
           <p>We link to other websites for your convenience. We are not responsible for their content.</p>

@@ -5,8 +5,8 @@
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'product',
-    'title'       => 'Defensible BID — AI Bid and Proposal Software',
-    'description' => 'Defensible BID, built on SYD, brings specialized government contracting expertise into opportunity discovery, bid qualification, capture strategy and proposal development.',
+    'title'       => 'SYD Bid — AI Bid and Proposal Software',
+    'description' => 'SYD Bid brings specialized government contracting expertise into opportunity discovery, bid qualification, capture strategy and proposal development.',
 ];
 require SITE_ROOT . '/partials/head.php';
 ?>
@@ -22,7 +22,7 @@ require SITE_ROOT . '/partials/head.php';
         <div class="hero__text">
           <p class="eyebrow">AI bid and proposal software</p>
           <h1 id="hero-title">Pursue better-fit contracts. Build more competitive bids.</h1>
-          <p class="lead">Defensible BID applies specialized government contracting AI expertise across opportunity discovery, bid qualification, capture strategy and proposal development, reducing bid preparation time and improving competitiveness.</p>
+          <p class="lead">SYD Bid applies specialized government contracting AI expertise across opportunity discovery, bid qualification, capture strategy and proposal development, reducing bid preparation time and improving competitiveness.</p>
           <p class="hero__actions">
             <a class="btn btn--primary" href="<?= e(url('contact')) ?>">Ask us for more information</a>
             <a class="btn btn--outline" href="#overview-video">See how it works</a>
@@ -46,7 +46,7 @@ require SITE_ROOT . '/partials/head.php';
         <header class="section-head section-head--center">
           <p class="eyebrow">See how it works</p>
           <h2 id="overview-title">One coordinated workflow, from opportunity to proposal.</h2>
-          <p class="section-head__text">A short overview of what Defensible BID does for your team. Watch the video, or read the steps below.</p>
+          <p class="section-head__text">A short overview of what SYD Bid does for your team. Watch the video, or read the steps below.</p>
         </header>
         <!-- Video lives on SYD's SharePoint (Sergio's OneDrive); address in config/site.php > video. With video.embed filled in, the buttons open a pop-up player; without it they open video.link in a new tab.
              CONFIRM before launch: visitors outside SYD must be able to open it ("Anyone with the link"), or host the .mp4 on the site. -->
@@ -71,9 +71,9 @@ require SITE_ROOT . '/partials/head.php';
     <section class="section" id="advantage" aria-labelledby="advantage-title">
       <div class="column advantage">
         <div class="stack">
-          <p class="eyebrow eyebrow--bar">The Defensible BID advantage</p>
+          <p class="eyebrow eyebrow--bar">The SYD Bid advantage</p>
           <h2 id="advantage-title">Intelligence built around your business.</h2>
-          <p>Defensible BID applies its embedded government contracting expertise to your company’s capabilities, past performance, technical differentiators, personnel and pricing models to inform smarter bid decisions.</p>
+          <p>SYD Bid applies its embedded government contracting expertise to your company’s capabilities, past performance, technical differentiators, personnel and pricing models to inform smarter bid decisions.</p>
           <ul class="icon-list">
             <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-target"></use></svg></span><div><h3 class="icon-list__title">Better-fit opportunities</h3><p>Identify contracts aligned with your company’s strengths and qualifications.</p></div></li>
             <li><span class="icon-list__icon"><svg class="icon icon--small" aria-hidden="true"><use href="<?= e(asset('assets/icons/sprite.svg')) ?>#icon-database"></use></svg></span><div><h3 class="icon-list__title">Smarter bid investment</h3><p>Identify qualification gaps before committing valuable resources.</p></div></li>
@@ -287,7 +287,7 @@ require SITE_ROOT . '/partials/head.php';
         <header class="section-head section-head--center">
           <p class="eyebrow">Verification and accountability</p>
           <h2 id="verification-title">Identify Critical Bid Issues Before Submission</h2>
-          <p>Defensible BID traces solicitation requirements and proposal statements to supporting evidence. Independent AI verification and comprehensive auditing identify gaps, inconsistencies and unsupported claims before submission.</p>
+          <p>SYD Bid traces solicitation requirements and proposal statements to supporting evidence. Independent AI verification and comprehensive auditing identify gaps, inconsistencies and unsupported claims before submission.</p>
         </header>
         <ul class="grid grid--5 issue-grid">
           <li class="card">
@@ -342,7 +342,7 @@ require SITE_ROOT . '/partials/head.php';
         <header class="section-head section-head--center">
           <p class="eyebrow">Security and data privacy</p>
           <h2 id="security-title">Adopt AI Without Compromising Security, Bid Integrity or Driving Up Costs</h2>
-          <p>Defensible BID is built on SYD technology to protect proprietary company information, ground AI-generated outputs in supporting evidence and identify unsupported claims before they become costly business risks.</p>
+          <p>SYD Bid is built on SYD technology to protect proprietary company information, ground AI-generated outputs in supporting evidence and identify unsupported claims before they become costly business risks.</p>
         </header>
         <ul class="grid grid--4">
           <li class="card card--center">
@@ -397,7 +397,7 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column">
         <div class="stack">
           <h2 id="cta-title">Pursue the right bids. Make every bid hour count.</h2>
-          <p>See how Defensible BID brings company intelligence, specialized AI functionality and proposal verification together to streamline your government contracting process.</p>
+          <p>See how SYD Bid brings company intelligence, specialized AI functionality and proposal verification together to streamline your government contracting process.</p>
         </div>
         <p><a class="btn btn--primary" href="<?= e(url('contact')) ?>">Ask us for more information</a></p>
       </div>

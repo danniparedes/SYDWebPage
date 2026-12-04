@@ -607,9 +607,9 @@ html[data-theme="light"] .section.section--footer { background: color-mix(in srg
 .video-dialog__fallback { margin-top: var(--space-2); text-align: center; font-size: var(--text-sm); }
 .video-dialog__fallback a { color: #fff; text-decoration: underline; }
 
-/* Defensible BID split (Home): text and cards on the left, product screen on the right */
+/* SYD Bid split (Home): text and cards on the left, product screen on the right */
 .cards-stack { display: grid; gap: var(--space-3); padding: 0; list-style: none; }
-#defensible-bid .split { align-items: center; }
+#syd-bid .split { align-items: center; }
 
 /* Careers statement: network background under the navy wash. Excluded from the tint rule below like the other photo bands. */
 .statement-band { background: linear-gradient(var(--t-photo-wash), var(--t-photo-wash)), url("../assets/img/about-approach-background.webp") center / cover no-repeat; }

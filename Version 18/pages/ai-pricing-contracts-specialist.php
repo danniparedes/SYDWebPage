@@ -4,7 +4,7 @@ require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'ai-pricing-contracts-specialist',
     'title'       => 'Pricing & Contracts Specialist',
-    'description' => 'Meet the Pricing & Contracts Specialist, the Defensible BID Digital Expert who organizes rates, costs and pricing assumptions.',
+    'description' => 'Meet the Pricing & Contracts Specialist, the SYD Bid Digital Expert who organizes rates, costs and pricing assumptions.',
 ];
 $expertKey = 'ai-pricing-contracts-specialist';
 require SITE_ROOT . '/partials/head.php';

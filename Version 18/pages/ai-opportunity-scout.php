@@ -4,7 +4,7 @@ require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'ai-opportunity-scout',
     'title'       => 'Opportunity Scout',
-    'description' => 'Meet the Opportunity Scout, the Defensible BID Digital Expert who finds opportunities that fit your business.',
+    'description' => 'Meet the Opportunity Scout, the SYD Bid Digital Expert who finds opportunities that fit your business.',
 ];
 $expertKey = 'ai-opportunity-scout';
 require SITE_ROOT . '/partials/head.php';

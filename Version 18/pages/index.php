@@ -3,14 +3,14 @@
    Header, footer, menu and chat bubble come from partials/ and config/site.php.
    Copy and section order follow Louise's Canva wireframe (2026-11-30): above the fold, relevance and problem, value,
    differentiation, how it works, proof, call to action.
-   Team review 2026-12-01 (Diego): SYD technology first, then Defensible BID; outcome boxes carry no numbers until SYD has its own results;
+   Team review 2026-12-01 (Diego): SYD technology first, then SYD Bid; outcome boxes carry no numbers until SYD has its own results;
    "Why bids go wrong" replaced by "Measure what matters". Any number shown needs a source first, else [NUMBER NEEDED — source required].
    Items waiting on product confirmation are marked CONFIRM in comments. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'index',
     'title'       => 'SYD — AI-Powered Government Contracting Software',
-    'description' => 'SYD technology powers Defensible BID, specialized government contracting AI that streamlines opportunity discovery, bid qualification, capture strategy and proposal development.',
+    'description' => 'SYD technology powers SYD Bid, specialized government contracting AI that streamlines opportunity discovery, bid qualification, capture strategy and proposal development.',
 ];
 require SITE_ROOT . '/partials/head.php';
 ?>
@@ -102,13 +102,13 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- Defensible BID — the government contracting product built on SYD technology -->
-    <section class="section band--tight" id="defensible-bid" aria-labelledby="defensible-bid-title">
+    <!-- SYD Bid — the government contracting product built on SYD technology -->
+    <section class="section band--tight" id="syd-bid" aria-labelledby="syd-bid-title">
       <div class="column split">
         <div class="stack">
-          <p class="eyebrow">Defensible BID</p>
-          <h2 id="defensible-bid-title">The government contracting product built on SYD.</h2>
-          <p class="section-head__text">Built on SYD’s proprietary AI technology, Defensible BID brings opportunity discovery, bid qualification, capture strategy and proposal development into one coordinated platform.</p>
+          <p class="eyebrow">SYD Bid</p>
+          <h2 id="syd-bid-title">The government contracting product built on SYD.</h2>
+          <p class="section-head__text">Built on SYD’s proprietary AI technology, SYD Bid brings opportunity discovery, bid qualification, capture strategy and proposal development into one coordinated platform.</p>
           <ul class="cards-stack">
             <li class="card card--bar">
               <h3>Expand bid and proposal capabilities</h3>
@@ -119,11 +119,11 @@ require SITE_ROOT . '/partials/head.php';
               <p>Keep proprietary company data private and verify AI-generated outputs against supporting evidence.</p>
             </li>
           </ul>
-          <p><a class="btn btn--blue" href="<?= e(url('product')) ?>">Explore Defensible BID</a></p>
+          <p><a class="btn btn--blue" href="<?= e(url('product')) ?>">Explore SYD Bid</a></p>
         </div>
         <figure class="capture capture--dark">
           <img class="capture__img" src="<?= e(asset('assets/img/product-capture-audit-center.webp')) ?>"
-               alt="Defensible BID product screen: audit center" width="1195" height="675" loading="lazy">
+               alt="SYD Bid product screen: audit center" width="1195" height="675" loading="lazy">
         </figure>
       </div>
     </section>
@@ -157,7 +157,7 @@ require SITE_ROOT . '/partials/head.php';
         <!-- Teaming message (CONFIRM: partner-discovery capability before publishing this wording) -->
         <div class="callout-card stack">
           <h3>Build the right team for every opportunity</h3>
-          <p>Defensible BID helps you manage existing teaming partners, identify potential new partners and assess which combination best fits an opportunity—all in one place.</p>
+          <p>SYD Bid helps you manage existing teaming partners, identify potential new partners and assess which combination best fits an opportunity—all in one place.</p>
         </div>
       </div>
     </section>
@@ -305,7 +305,7 @@ require SITE_ROOT . '/partials/head.php';
             </div>
             <div class="steps__panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" data-js="cap-panel">
               <p class="steps__count">Step 5 of 5</p>
-              <p>Checks proposal content against requirements and supporting evidence, then prepares it for submission. Defensible BID never submits anything: a member of your team reviews, approves and submits the final proposal.</p>
+              <p>Checks proposal content against requirements and supporting evidence, then prepares it for submission. SYD Bid never submits anything: a member of your team reviews, approves and submits the final proposal.</p>
             </div>
             <figure class="capture">
               <img class="capture__img" src="<?= e(asset('assets/img/product-capture-mission-control.webp')) ?>"
