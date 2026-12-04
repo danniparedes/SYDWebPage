@@ -87,7 +87,7 @@ require SITE_ROOT . '/partials/head.php';
     <section class="section band--tight" id="technology" aria-labelledby="technology-title">
       <div class="column feature-media">
         <img class="photo" src="<?= e(asset('assets/img/home-technology-architecture.webp')) ?>"
-             alt="Steel and glass building structure seen from below" width="1376" height="768" loading="lazy">
+             alt="Two colleagues direct a glowing AI core inside a secure glass tower, with modular panels docking around it" width="1376" height="768" loading="lazy">
         <div class="stack">
           <h2 id="technology-title">Why AI architecture matters</h2>
           <p>SYD brings specialized Digital Experts together in a private environment, with independent verification, traceable work and human control throughout the process.</p>
