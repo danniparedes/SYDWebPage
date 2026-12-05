@@ -152,6 +152,10 @@ html[data-theme="light"] .hero--home .btn--outline { background: rgba(255, 255, 
 .hero--left { text-align: left; }
 .hero__caption { margin-top: var(--space-3); text-align: center; font-weight: 700; font-size: var(--text-sm); }
 .hero--home    { --hero-photo: url("../assets/img/home-hero-background.webp"); }
+/* Home hero video: sits above the poster photo and under the wash; the poster stays sharp (no blur) so the swap is invisible */
+.hero--home::before { filter: none; }
+.hero__video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+@media (prefers-reduced-motion: reduce) { .hero__video { display: none; } }
 .hero--product { --hero-photo: url("../assets/img/product-hero-background.webp"); }
 .hero--about   { --hero-photo: url("../assets/img/about-hero-background.webp"); }
 .hero--careers { --hero-photo: url("../assets/img/careers-hero-background.webp"); }

@@ -22,6 +22,11 @@ require SITE_ROOT . '/partials/head.php';
 
     <!-- 01 Above the fold — hero with product screen and three callouts, stat band, then the AI architecture message -->
     <section class="section hero hero--home" id="hero" aria-labelledby="hero-title">
+      <!-- Background loop: muted and decorative. The poster image shows while it loads and for visitors who prefer reduced motion. -->
+      <video class="hero__video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"
+             poster="<?= e(asset('assets/img/home-hero-background.webp')) ?>">
+        <source src="<?= e(asset('assets/video/home-hero-background.mp4')) ?>" type="video/mp4">
+      </video>
       <div class="column">
         <div class="hero__text">
           <p class="eyebrow">AI-powered government contracting software</p>
