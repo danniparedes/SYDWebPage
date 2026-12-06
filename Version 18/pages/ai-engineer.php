@@ -1,5 +1,5 @@
 <?php
-/* AI ENGINEER — job detail page, rebuilt from the AI Engineer desktop PDF (2026-11-27). Apply button: TODO destination pending. */
+/* AI ENGINEER — job detail page, rebuilt from the AI Engineer desktop PDF (2026-11-27). Apply button opens the careers application form. */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'ai-engineer',
@@ -40,8 +40,7 @@ require SITE_ROOT . '/partials/head.php';
             <h2 id="mindset-title">Mindset</h2>
             <p><strong>High learning agility (Learnability).</strong> We are looking for someone who enjoys researching, testing new technologies, and has the ability to tackle unknown challenges to find effective solutions.</p>
           </section>
-          <!-- TODO: Apply now destination (mailbox or form) pending -->
-          <p><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Apply Now <span aria-hidden="true">→</span></a></p>
+          <p><a class="btn btn--primary btn--small" href="<?= e(url('careers#apply')) ?>">Apply Now <span aria-hidden="true">→</span></a></p>
         </article>
       </div>
     </section>

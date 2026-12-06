@@ -1,6 +1,6 @@
 <?php
 /* CAREERS — SYD Careers page, rebuilt from the Careers desktop/tablet/mobile PDFs (2026-11-27).
-   Résumé button: TODO route to the hiring mailbox or form once SYD supplies it. */
+   Application form (#apply) with résumé upload added 2026-12-06 (Diego). */
 require_once dirname(__DIR__) . '/php/bootstrap.php';
 $page = [
     'id'          => 'careers',
@@ -71,6 +71,78 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
+    <!-- Apply online (Diego, 2026-12-06): application form with résumé upload. Posts to php/handlers/careers.php.
+         CRM integration (HubSpot) comes with the WordPress move; if it is not feasible, SYD creates a recruitment mailbox
+         and sets forms.careers.to in config/site.php. -->
+    <section class="section" id="apply" aria-labelledby="apply-title">
+      <div class="column">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Apply online</p>
+          <h2 id="apply-title">Send us your application</h2>
+          <p class="section-head__text">Tell us about yourself and attach your résumé. We read every application.</p>
+        </div>
+        <div class="contact-card">
+          <form class="form" action="php/handlers/careers.php" method="post" enctype="multipart/form-data" data-js="form"
+                data-success="Thank you! We received your application and will be in touch if there is a fit.">
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-first">First name</label>
+                <input class="form__control" id="ap-first" name="first_name" type="text" autocomplete="given-name" placeholder="First name" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-last">Last name</label>
+                <input class="form__control" id="ap-last" name="last_name" type="text" autocomplete="family-name" placeholder="Last name" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-email">Email</label>
+                <input class="form__control" id="ap-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="ap-phone">Phone</label>
+                <input class="form__control" id="ap-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number">
+              </div>
+            </div>
+            <div class="form__field">
+              <label class="form__label form__label--required" for="ap-role">Role</label>
+              <select class="form__control" id="ap-role" name="role" required>
+                <option value="" selected disabled>Select a role</option>
+                <option>AI Engineer (Inference &amp; Architecture Focus)</option>
+                <option>General application</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="ap-linkedin">LinkedIn profile</label>
+              <input class="form__control" id="ap-linkedin" name="linkedin_url" type="url" placeholder="https://www.linkedin.com/in/your-name">
+            </div>
+            <div class="form__field">
+              <label class="form__label form__label--required" for="ap-file">Résumé</label>
+              <input class="form__control form__control--file" id="ap-file" name="attachment" type="file" accept=".pdf,.doc,.docx" required>
+              <p class="form__hint">PDF, DOC or DOCX, up to 5 MB.</p>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="ap-message">Anything you would like us to know</label>
+              <textarea class="form__control form__control--area" id="ap-message" name="message" placeholder="Optional"></textarea>
+            </div>
+            <label class="form__check">
+              <input type="checkbox" name="accept_terms" value="yes" required>
+              <span>I agree that SYD may use these details to review my application, as described in the <a href="<?= e(url('privacy')) ?>">privacy policy</a>.</span>
+            </label>
+            <!-- Spam trap: hidden from people, bots tend to fill it. -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+            </div>
+            <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">
+            <input type="hidden" name="source_page" value="<?= e($page['id']) ?>.php">
+            <div class="form__status" role="status" data-js="form-status" hidden></div>
+            <p class="form__note">* Required fields</p>
+            <p><button class="btn btn--primary btn--small" type="submit" data-loading-label="Sending…">Send application</button></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- Closing call to action — centered, one button -->
     <section class="section cta-band cta-band--knob cta-band--center" id="contact" aria-labelledby="cta-title">
       <div class="column">
@@ -78,8 +150,7 @@ require SITE_ROOT . '/partials/head.php';
           <h2 id="cta-title">Interested in Joining Our Team?</h2>
           <p>If you’re excited about what we’re building, we’d love to hear from you, even if you don’t see a current opportunity that matches your expertise.</p>
         </div>
-        <!-- TODO: résumé destination (mailbox or form) pending -->
-        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="<?= e(url('contact')) ?>">Send Us Your Resume</a></p>
+        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="#apply">Apply Online</a></p>
       </div>
     </section>
 

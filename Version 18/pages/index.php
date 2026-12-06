@@ -56,8 +56,25 @@ require SITE_ROOT . '/partials/head.php';
       </div>
     </section>
 
-    <!-- Outcome boxes — More Bids, Spend Less, Win More. One line each, no numbers: SYD's own results are not validated yet.
-         Held until supporting results exist: "Increase your bids by at least 25%", "Reduce proposal costs by 50%", and a win-rate figure. -->
+    <!-- Outcome boxes — More Bids, Spend Less, Win More. Each carries ONE external industry benchmark (Diego, 2026-12-06), labeled as an
+         industry benchmark and never as a SYD result. Sources are kept here in PHP comments (not sent to the browser) and in the project doc
+         "SYD Benchmark Sources"; they are not shown on the site. Re-check each source before launch and at each Clarity release.
+         Still held until SYD has its own results: "Increase your bids by at least 25%", "Reduce proposal costs by 50%", any SYD win-rate figure. -->
+    <?php
+    /* BENCHMARK SOURCES (internal, checked 2026-12-06 by opening each page)
+       More Bids : "Eighty-three percent of contractors missed opportunities in 2025 because they discovered them too late"
+                   Deltek, 2026 Clarity Government Contracting Study (917 contractors), article dated 2026-07-15
+                   https://www.deltek.com/resources/articles/deltek-govcon-clarity-2026-aerospace-and-defense-contracting/
+                   Note: the same page says "up from 50% the previous year", while Deltek's DoD page gives 50% in 2024 for a different measure
+                   (5+ missed opportunities). Do not quote any year-over-year change.
+       Spend Less: "A single RFP response can take up to 84 hours to prepare."  Deltek, article dated 2026-07-15
+                   https://www.deltek.com/resources/articles/deltek-govcon-clarity-2026-pricing-and-estimating/
+                   Note: "up to", so the site says "can take up to". Not an average.
+       Win More  : "72% vs. 48%, Top Performer Win Rate vs. Industry Average"  Deltek, same article as Spend Less
+                   Note: survey self-reported; Deltek defines top performers as the top 10% of self-reported new-bid win rates in its 2025 study
+                   (https://www.deltek.com/company/news/deltek-unveils-16th-annual-clarity-government-contracting-study/); 2026 definition not confirmed.
+       All three come from Deltek's own Clarity study, a vendor-run survey. Treat them as industry benchmarks, not independent audits. */
+    ?>
     <section class="section band--tight" id="results" aria-label="What SYD helps you achieve">
       <div class="column stack">
         <!-- Image tiles: photo fills the card, a dark gradient keeps the white text readable on any image (and in both themes) -->
@@ -67,6 +84,7 @@ require SITE_ROOT . '/partials/head.php';
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">More Bids</p>
               <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> 83% of contractors missed opportunities in 2025 because they found them too late.</p>
             </div>
           </li>
           <li class="outcome-tile">
@@ -74,6 +92,7 @@ require SITE_ROOT . '/partials/head.php';
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Spend Less</p>
               <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> A single RFP response can take up to 84 hours to prepare.</p>
             </div>
           </li>
           <li class="outcome-tile">
@@ -81,9 +100,11 @@ require SITE_ROOT . '/partials/head.php';
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Win More</p>
               <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> Top performers report a 72% win rate, against 48% for the industry average.</p>
             </div>
           </li>
         </ul>
+        <p class="outcome-note">Benchmarks come from published industry research. They describe the market, not results achieved with SYD Bid.</p>
       </div>
     </section>
 

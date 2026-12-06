@@ -49,15 +49,19 @@ require SITE_ROOT . '/partials/head.php';
               </div>
             </div>
             <div class="form__field">
-              <label class="form__label form__label--required" for="cf-topic">Topic</label>
-              <!-- TODO: confirm the topic list with the team (the design shows only "Select a topic") -->
+              <label class="form__label form__label--required" for="cf-topic">Inquiry type</label>
+              <!-- Eight categories approved by Diego (2026-12-06). The choice leads the email subject so messages can be routed;
+                   CRM classification and routing come with the WordPress move. -->
               <select class="form__control" id="cf-topic" name="topic" required>
-                <option value="" selected disabled>Select a topic</option>
-                <option>Ask for more information</option>
-                <option>Schedule a meeting</option>
-                <option>Product question</option>
+                <option value="" selected disabled>Select an inquiry type</option>
+                <option>Product Information</option>
+                <option>Sales and Pricing</option>
+                <option>Strategic Partnerships</option>
+                <option>Investor Relations</option>
+                <option>Technical Support</option>
                 <option>Careers</option>
-                <option>Other</option>
+                <option>General Inquiries</option>
+                <option>Early Access and Pilot Programs</option>
               </select>
             </div>
             <div class="form__field">

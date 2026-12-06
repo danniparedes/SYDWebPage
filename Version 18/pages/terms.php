@@ -31,14 +31,18 @@ require SITE_ROOT . '/partials/head.php';
         <div class="prose">
           <p>Last updated: [Date]</p>
 
+          <h2>Scope of these terms</h2>
+          <p>These terms apply only to your use of the SYD corporate website. They do not govern SYD Bid, customer data or AI processing; separate terms apply to those.</p>
+          <?php /* Legal status (Diego, 2026-12-06): terms for SYD Bid, customer data and AI processing stay pending legal review and must not be added here. */ ?>
+
           <h2>Using this website</h2>
           <p>By using this website you agree to these terms. If you do not agree, please do not use it.</p>
 
           <h2>Our content</h2>
           <p>The texts, images, logos and designs on this website belong to <?= e(config('company.name')) ?> or are used with permission. Please ask us before you copy or republish them.</p>
 
-          <h2>Messages and inquiries</h2>
-          <p>Sending a message does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="<?= e(url('privacy')) ?>">privacy policy</a>.</p>
+          <h2>Messages, inquiries and applications</h2>
+          <p>Sending a message or a job application does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="<?= e(url('privacy')) ?>">privacy policy</a>.</p>
 
           <h2>Information on this site</h2>
           <p>We work to keep the information correct, but product capabilities and descriptions can change as the platform develops. Please confirm with us before you decide. [CONFIRM: product descriptions on this site describe SYD Bid capabilities that the team still has to verify against what is available at launch.]</p>
