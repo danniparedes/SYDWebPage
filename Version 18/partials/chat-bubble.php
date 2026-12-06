@@ -1,5 +1,9 @@
 <?php
 /* CHAT BUBBLE — floating WhatsApp button. Number and message come from config/site.php (whatsapp). */
+// Off by decision (Diego, 2026-12-06): nothing is printed unless features.chatBubble is true AND a real number is set.
+if (!feature('chatBubble') || strpos((string) config('whatsapp.number', ''), '[') !== false) {
+    return;
+}
 $wa = config('whatsapp', []);
 $link = 'https://wa.me/' . rawurlencode((string) ($wa['number'] ?? '')) . '?text=' . rawurlencode((string) ($wa['text'] ?? ''));
 ?>

@@ -43,7 +43,7 @@ return [
         'name'    => 'SYD Technology Group',
         'address' => '[Street address, City, Country]',
         'phone'   => '[Phone]',
-        'email'   => '[Email]',
+        'email'   => 'info@sydtechgroup.com',   // general corporate mailbox (Diego, 2026-12-06)
     ],
 
     /* ---- Analytics (optional). An empty ID = that tool is off. Both empty = no tracking and no cookie banner.
@@ -131,7 +131,7 @@ return [
        from  : an address on YOUR domain (mail from other domains is often rejected). */
     'mail' => [
         'driver'    => 'log',
-        'to'        => '[Email]',                 // where form messages arrive
+        'to'        => 'info@sydtechgroup.com',   // where form messages arrive
         'from'      => 'no-reply@example.com',
         'from_name' => 'SYD Technology Group',
         'smtp'      => ['host' => '', 'port' => 587, 'secure' => 'tls', 'user' => '', 'pass' => ''],
@@ -143,9 +143,25 @@ return [
         'contact' => [
             'required' => ['first_name', 'last_name', 'email', 'topic', 'message'],
             'subject'  => 'New message from the website',
+            'subject_prefix_field' => 'topic',   // the inquiry type leads the subject, so mail can be sorted and routed
             'success'  => 'Thank you! We received your message and will reply soon.',
             'store'    => true,        // keep a copy in storage/submissions/
             'uploads'  => true,        // accept the optional "attachment" file
+        ],
+        /* Careers application (Diego, 2026-12-06): résumé upload required. CRM link comes with the WordPress move;
+           until then applications are emailed to mail.to and a copy is kept in storage/. A dedicated
+           recruitment mailbox can be set here with 'to' if SYD creates one. */
+        'careers' => [
+            'required' => ['first_name', 'last_name', 'email', 'role', 'accept_terms'],
+            'subject'  => 'New job application from the website',
+            'subject_prefix_field' => 'role',
+            'success'  => 'Thank you! We received your application and will be in touch if there is a fit.',
+            'store'    => true,
+            'uploads'  => true,
+            'upload_required' => true,
+            'max_bytes'  => 5242880,                       // 5 MB
+            'extensions' => ['pdf', 'doc', 'docx'],
+            // 'to'    => 'careers@sydtechgroup.com',      // optional: a dedicated recruitment mailbox
         ],
         'admissions' => [
             'required' => ['parent_name', 'email', 'phone', 'student_name', 'level', 'accept_terms'],

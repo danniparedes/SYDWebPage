@@ -137,5 +137,6 @@ function visitor_hash(): string
 /** "parent_name" -> "Parent name" */
 function field_label(string $name): string
 {
-    return ucfirst(str_replace('_', ' ', $name));
+    $labels = ['attachment' => 'Résumé or file', 'topic' => 'Inquiry type'];
+    return $labels[$name] ?? ucfirst(str_replace('_', ' ', $name));
 }

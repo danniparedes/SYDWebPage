@@ -629,3 +629,16 @@ main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not
 html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo-band):not(.job-band):not(.cta-band):not(.statement-band):not(.roles-band) {
   background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg));
 }
+
+/* Careers application form: file field, hint and consent checkbox */
+.form__control--file { padding: 0.55rem 0.75rem; cursor: pointer; }
+.form__control--file::file-selector-button { margin-right: 0.75rem; padding: 0.4rem 0.9rem; border: 1px solid var(--t-card-border); border-radius: 0.4rem; background: transparent; color: var(--color-text); font: inherit; font-weight: 600; cursor: pointer; }
+.form__hint { margin-top: 0.25rem; font-size: 0.8125rem; color: var(--color-text-muted); }
+.form__check { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.875rem; line-height: 1.5; color: var(--color-text-muted); }
+.form__check input { flex: none; width: 1.15rem; height: 1.15rem; margin-top: 0.2rem; accent-color: var(--color-primary); }
+.form__check a { color: inherit; text-decoration: underline; }
+
+/* Outcome tiles: industry benchmark line (small text under the headline) and the note below the tiles */
+.outcome-tile__bench { max-width: 20rem; color: rgba(255, 255, 255, 0.92); font-size: 0.875rem; line-height: 1.5; text-shadow: 0 1px 10px rgba(5, 12, 24, 0.8); }
+.outcome-tile__bench strong { display: block; margin-bottom: 0.15rem; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #eff02a; }
+.outcome-note { text-align: center; font-size: 0.8125rem; color: var(--color-text-muted); }

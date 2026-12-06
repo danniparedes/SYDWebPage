@@ -102,5 +102,15 @@ Name, traits and quote are from SYD; taglines, cards and example questions are D
 - Careers: statement text enlarged with network background; Open roles has the grid background; icon-list icons 30% larger; "Back to" links 44px tap height.
 - Closing CTA band uses one background image (the duplicate `::after` image was removed). Footer has a darker tint in both themes. Go/No-Go card no longer overflows on mobile. The yellow left border on the teaming callout card was removed.
 
+## 2026-12-06 Diego round (items 1-5; item 6 is Sergio's)
+- Outcome tiles: one external industry benchmark each (83% missed opportunities, up to 84 hours per RFP, 72% vs 48% win rate), all from Deltek's 2026 Clarity study; labeled "Industry benchmark" with a note that they are not SYD results. Sources are in PHP comments in `pages/index.php` (not sent to the browser) and in the project doc "2026-12-06_SYD Benchmark Sources". Never show the source on the site (Diego).
+- How It Works headline already matches the approved line.
+- Careers: online application form at `careers#apply` (résumé PDF/DOC/DOCX up to 5 MB, required) posting to `php/handlers/careers.php`; `forms.careers` in `config/site.php`. CRM link comes with WordPress; if not feasible SYD creates a recruitment mailbox (set `forms.careers.to`). Ai-engineer "Apply Now" opens the form.
+- Contact form: eight approved inquiry types (Product Information, Sales and Pricing, Strategic Partnerships, Investor Relations, Technical Support, Careers, General Inquiries, Early Access and Pilot Programs). The chosen type leads the email subject. CRM routing comes with WordPress.
+- Contact details: email `info@sydtechgroup.com` (company email and `mail.to`; SYD still has to create the mailbox). Address and phone are Diego's personal ones, NOT yet supplied: the footer hides them until real values are in `config/site.php`. WhatsApp is off: `partials/chat-bubble.php` prints nothing while `features.chatBubble` is false or the number is a placeholder.
+- Privacy and terms: scope is the corporate website only. Anything for SYD Bid, customer data or AI processing stays pending legal review and is not added there. Retention period, CRM, hosting/email providers, applicable law and the date are still brackets for SYD's lawyer.
+- Overview video pop-up: do it in WordPress (Diego).
+- Open with Sergio: five architecture claims, new teaming partners, which of six metrics are available at launch, six Digital Experts' copy.
+
 ## Sync workflow (current)
 Edit in `/home/claude/syd-site`, check with Playwright, rebuild the preview (`build_preview.py`), copy changed files into the `Version N` folder of the GitHub repo `danniparedes/SYDWebPage` (branch `main`, also refresh the repo-root `index.html`), push, then republish the "SYD Site Preview" artifact (private). Latest folder: `Version 18`. Tag pushes get 403, so versions are folders, not tags. Never delete files; archive instead.

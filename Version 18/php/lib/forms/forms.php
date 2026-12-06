@@ -82,8 +82,12 @@ function validate_fields(array $fields, array $required): array
     return $errors;
 }
 
-/** Check the optional "attachment" file. Returns [info|null, error|null]. */
-function check_upload(): array
+/**
+ * Check the "attachment" file. Returns [info|null, error|null].
+ * Limits come from config uploads, and a form can set its own in config forms.<name>:
+ *   max_bytes, extensions (for example the careers form accepts résumé files up to 5 MB).
+ */
+function check_upload(array $spec = []): array
 {
     if (empty($_FILES['attachment']) || ($_FILES['attachment']['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) {
         return [null, null];
@@ -92,12 +96,20 @@ function check_upload(): array
     if ($f['error'] !== UPLOAD_ERR_OK || !is_uploaded_file($f['tmp_name'])) {
         return [null, 'The file could not be uploaded. It may be too large.'];
     }
-    if ($f['size'] > (int) config('uploads.max_bytes')) {
+    if ($f['size'] > (int) ($spec['max_bytes'] ?? config('uploads.max_bytes'))) {
         return [null, 'The file is too large.'];
     }
     $ext     = strtolower(pathinfo((string) $f['name'], PATHINFO_EXTENSION));
-    $allowed = (array) config('uploads.extensions');
-    $mimes   = ['pdf' => ['application/pdf'], 'jpg' => ['image/jpeg'], 'jpeg' => ['image/jpeg'], 'png' => ['image/png']];
+    $allowed = (array) ($spec['extensions'] ?? config('uploads.extensions'));
+    // The file's real type is read from its content, not from its name. Some servers report .docx as a zip file.
+    $mimes   = [
+        'pdf'  => ['application/pdf'],
+        'doc'  => ['application/msword', 'application/CDFV2', 'application/x-ole-storage'],
+        'docx' => ['application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'application/zip'],
+        'jpg'  => ['image/jpeg'],
+        'jpeg' => ['image/jpeg'],
+        'png'  => ['image/png'],
+    ];
     $real    = (new finfo(FILEINFO_MIME_TYPE))->file($f['tmp_name']);
     if (!in_array($ext, $allowed, true) || !isset($mimes[$ext]) || !in_array($real, $mimes[$ext], true)) {
         return [null, 'This file type is not accepted.'];
@@ -148,9 +160,11 @@ function handle_form(string $name): void
 
     $upload = null;
     if (!empty($spec['uploads'])) {
-        [$upload, $uploadError] = check_upload();
+        [$upload, $uploadError] = check_upload($spec);
         if ($uploadError) {
             $errors['attachment'] = $uploadError;
+        } elseif (!$upload && !empty($spec['upload_required'])) {
+            $errors['attachment'] = 'Please attach your file.';
         }
     }
 
@@ -217,7 +231,8 @@ function handle_form(string $name): void
         }
         $sent = send_mail([
             'to'         => (string) ($spec['to'] ?? config('mail.to')),
-            'subject'    => (string) $spec['subject'],
+            'subject'    => ((string) ($spec['subject_prefix_field'] ?? '') !== '' && !empty($fields[$spec['subject_prefix_field']])
+                                ? '[' . mail_clean((string) $fields[$spec['subject_prefix_field']]) . '] ' : '') . (string) $spec['subject'],
             'body'       => $body,
             'reply_to'   => (string) ($fields['email'] ?? ''),
             'reply_name' => trim(($fields['first_name'] ?? '') . ' ' . ($fields['last_name'] ?? '') . ($fields['name'] ?? '') . ($fields['parent_name'] ?? '')),

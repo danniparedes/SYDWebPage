@@ -3117,6 +3117,19 @@ html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo
   background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg));
 }
 
+/* Careers application form: file field, hint and consent checkbox */
+.form__control--file { padding: 0.55rem 0.75rem; cursor: pointer; }
+.form__control--file::file-selector-button { margin-right: 0.75rem; padding: 0.4rem 0.9rem; border: 1px solid var(--t-card-border); border-radius: 0.4rem; background: transparent; color: var(--color-text); font: inherit; font-weight: 600; cursor: pointer; }
+.form__hint { margin-top: 0.25rem; font-size: 0.8125rem; color: var(--color-text-muted); }
+.form__check { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.875rem; line-height: 1.5; color: var(--color-text-muted); }
+.form__check input { flex: none; width: 1.15rem; height: 1.15rem; margin-top: 0.2rem; accent-color: var(--color-primary); }
+.form__check a { color: inherit; text-decoration: underline; }
+
+/* Outcome tiles: industry benchmark line (small text under the headline) and the note below the tiles */
+.outcome-tile__bench { max-width: 20rem; color: rgba(255, 255, 255, 0.92); font-size: 0.875rem; line-height: 1.5; text-shadow: 0 1px 10px rgba(5, 12, 24, 0.8); }
+.outcome-tile__bench strong { display: block; margin-bottom: 0.15rem; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #eff02a; }
+.outcome-note { text-align: center; font-size: 0.8125rem; color: var(--color-text-muted); }
+
 </style>
 </head>
 <body>
@@ -3244,9 +3257,11 @@ GROUP</span></a>
       </div>
     </section>
 
-    <!-- Outcome boxes — More Bids, Spend Less, Win More. One line each, no numbers: SYD's own results are not validated yet.
-         Held until supporting results exist: "Increase your bids by at least 25%", "Reduce proposal costs by 50%", and a win-rate figure. -->
-    <section class="section band--tight" id="results" aria-label="What SYD helps you achieve">
+    <!-- Outcome boxes — More Bids, Spend Less, Win More. Each carries ONE external industry benchmark (Diego, 2026-12-06), labeled as an
+         industry benchmark and never as a SYD result. Sources are kept here in PHP comments (not sent to the browser) and in the project doc
+         "SYD Benchmark Sources"; they are not shown on the site. Re-check each source before launch and at each Clarity release.
+         Still held until SYD has its own results: "Increase your bids by at least 25%", "Reduce proposal costs by 50%", any SYD win-rate figure. -->
+        <section class="section band--tight" id="results" aria-label="What SYD helps you achieve">
       <div class="column stack">
         <!-- Image tiles: photo fills the card, a dark gradient keeps the white text readable on any image (and in both themes) -->
         <ul class="outcome-tiles">
@@ -3255,6 +3270,7 @@ GROUP</span></a>
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">More Bids</p>
               <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> 83% of contractors missed opportunities in 2025 because they found them too late.</p>
             </div>
           </li>
           <li class="outcome-tile">
@@ -3262,6 +3278,7 @@ GROUP</span></a>
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Spend Less</p>
               <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> A single RFP response can take up to 84 hours to prepare.</p>
             </div>
           </li>
           <li class="outcome-tile">
@@ -3269,9 +3286,11 @@ GROUP</span></a>
             <div class="outcome-tile__body">
               <p class="outcome-tile__label">Win More</p>
               <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
+              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> Top performers report a 72% win rate, against 48% for the industry average.</p>
             </div>
           </li>
         </ul>
+        <p class="outcome-note">Benchmarks come from published industry research. They describe the market, not results achieved with SYD Bid.</p>
       </div>
     </section>
 
@@ -4500,6 +4519,78 @@ GROUP</span></a>
       </div>
     </section>
 
+    <!-- Apply online (Diego, 2026-12-06): application form with résumé upload. Posts to php/handlers/careers.php.
+         CRM integration (HubSpot) comes with the WordPress move; if it is not feasible, SYD creates a recruitment mailbox
+         and sets forms.careers.to in config/site.php. -->
+    <section class="section" id="apply" aria-labelledby="apply-title">
+      <div class="column">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Apply online</p>
+          <h2 id="apply-title">Send us your application</h2>
+          <p class="section-head__text">Tell us about yourself and attach your résumé. We read every application.</p>
+        </div>
+        <div class="contact-card">
+          <form class="form" action="php/handlers/careers.php" method="post" enctype="multipart/form-data" data-js="form"
+                data-success="Thank you! We received your application and will be in touch if there is a fit.">
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-first">First name</label>
+                <input class="form__control" id="ap-first" name="first_name" type="text" autocomplete="given-name" placeholder="First name" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-last">Last name</label>
+                <input class="form__control" id="ap-last" name="last_name" type="text" autocomplete="family-name" placeholder="Last name" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label form__label--required" for="ap-email">Email</label>
+                <input class="form__control" id="ap-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="ap-phone">Phone</label>
+                <input class="form__control" id="ap-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number">
+              </div>
+            </div>
+            <div class="form__field">
+              <label class="form__label form__label--required" for="ap-role">Role</label>
+              <select class="form__control" id="ap-role" name="role" required>
+                <option value="" selected disabled>Select a role</option>
+                <option>AI Engineer (Inference &amp; Architecture Focus)</option>
+                <option>General application</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="ap-linkedin">LinkedIn profile</label>
+              <input class="form__control" id="ap-linkedin" name="linkedin_url" type="url" placeholder="https://www.linkedin.com/in/your-name">
+            </div>
+            <div class="form__field">
+              <label class="form__label form__label--required" for="ap-file">Résumé</label>
+              <input class="form__control form__control--file" id="ap-file" name="attachment" type="file" accept=".pdf,.doc,.docx" required>
+              <p class="form__hint">PDF, DOC or DOCX, up to 5 MB.</p>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="ap-message">Anything you would like us to know</label>
+              <textarea class="form__control form__control--area" id="ap-message" name="message" placeholder="Optional"></textarea>
+            </div>
+            <label class="form__check">
+              <input type="checkbox" name="accept_terms" value="yes" required>
+              <span>I agree that SYD may use these details to review my application, as described in the <a href="#/privacy">privacy policy</a>.</span>
+            </label>
+            <!-- Spam trap: hidden from people, bots tend to fill it. -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+            </div>
+            <input type="hidden" name="csrf_token" value="33fa546be31b2ae6d8beec2ddeb611f277983e3fced4278858a69e9b1205b63b">
+            <input type="hidden" name="source_page" value="careers.php">
+            <div class="form__status" role="status" data-js="form-status" hidden></div>
+            <p class="form__note">* Required fields</p>
+            <p><button class="btn btn--primary btn--small" type="submit" data-loading-label="Sending…">Send application</button></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- Closing call to action — centered, one button -->
     <section class="section cta-band cta-band--knob cta-band--center" id="contact" aria-labelledby="cta-title">
       <div class="column">
@@ -4507,8 +4598,7 @@ GROUP</span></a>
           <h2 id="cta-title">Interested in Joining Our Team?</h2>
           <p>If you’re excited about what we’re building, we’d love to hear from you, even if you don’t see a current opportunity that matches your expertise.</p>
         </div>
-        <!-- TODO: résumé destination (mailbox or form) pending -->
-        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="#/contact">Send Us Your Resume</a></p>
+        <p class="cta-band__buttons"><a class="btn btn--primary btn--small" href="#apply">Apply Online</a></p>
       </div>
     </section>
 
@@ -4541,8 +4631,7 @@ GROUP</span></a>
             <h2 id="mindset-title">Mindset</h2>
             <p><strong>High learning agility (Learnability).</strong> We are looking for someone who enjoys researching, testing new technologies, and has the ability to tackle unknown challenges to find effective solutions.</p>
           </section>
-          <!-- TODO: Apply now destination (mailbox or form) pending -->
-          <p><a class="btn btn--primary btn--small" href="#/contact">Apply Now <span aria-hidden="true">→</span></a></p>
+          <p><a class="btn btn--primary btn--small" href="#/careers~apply">Apply Now <span aria-hidden="true">→</span></a></p>
         </article>
       </div>
     </section>
@@ -4583,15 +4672,19 @@ GROUP</span></a>
               </div>
             </div>
             <div class="form__field">
-              <label class="form__label form__label--required" for="cf-topic">Topic</label>
-              <!-- TODO: confirm the topic list with the team (the design shows only "Select a topic") -->
+              <label class="form__label form__label--required" for="cf-topic">Inquiry type</label>
+              <!-- Eight categories approved by Diego (2026-12-06). The choice leads the email subject so messages can be routed;
+                   CRM classification and routing come with the WordPress move. -->
               <select class="form__control" id="cf-topic" name="topic" required>
-                <option value="" selected disabled>Select a topic</option>
-                <option>Ask for more information</option>
-                <option>Schedule a meeting</option>
-                <option>Product question</option>
+                <option value="" selected disabled>Select an inquiry type</option>
+                <option>Product Information</option>
+                <option>Sales and Pricing</option>
+                <option>Strategic Partnerships</option>
+                <option>Investor Relations</option>
+                <option>Technical Support</option>
                 <option>Careers</option>
-                <option>Other</option>
+                <option>General Inquiries</option>
+                <option>Early Access and Pilot Programs</option>
               </select>
             </div>
             <div class="form__field">
@@ -4603,7 +4696,7 @@ GROUP</span></a>
             <div class="visually-hidden" aria-hidden="true">
               <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
             </div>
-            <input type="hidden" name="csrf_token" value="27135a6c6cb4e5ff28f46e07cb315d69fcb6f472bb62478d262a055391d33e1d">
+            <input type="hidden" name="csrf_token" value="87ccc2eb91e2f659b6f11c18aa0b6f11822acd241a12fbe36e7c6c79b040937c">
             <input type="hidden" name="source_page" value="contact.php">
             <div class="form__status" role="status" data-js="form-status" hidden></div>
             <p class="form__note">* Required fields</p>
@@ -4625,35 +4718,45 @@ GROUP</span></a>
           </ol>
         </nav>
         <h1 id="page-title">Privacy policy</h1>
-        <p class="lead">What we collect through this website, why, and what you can ask of us.</p>
+        <p class="lead">What the SYD corporate website collects, why, and what you can ask of us.</p>
       </div>
     </section>
 
     <article class="section section--article" id="article" aria-label="Privacy policy">
       <div class="column stack stack--loose">
         <div class="prose">
-          <p>Last updated: [Date]</p>
+          <p>Last updated: [Date: set when the final text is approved]</p>
 
+          <h2>Scope of this policy</h2>
+          <p>This policy applies only to the SYD corporate website. It explains what the website collects and why. It does not cover SYD Bid, customer data or AI processing: those are governed by separate documents, and nothing on this page describes how they work.</p>
+          
           <h2>Who we are</h2>
-          <p>This website belongs to SYD Technology Group, [Street address, City, Country]. You can reach us at <a href="mailto:[Email]">[Email]</a>.</p>
+          <p>This website belongs to SYD Technology Group. You can reach us at <a href="mailto:info@sydtechgroup.com">info@sydtechgroup.com</a>.</p>
 
           <h2>What we collect, and why</h2>
           <ul>
-            <li><strong>Contact form:</strong> your name, work email, company, the topic you choose and your message. We use it to answer your request.</li>
+            <li><strong>Contact form:</strong> your name, work email, company (optional), the inquiry type you choose and your message. We use it to answer your request and send it to the right person.</li>
+            <li><strong>Careers application form:</strong> your name, email, phone (optional), the role you choose, your LinkedIn address (optional), your résumé file, an optional note, and your confirmation that we may use these details. We use them to review your application.</li>
             <li><strong>Spam protection:</strong> a scrambled code made from your internet address (never the address itself), kept for a short time to stop automatic abuse.</li>
           </ul>
+          <p>We do not ask for payment details, government identity numbers or sensitive personal information through this website. Please do not include them in your message or résumé.</p>
 
           <h2>How we store it</h2>
-          <p>Each message is emailed to [Email] and a copy is saved on our web server, in a folder that visitors cannot open. We keep messages for [how long, for example 12 months]. [CONFIRM: if messages also go to a CRM such as HubSpot, say so here.]</p>
+          <p>Each message or application is emailed to info@sydtechgroup.com and a copy is saved on our web server, in a folder that visitors cannot open. Résumé files are stored the same way. We keep messages and applications for [how long, for example 12 months: to be confirmed]. [CONFIRM: if messages and applications also go to a CRM, name it here and describe who can see them.]</p>
 
           <h2>Who can see it</h2>
-          <p>Our staff who answer messages ([roles]), and the companies that run our website and email ([hosting company], [email provider]). We do not sell your information.</p>
+          <p>Our staff who answer messages and review applications ([roles]), and the companies that run our website and email ([hosting company], [email provider]). We do not sell your information.</p>
 
-          <h2>Cookies</h2>
-          <p>The site uses one technical cookie that keeps our forms safe. It is deleted when you close your browser.</p>
+          <h2>Cookies and your browser</h2>
+          <p>The site uses one technical cookie that keeps our forms safe. It is deleted when you close your browser. Your browser also remembers your light or dark display choice on your own device; we do not receive it.</p>
+          <p>To show the site's fonts, your browser loads them from Google Fonts, so Google receives your internet address and browser details when a page opens.</p>
+          <p>The site does not use analytics or advertising cookies.</p>
+
+          <h2>Links to other websites</h2>
+          <p>Some links, such as the overview video, open pages run by other companies. Their own privacy policies apply there.</p>
 
           <h2>Your rights</h2>
-          <p>You can ask to see, correct or delete the information we hold about you by writing to <a href="mailto:[Email]">[Email]</a>. [Name the data-protection law that applies to SYD and the authority people can contact.]</p>
+          <p>You can ask to see, correct or delete the information we hold about you by writing to <a href="mailto:info@sydtechgroup.com">info@sydtechgroup.com</a>. [Name the data-protection law that applies, with its extra rights: to be confirmed by SYD's lawyer.]</p>
 
           <h2>Changes</h2>
           <p>If we change this page, we update the date at the top.</p>
@@ -4682,14 +4785,17 @@ GROUP</span></a>
         <div class="prose">
           <p>Last updated: [Date]</p>
 
+          <h2>Scope of these terms</h2>
+          <p>These terms apply only to your use of the SYD corporate website. They do not govern SYD Bid, customer data or AI processing; separate terms apply to those.</p>
+          
           <h2>Using this website</h2>
           <p>By using this website you agree to these terms. If you do not agree, please do not use it.</p>
 
           <h2>Our content</h2>
           <p>The texts, images, logos and designs on this website belong to SYD Technology Group or are used with permission. Please ask us before you copy or republish them.</p>
 
-          <h2>Messages and inquiries</h2>
-          <p>Sending a message does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="#/privacy">privacy policy</a>.</p>
+          <h2>Messages, inquiries and applications</h2>
+          <p>Sending a message or a job application does not guarantee a reply by a set date and does not create a contract or a business relationship. We handle your information as described in our <a href="#/privacy">privacy policy</a>.</p>
 
           <h2>Information on this site</h2>
           <p>We work to keep the information correct, but product capabilities and descriptions can change as the platform develops. Please confirm with us before you decide. [CONFIRM: product descriptions on this site describe SYD Bid capabilities that the team still has to verify against what is available at launch.]</p>
@@ -4704,7 +4810,7 @@ GROUP</span></a>
           <p>[Country and courts that apply.]</p>
 
           <h2>Contact</h2>
-          <p>Questions about these terms: <a href="mailto:[Email]">[Email]</a>.</p>
+          <p>Questions about these terms: <a href="mailto:info@sydtechgroup.com">info@sydtechgroup.com</a>.</p>
         </div>
       </div>
     </article>
@@ -4742,6 +4848,10 @@ GROUP</span></a>
         </ul>
       </nav>
 
+      <address class="footer__col footer__address">
+        <p class="footer__heading">SYD Technology Group</p>
+        <a href="mailto:info@sydtechgroup.com">info@sydtechgroup.com</a>
+      </address>
 
     </div>
 
@@ -4749,12 +4859,6 @@ GROUP</span></a>
       <p class="legal footer__legal">&copy; <span data-js="year">2026</span> SYD Technology Group. All rights reserved. &middot; <a href="#/privacy">Privacy policy</a> &middot; <a href="#/terms">Terms of use</a></p>
     </div>
   </footer>
-  <a class="chat-bubble" data-feature="chatBubble" href="https://wa.me/%5BWHATSAPP-NUMBER%5D?text=Hello%2C%20I%20have%20a%20question." target="_blank" rel="noopener">
-    <svg class="icon icon--large" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.9A8.5 8.5 0 1 1 21 11.5z"/>
-    </svg>
-    <span class="chat-bubble__label">Chat with us on WhatsApp <span class="visually-hidden">(opens in a new tab)</span></span>
-  </a>
   
 <script>
 (function(){
