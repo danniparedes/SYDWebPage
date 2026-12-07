@@ -2,7 +2,7 @@
 /* DIGITAL EXPERTS — one entry per expert. Feeds the Product accordion, the profile pages and the footer links.
    Name, traits and quote come from SYD (2026-11-30). Taglines, the three "help you review" cards and the example
    questions are DRAFT copy, written from the Product page capability wording: SYD to confirm each one.
-   Legal and Auditor added 2026-12-07 (names from the platform's expert list); all their copy is DRAFT and they have no portrait yet.
+   Compliance Analyst (platform: Legal) and Proposal Auditor (platform: Auditor) added 2026-12-07 with human job titles like the other experts; all their copy is DRAFT and they have no portrait yet.
    Portraits: one per expert (900 x 681 webp). A null portrait shows a placeholder tile. */
 return [
     'ai-ceo' => [
@@ -61,8 +61,8 @@ return [
         ],
         'example'  => 'Which requirements still lack a response or supporting evidence?',
     ],
-    'ai-legal' => [
-        'name'     => 'Legal',
+    'ai-compliance-analyst' => [
+        'name'     => 'Compliance Analyst',
         'role'     => 'Compliance and regulatory review',
         'traits'   => '',
         'quote'    => 'I read solicitation terms and your proposed commitments against regulatory requirements, and flag risks early for your counsel.',
@@ -103,8 +103,8 @@ return [
         ],
         'example'  => 'Which proposal commitments are at risk in delivery?',
     ],
-    'ai-auditor' => [
-        'name'     => 'Auditor',
+    'ai-proposal-auditor' => [
+        'name'     => 'Proposal Auditor',
         'role'     => 'Independent verification',
         'traits'   => '',
         'quote'    => 'I review the work of the other Digital Experts, flag what lacks support, and keep a record of findings and approvals.',
