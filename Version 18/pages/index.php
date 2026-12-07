@@ -79,31 +79,64 @@ require SITE_ROOT . '/partials/head.php';
       <div class="column stack">
         <!-- Image tiles: photo fills the card, a dark gradient keeps the white text readable on any image (and in both themes) -->
         <ul class="outcome-tiles">
-          <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-more-bids.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
-            <div class="outcome-tile__body">
-              <p class="outcome-tile__label">More Bids</p>
-              <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
-              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> 83% of contractors missed opportunities in 2025 because they found them too late.</p>
+          <li class="outcome-col">
+            <div class="outcome-tile">
+              <img src="<?= e(asset('assets/img/home-outcome-more-bids.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
+              <div class="outcome-tile__body">
+                <p class="outcome-tile__label">More Bids</p>
+                <p class="outcome-tile__line">Increase bid capacity with your existing team.</p>
+              </div>
             </div>
+            <article class="stat">
+              <p class="stat__label">Industry benchmark</p>
+              <p class="stat__big">83%<span> of contractors missed opportunities in 2025 because they found them too late</span></p>
+              <!-- 100 blocks = 100% of contractors; 83 lit. -->
+              <div class="viz viz--grid" role="img" aria-label="83 of every 100 contractors missed opportunities because they found them too late">
+                <?php for ($block = 1; $block <= 100; $block++): ?><i class="<?= $block <= 83 ? 'is-on' : '' ?>"></i><?php endfor; ?>
+              </div>
+              <p class="viz__caption">Each block is 1% of contractors.</p>
+            </article>
           </li>
-          <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-win-more.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
-            <div class="outcome-tile__body">
-              <p class="outcome-tile__label">Spend Less</p>
-              <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
-              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> A single RFP response can take up to 84 hours to prepare.</p>
+          <li class="outcome-col">
+            <div class="outcome-tile">
+              <img src="<?= e(asset('assets/img/home-outcome-win-more.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
+              <div class="outcome-tile__body">
+                <p class="outcome-tile__label">Spend Less</p>
+                <p class="outcome-tile__line">Reduce the cost of preparing proposals.</p>
+              </div>
             </div>
+            <article class="stat">
+              <p class="stat__label">Industry benchmark</p>
+              <p class="stat__big">Up to 84<span> hours to prepare a single RFP response</span></p>
+              <!-- 84 blocks = 84 hours, one block per hour. "Up to": a maximum, not an average. -->
+              <div class="viz viz--hours viz--hours-84" role="img" aria-label="Up to 84 hours, shown as 84 one-hour blocks">
+                <?php for ($hour = 1; $hour <= 84; $hour++): ?><i class="is-on"></i><?php endfor; ?>
+              </div>
+              <p class="viz__caption">Each block is one hour.</p>
+            </article>
           </li>
-          <li class="outcome-tile">
-            <img src="<?= e(asset('assets/img/home-outcome-spend-less.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
-            <div class="outcome-tile__body">
-              <p class="outcome-tile__label">Win More</p>
-              <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
-              <p class="outcome-tile__bench"><strong>Industry benchmark</strong> Top performers report a 72% win rate, against 48% for the industry average.</p>
+          <li class="outcome-col">
+            <div class="outcome-tile">
+              <img src="<?= e(asset('assets/img/home-outcome-spend-less.webp')) ?>" alt="" width="900" height="1196" loading="lazy">
+              <div class="outcome-tile__body">
+                <p class="outcome-tile__label">Win More</p>
+                <p class="outcome-tile__line">Improve your chances with better-qualified pursuits and stronger proposals.</p>
+              </div>
             </div>
+            <article class="stat">
+              <p class="stat__label">Industry benchmark</p>
+              <p class="stat__big">72%<span> win rate reported by top performers</span></p>
+              <!-- Bar widths are the real figures on one 0–100% scale. -->
+              <div class="viz viz--bars" role="img" aria-label="Industry average win rate: 48%. Top performers: 72%">
+              <div class="bar"><span class="bar__name">Industry average</span><span class="bar__track"><b class="bar__fill" style="--w: 48%"></b></span><span class="bar__value">48%</span></div>
+              <div class="bar bar--hi"><span class="bar__name">Top performers</span><span class="bar__track"><b class="bar__fill" style="--w: 72%"></b></span><span class="bar__value">72%</span></div>
+              </div>
+              <p class="viz__caption">Bar length is the win rate on a 0–100% scale.</p>
+            </article>
           </li>
         </ul>
+        <!-- Benchmark infographic under each tile (same column). Figures: Deltek, see source comment above.
+             The graphics only draw the sourced numbers. Block grids: one block per percent or per hour. -->
         <p class="outcome-note">Benchmarks come from published industry research. They describe the market, not results achieved with SYD Bid.</p>
       </div>
     </section>

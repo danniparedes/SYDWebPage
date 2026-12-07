@@ -638,7 +638,10 @@ html[data-theme="light"] main > .section:nth-of-type(even):not(.hero):not(.photo
 .form__check input { flex: none; width: 1.15rem; height: 1.15rem; margin-top: 0.2rem; accent-color: var(--color-primary); }
 .form__check a { color: inherit; text-decoration: underline; }
 
-/* Outcome tiles: industry benchmark line (small text under the headline) and the note below the tiles */
-.outcome-tile__bench { max-width: 20rem; color: rgba(255, 255, 255, 0.92); font-size: 0.875rem; line-height: 1.5; text-shadow: 0 1px 10px rgba(5, 12, 24, 0.8); }
-.outcome-tile__bench strong { display: block; margin-bottom: 0.15rem; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #eff02a; }
+/* Outcome infographics: three benchmark cards sitting under the three tiles, same grid and gap so each lines up with its tile */
+.outcome-col { display: flex; flex-direction: column; gap: var(--space-4); }
+.outcome-col .stat { flex: 1; }
+.outcome-col .stat__big { font-size: clamp(2.25rem, 4vw, 3rem); }
+.viz--hours-84 { grid-template-columns: repeat(12, 1fr); }
+/* Note below the tiles and infographics */
 .outcome-note { text-align: center; font-size: 0.8125rem; color: var(--color-text-muted); }
