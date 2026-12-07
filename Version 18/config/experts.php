@@ -2,7 +2,7 @@
 /* DIGITAL EXPERTS — one entry per expert. Feeds the Product accordion, the profile pages and the footer links.
    Name, traits and quote come from SYD (2026-11-30). Taglines, the three "help you review" cards and the example
    questions are DRAFT copy, written from the Product page capability wording: SYD to confirm each one.
-   Compliance Analyst (platform: Legal) and Proposal Auditor (platform: Auditor) added 2026-12-07 with human job titles like the other experts; all their copy is DRAFT and they have no portrait yet.
+   Compliance Analyst (platform: Legal) and Proposal Auditor (platform: Auditor) added 2026-12-07 with human job titles like the other experts; their copy is DRAFT, portraits supplied by Daniel 2026-12-07 (AI-generated).
    Portraits: one per expert (900 x 681 webp). A null portrait shows a placeholder tile. */
 return [
     'ai-ceo' => [
@@ -67,7 +67,7 @@ return [
         'traits'   => '',
         'quote'    => 'I read solicitation terms and your proposed commitments against regulatory requirements, and flag risks early for your counsel.',
         'tagline'  => 'Spot compliance risks before you commit.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-compliance-analyst-portrait.webp',
         'cards'    => [
             ['Terms and obligations',     'Review solicitation terms and the obligations they place on your company.'],
             ['Regulatory requirements',   'Check proposed commitments against the regulatory requirements that apply.'],
@@ -109,7 +109,7 @@ return [
         'traits'   => '',
         'quote'    => 'I review the work of the other Digital Experts, flag what lacks support, and keep a record of findings and approvals.',
         'tagline'  => 'Check the work before it goes out.',
-        'portrait' => null,
+        'portrait' => 'assets/img/product-ai-proposal-auditor-portrait.webp',
         'cards'    => [
             ['Separate AI review',     'Add an independent verification step before proposal finalization.'],
             ['Gaps and conflicts',     'Flag missing requirements, unsupported statements and conflicting source information.'],
