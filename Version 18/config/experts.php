@@ -2,6 +2,7 @@
 /* DIGITAL EXPERTS — one entry per expert. Feeds the Product accordion, the profile pages and the footer links.
    Name, traits and quote come from SYD (2026-11-30). Taglines, the three "help you review" cards and the example
    questions are DRAFT copy, written from the Product page capability wording: SYD to confirm each one.
+   Legal and Auditor added 2026-12-07 (names from the platform's expert list); all their copy is DRAFT and they have no portrait yet.
    Portraits: one per expert (900 x 681 webp). A null portrait shows a placeholder tile. */
 return [
     'ai-ceo' => [
@@ -60,6 +61,20 @@ return [
         ],
         'example'  => 'Which requirements still lack a response or supporting evidence?',
     ],
+    'ai-legal' => [
+        'name'     => 'Legal',
+        'role'     => 'Compliance and regulatory review',
+        'traits'   => '',
+        'quote'    => 'I read solicitation terms and your proposed commitments against regulatory requirements, and flag risks early for your counsel.',
+        'tagline'  => 'Spot compliance risks before you commit.',
+        'portrait' => null,
+        'cards'    => [
+            ['Terms and obligations',     'Review solicitation terms and the obligations they place on your company.'],
+            ['Regulatory requirements',   'Check proposed commitments against the regulatory requirements that apply.'],
+            ['Risks flagged for review',  'Surface potential risks and clarification questions for your team and counsel. Legal review stays with your people.'],
+        ],
+        'example'  => 'Which solicitation terms need review before we commit?',
+    ],
     'ai-pricing-contracts-specialist' => [
         'name'     => 'Pricing & Contracts Specialist',
         'role'     => 'Pricing and contract terms',
@@ -87,5 +102,19 @@ return [
             ['Scope and cost watched',       'Flag scope or cost changes early.'],
         ],
         'example'  => 'Which proposal commitments are at risk in delivery?',
+    ],
+    'ai-auditor' => [
+        'name'     => 'Auditor',
+        'role'     => 'Independent verification',
+        'traits'   => '',
+        'quote'    => 'I review the work of the other Digital Experts, flag what lacks support, and keep a record of findings and approvals.',
+        'tagline'  => 'Check the work before it goes out.',
+        'portrait' => null,
+        'cards'    => [
+            ['Separate AI review',     'Add an independent verification step before proposal finalization.'],
+            ['Gaps and conflicts',     'Flag missing requirements, unsupported statements and conflicting source information.'],
+            ['Documented audit trail', 'Keep a record of findings, approvals and overrides. Your team keeps human control over every approval.'],
+        ],
+        'example'  => 'Which proposal statements lack supporting evidence?',
     ],
 ];

@@ -79,7 +79,8 @@ Sourced figures (checked 2026-11-30) are drawn as infographics on Home (stat ban
 
 ## Digital Experts (2026-11-30)
 All expert content lives in `config/experts.php` (name, traits, quote, tagline, 3 cards, example question, portrait). One template, `partials/expert-profile.php`, renders every `pages/ai-*.php`. The Product page tabs reads the same file. Add an expert: add an entry, copy a small `pages/ai-*.php`, add it to `build_preview.py`.
-Name, traits and quote are from SYD; taglines, cards and example questions are DRAFT until SYD confirms. The six experts in config/experts.php have portraits (AI-generated, 900 x 681 webp); SYD approval pending.
+Name, traits and quote are from SYD; taglines, cards and example questions are DRAFT until SYD confirms. 2026-12-07: Legal and Auditor added (Product menu now 8; "8 Digital Experts stronger" line). Their copy is DRAFT, no portraits yet (placeholder tile). Remaining platform roles (Seeker, Researcher, Analyst, Strategist, Financial) were not added: Daniel chose Auditor and Legal only.
+The first six experts in config/experts.php have portraits (AI-generated, 900 x 681 webp); SYD approval pending.
 
 ## 2026-12-01 team review round (Diego) — items A and B applied
 - "Book a demo" is now "Ask us for more information" (Contact); "See how it works" links to `product#overview-video` (written overview placeholder until the video exists).

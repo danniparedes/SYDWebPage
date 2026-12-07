@@ -101,7 +101,7 @@ require SITE_ROOT . '/partials/head.php';
           <p class="eyebrow">Platform capabilities</p>
           <h2 id="capabilities-title">Expand Your Bid &amp; Proposal Capabilities</h2>
           <p>Pursue more opportunities with your existing team, supported by AI experts in research, strategy, pricing and proposal development.</p>
-          <p class="label">Your team just got 6 Digital Experts stronger!</p>
+          <p class="label">Your team just got 8 Digital Experts stronger!</p>
         </header>
         <div class="cap-tabs" data-js="cap-tabs">
           <div class="cap-tabs__list" role="tablist" aria-label="Platform capabilities" aria-orientation="vertical">
